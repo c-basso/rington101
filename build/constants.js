@@ -1,0 +1,183 @@
+const SITE_URL = "https://rington101.com/";
+const APP_ID = '6742054029';
+const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
+
+const DEFAULT_LANGUAGE = 'en';
+
+const LANGUAGES = [
+    DEFAULT_LANGUAGE,
+    // 'de',
+    // 'es',
+    // 'fr',
+    // 'it',
+    // 'ko',
+    // 'nl',
+    // 'pl',
+    // 'pt',
+    // 'ro',
+    // 'ru',
+    // 'th',
+    // 'tr',
+    // 'uk',
+    // 'vi',
+];
+
+const HREFLANG_BY_CODE = {
+    cn: 'zh-CN',
+    jp: 'ja'
+};
+
+const URLS = LANGUAGES.map((code) => ({
+    code,
+    hreflang: HREFLANG_BY_CODE[code] || code,
+    lang: code, // backward-compatible alias for existing build scripts
+    url: code === DEFAULT_LANGUAGE ? SITE_URL : `${SITE_URL}${code}/`
+}));
+
+const ADDITIONAL_URLS = [
+    `${SITE_URL}llms.txt`
+];
+
+// Expected JSON-LD types that should be present on each generated page.
+// Keep this list in sync with `build/template.html` structured data scripts.
+// Note: MobileApplication is a subtype of SoftwareApplication and is acceptable
+const EXPECTED_JSON_LD_TYPES = [
+    'MobileApplication', // or 'SoftwareApplication' - MobileApplication is more specific
+    'Organization',
+    'WebSite',
+    'HowTo',
+    'FAQPage',
+    'WebPage',
+    'BreadcrumbList'
+];
+
+const INDEX_NOW_KEY = 'AYFKfXdneKb39d9QrphuXiNrWjpfe1';
+
+/** Yandex.Metrica counter id (single source; snippet below is built from this). */
+const YANDEX_METRIKA_ID = '104596093';
+
+/**
+ * Full Metrica embed HTML injected at build time into `template.html`.
+ * Keep loader URL, init options, and noscript pixel in one place.
+ */
+const YANDEX_METRIKA_SNIPPET = `<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+  (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+  })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=${YANDEX_METRIKA_ID}', 'ym');
+
+  ym(${YANDEX_METRIKA_ID}, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/${YANDEX_METRIKA_ID}" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->`;
+
+const AUTHOR = 'c-basso';
+const THEME_COLOR = '#0b0b0f';
+
+const SHARED_MANIFEST = {
+    start_url: '/',
+    scope: '/',
+    display: 'standalone',
+    background_color: THEME_COLOR,
+    theme_color: THEME_COLOR,
+    icons: [
+        {
+            src: '/img/logo.webp',
+            sizes: '512x512',
+            type: 'image/webp',
+            purpose: 'any'
+        }
+    ]
+};
+
+const SHARED_STRUCTURED_DATA = {
+    software_application: {
+        '@context': 'https://schema.org',
+        '@type': 'MobileApplication',
+        operatingSystem: 'iOS 16.7+',
+        image: `${SITE_URL}img/logo.webp`,
+        screenshot: `${SITE_URL}img/logo.webp`,
+        offers: {
+            '@type': 'Offer',
+            price: '0',
+            priceCurrency: 'USD',
+            category: 'Free',
+            availability: 'https://schema.org/InStock',
+            url: APP_STORE_URL
+        },
+        publisher: {
+            '@type': 'Organization',
+            name: AUTHOR,
+            url: SITE_URL
+        },
+        sameAs: [APP_STORE_URL]
+    },
+    organization: {
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        name: AUTHOR,
+        url: SITE_URL,
+        logo: `${SITE_URL}img/logo.webp`,
+        sameAs: [APP_STORE_URL]
+    },
+    website: {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        publisher: {
+            '@type': 'Organization',
+            name: AUTHOR,
+            url: SITE_URL
+        }
+    }
+};
+
+/** Site-wide meta duplicated across locales; merged at build time when needed. */
+const SHARED_SITE_META = {
+    author: AUTHOR,
+    app_store_id: String(APP_ID),
+    theme_color: THEME_COLOR,
+    apple_mobile_web_app_status_bar_style: 'black-translucent',
+    alternate_languages: [],
+    alternate_default: SITE_URL,
+    og_image_width: '1200',
+    og_image_height: '630',
+    og_type: 'website',
+    twitter_card: 'summary_large_image',
+    twitter_image_width: '1200',
+    twitter_image_height: '630',
+    twitter_site: '@cbasso',
+    twitter_creator: '@cbasso',
+    yandex_metrika_id: YANDEX_METRIKA_ID
+};
+
+// https://www.indexnow.org/searchengines.json
+const INDEX_NOW_ENGINES = [
+    'indexnow.yep.com',
+    'search.seznam.cz',
+    'searchadvisor.naver.com',
+    'indexnow.amazonbot.amazon',
+    'api.indexnow.org',
+    'yandex.com',
+    'bing.com'
+];
+
+module.exports = {
+    SITE_URL,
+    APP_ID,
+    APP_STORE_URL,
+    URLS,
+    DEFAULT_LANGUAGE,
+    LANGUAGES,
+    EXPECTED_JSON_LD_TYPES,
+    INDEX_NOW_KEY,
+    INDEX_NOW_ENGINES,
+    ADDITIONAL_URLS,
+    SHARED_SITE_META,
+    SHARED_MANIFEST,
+    SHARED_STRUCTURED_DATA,
+    YANDEX_METRIKA_ID,
+    YANDEX_METRIKA_SNIPPET
+};

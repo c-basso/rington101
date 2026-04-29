@@ -1,0 +1,18 @@
+{
+  "name": "Ringtone Maker - Free iPhone Ringtone Maker App | RingTon101",
+  "short_name": "RingTon101",
+  "description": "Free ringtone maker app for iPhone. The best ringtone maker for iPhone to create custom ringtones, mp3 ringtone maker, download and set personalized tones instantly. Works offline.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0f",
+  "theme_color": "#0b0b0f",
+  "icons": [
+    {
+      "src": "/img/logo.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}

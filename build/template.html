@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="{{meta.html_lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="{{meta.apple_mobile_web_app_status_bar_style}}">
+<meta name="apple-itunes-app" content="app-id={{meta.app_store_id}}">
+<title>{{meta.title}}</title>
+<meta name="description" content="{{meta.description}}" />
+<link rel="canonical" href="{{meta.canonical}}" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+
+    <!-- Alternate Language Links -->
+    {{#each meta.alternate_languages as |lang|}}
+    <link rel="alternate" hreflang="{{lang.hreflang}}" href="{{lang.url}}" />
+    {{/each}}
+    <link rel="alternate" hreflang="x-default" href="{{meta.alternate_default}}" />
+
+    <meta name="author" content="{{meta.author}}" />
+    <meta name="theme-color" content="{{meta.theme_color}}" />
+    <meta name="msapplication-TileColor" content="{{meta.theme_color}}" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="{{meta.og_type}}" />
+    <meta property="og:title" content="{{meta.og_title}}" />
+    <meta property="og:description" content="{{meta.og_description}}" />
+    <meta property="og:url" content="{{meta.og_url}}" />
+    <meta property="og:image" content="{{meta.og_image}}" />
+    <meta property="og:image:width" content="{{meta.og_image_width}}" />
+    <meta property="og:image:height" content="{{meta.og_image_height}}" />
+    <meta property="og:image:alt" content="{{meta.og_image_alt}}" />
+    <meta property="og:logo" content="{{meta.og_logo}}" />
+    <meta property="og:site_name" content="{{header.app_name}}" />
+    <meta property="og:locale" content="{{meta.og_locale}}" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="{{meta.twitter_card}}" />
+    <meta name="twitter:title" content="{{meta.twitter_title}}" />
+    <meta name="twitter:description" content="{{meta.twitter_description}}" />
+    <meta name="twitter:image" content="{{meta.twitter_image}}" />
+    <meta name="twitter:image:alt" content="{{meta.twitter_image_alt}}" />
+    <meta name="twitter:site" content="{{meta.twitter_site}}" />
+    <meta name="twitter:creator" content="{{meta.twitter_creator}}" />
+
+    <link rel="preconnect" href="{{meta.app_store_origin}}" />
+    <link rel="preconnect" href="https://mc.yandex.ru" />
+    <link rel="dns-prefetch" href="{{meta.app_store_origin}}" />
+    <link rel="dns-prefetch" href="https://mc.yandex.ru" />
+
+    <link rel="icon" href="{{head.favicon_data_uri}}" />
+    <link rel="apple-touch-icon" href="{{head.apple_touch_icon}}" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <meta name="application-name" content="{{header.app_name}} – {{header.app_name_suffix}}" />
+
+    <link rel="stylesheet" href="/style.css?v={{meta.version}}" />
+  </head>
+  <body>
+    <header class="container hero">
+      <nav aria-label="{{landing.nav_aria}}">
+        <a
+          href="{{header.download_url}}"
+          rel="noopener noreferrer"
+          target="_blank"
+          aria-label="{{header.download_aria_label}}"
+          class="logo-link"
+        >
+          <img
+            src="{{landing.hero_logo_src}}"
+            alt="{{header.logo_alt}}"
+            class="logo"
+            width="{{landing.hero_logo_width}}"
+            height="{{landing.hero_logo_height}}"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+      </nav>
+      <span class="badge">{{landing.hero_badge}}</span>
+      <h1>{{landing.hero_h1}}</h1>
+      <p class="lead">{{landing.hero_lead}}</p>
+      <div class="cta">
+        <a
+          class="btn"
+          href="{{header.download_url}}"
+          rel="noopener noreferrer"
+          target="_blank"
+          aria-label="{{landing.hero_cta_primary_aria}}"
+        >{{landing.hero_cta_primary}}</a>
+        <a class="btn secondary" href="#features" aria-label="{{landing.hero_cta_secondary_1_aria}}">{{landing.hero_cta_secondary_1}}</a>
+        <a class="btn secondary" href="#how-to-use" aria-label="{{landing.hero_cta_secondary_2_aria}}">{{landing.hero_cta_secondary_2}}</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="features" class="section">
+        <h2>{{landing.features_title}}</h2>
+        <p class="muted">{{landing.features_dek}}</p>
+        <div class="grid">
+          {{#each landing.features as |item|}}
+          <div class="card"><h3>{{item.title}}</h3><p>{{item.text}}</p></div>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>{{landing.what_title}}</h2>
+        <p class="muted">{{landing.what_dek}}</p>
+        <ul class="list">
+          {{#each landing.what_items as |item|}}
+          <li>{{item}}</li>
+          {{/each}}
+        </ul>
+      </section>
+
+      <section class="section" id="how-to-use">
+        <h2>{{landing.how_title}}</h2>
+        <p class="muted">{{landing.how_dek}}</p>
+        <div class="grid">
+          {{#each landing.how_cards as |card|}}
+          <div class="card">
+            <h3>{{card.title}}</h3>
+            <p>{{card.text}}</p>
+          </div>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>{{landing.why_title}}</h2>
+        <p class="muted">{{landing.why_dek}}</p>
+        <ul class="list">
+          {{#each landing.why_items as |item|}}
+          <li>{{item|unsafe_html}}</li>
+          {{/each}}
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>{{landing.faq_title}}</h2>
+        <div class="grid">
+          {{#each landing.faq_cards as |card|}}
+          <div class="card"><h3>{{card.q}}</h3><p>{{card.a}}</p></div>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>{{landing.final_title}}</h2>
+        <p class="muted">{{landing.final_dek}}</p>
+        <div class="cta">
+          <a
+            class="btn"
+            href="{{header.download_url}}"
+            rel="noopener noreferrer"
+            target="_blank"
+            aria-label="{{landing.final_cta_aria}}"
+          >{{landing.final_cta}}</a>
+        </div>
+        <p class="muted final-note">{{landing.final_note}}</p>
+      </section>
+    </main>
+
+    <footer class="container footer" role="contentinfo">
+      <div>{{footer.line_simple}}</div>
+      <nav aria-label="{{footer.nav_aria}}">
+        <div>
+          <a href="{{footer.terms_url}}" rel="noopener nofollow">{{footer.terms_link}}</a>
+          ·
+          <a href="{{footer.privacy_url}}" rel="noopener nofollow">{{footer.privacy_link}}</a>
+          ·
+          <a href="{{header.download_url}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a>
+        </div>
+      </nav>
+    </footer>
+
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+      {{seo.structured_data.software_application|json}}
+    </script>
+    <script type="application/ld+json">
+      {{seo.structured_data.organization|json}}
+    </script>
+    <script type="application/ld+json">
+      {{seo.structured_data.website|json}}
+    </script>
+    <script type="application/ld+json">
+      {{seo.structured_data.faqpage|json}}
+    </script>
+    <script type="application/ld+json">
+      {{seo.structured_data.howto|json}}
+    </script>
+    <script type="application/ld+json">
+      {{seo.structured_data.webpage|json}}
+    </script>
+    <script type="application/ld+json">
+      {{seo.structured_data.breadcrumb_list|json}}
+    </script>
+
+{{meta.yandex_metrika_snippet}}
+
+  </body>
+</html>
