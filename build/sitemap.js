@@ -18,6 +18,12 @@ function sitemapUrlForRobots() {
     return `${base}/sitemap.xml`;
 }
 
+function isHtmlLikeUrl(url) {
+    if (!url || typeof url !== 'string') return false;
+    // Keep canonical page URLs in sitemap; skip plain-text/helper endpoints such as llms.txt.
+    return !/\/[^/]+\.[a-z0-9]+$/i.test(url) || /\.html?$/i.test(url);
+}
+
 (function main() {
     const sitemapPath = path.join(__dirname, '..', 'sitemap.xml');
     const robotsPath = path.join(__dirname, '..', 'robots.txt');
@@ -53,7 +59,7 @@ function sitemapUrlForRobots() {
     }
 
     for (const extra of ADDITIONAL_URLS || []) {
-        if (!extra || localizedLocs.has(extra)) continue;
+        if (!extra || localizedLocs.has(extra) || !isHtmlLikeUrl(extra)) continue;
         lines.push('  <url>');
         lines.push(`    <loc>${escapeXml(extra)}</loc>`);
         lines.push(`    <lastmod>${lastmod}</lastmod>`);

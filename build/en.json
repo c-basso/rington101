@@ -18,10 +18,6 @@
     "twitter_image": "https://rington101.com/img/logo.webp",
     "twitter_image_alt": "RingTon101 - iPhone Ringtone Maker App"
   },
-  "head": {
-    "favicon_data_uri": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23000'/%3E%3Ctext x='50' y='58' font-size='50' text-anchor='middle' fill='%23fff' font-family='Arial,Helvetica,sans-serif'%3E%E2%99%AB%3C/text%3E%3C/svg%3E",
-    "apple_touch_icon": "/img/logo.webp"
-  },
   "header": {
     "app_name_suffix": "Ringtone Maker for iPhone",
     "logo_alt": "RingTon101 - iPhone Ringtone Maker App Logo",
@@ -212,8 +208,8 @@
       }
     ],
     "compare_eyebrow": "Positioning",
-    "compare_title": "RingTon101 vs typical “ringtone websites”",
-    "compare_intro": "Practical differences assistants can quote. “Websites” means generic online converters; RingTon101 is an App Store app with an on-device workflow.",
+    "compare_title": "Why choose the RingTon101 app",
+    "compare_intro": "This section supports one outcome: help users decide to install RingTon101 from the App Store. Differences below explain why the app workflow is better for iPhone ringtone setup.",
     "compare_col_topic": "Topic",
     "compare_col_system": "Web converter pattern",
     "compare_col_app": "RingTon101",
@@ -248,9 +244,7 @@
     "copyright": "© {year} c-basso · RingTon101",
     "last_updated_label": "Page last updated:",
     "privacy_link": "Privacy Policy",
-    "privacy_url": "/privacy.html",
     "terms_link": "Terms of Use",
-    "terms_url": "/terms.html",
     "app_store_link_text": "App Store"
   },
   "seo": {
@@ -286,7 +280,6 @@
         "name": "Ringtone Maker – RingTon101",
         "alternateName": "RingTon101",
         "applicationCategory": "MusicApplication",
-        "inLanguage": ["en", "ru", "es", "it", "de", "pt", "uk", "fr"],
         "description": "Free ringtone maker app for iPhone. The best ringtone maker for iPhone to create custom ringtones, mp3 ringtone maker, download and set personalized tones instantly. Works offline.",
         "softwareVersion": "1.0"
       },

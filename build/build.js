@@ -8,9 +8,14 @@ const {
     LANGUAGES,
     APP_ID,
     APP_STORE_URL,
+    LLMS_TXT_PATH,
+    PRIVACY_POLICY_PATH,
+    TERMS_OF_USE_PATH,
+    ADDITIONAL_URLS,
     SHARED_SITE_META,
     SHARED_MANIFEST,
     SHARED_STRUCTURED_DATA,
+    LLMS_TEMPLATE_LINES,
     YANDEX_METRIKA_SNIPPET
 } = require('./constants');
 
@@ -33,9 +38,79 @@ function getRequiredString(obj, keyPath) {
     return value;
 }
 
+function isPlainObject(value) {
+    return value !== null && typeof value === 'object' && !Array.isArray(value);
+}
+
+function deepMerge(base, override) {
+    if (!isPlainObject(base)) {
+        return JSON.parse(JSON.stringify(override));
+    }
+    if (!isPlainObject(override)) {
+        return JSON.parse(JSON.stringify(base));
+    }
+
+    const result = JSON.parse(JSON.stringify(base));
+    for (const [key, value] of Object.entries(override)) {
+        if (isPlainObject(value) && isPlainObject(result[key])) {
+            result[key] = deepMerge(result[key], value);
+        } else {
+            result[key] = JSON.parse(JSON.stringify(value));
+        }
+    }
+    return result;
+}
+
+function collectMissingPaths(base, candidate, currentPath = '') {
+    const missing = [];
+
+    if (Array.isArray(base)) {
+        if (!Array.isArray(candidate)) {
+            missing.push(currentPath || '(root)');
+            return missing;
+        }
+        const sharedLength = Math.min(base.length, candidate.length);
+        for (let i = 0; i < sharedLength; i += 1) {
+            const nextPath = `${currentPath}[${i}]`;
+            missing.push(...collectMissingPaths(base[i], candidate[i], nextPath));
+        }
+        return missing;
+    }
+
+    if (base !== null && typeof base === 'object') {
+        if (candidate === null || typeof candidate !== 'object' || Array.isArray(candidate)) {
+            missing.push(currentPath || '(root)');
+            return missing;
+        }
+        for (const key of Object.keys(base)) {
+            const nextPath = currentPath ? `${currentPath}.${key}` : key;
+            if (!(key in candidate)) {
+                missing.push(nextPath);
+                continue;
+            }
+            missing.push(...collectMissingPaths(base[key], candidate[key], nextPath));
+        }
+        return missing;
+    }
+
+    if (candidate === undefined || candidate === null) {
+        missing.push(currentPath || '(root)');
+        return missing;
+    }
+
+    if (typeof base === 'string' && typeof candidate !== 'string') {
+        missing.push(currentPath || '(root)');
+    }
+
+    return missing;
+}
+
 (function() {
     const urlsPath = path.join(__dirname, '..', 'urls.txt');
     const manifestPath = path.join(__dirname, '..', 'site.webmanifest');
+    const llmsTxtPath = path.join(__dirname, '..', LLMS_TXT_PATH);
+    const defaultLocaleJsonPath = path.join(__dirname, `${DEFAULT_LANGUAGE}.json`);
+    const defaultLocaleSource = JSON.parse(fs.readFileSync(defaultLocaleJsonPath, 'utf8'));
     const allUrls = new Set(URLS.map(({ url }) => url));
     let defaultLocaleData = null;
 
@@ -54,7 +129,21 @@ function getRequiredString(obj, keyPath) {
             }
             
             const template = fs.readFileSync(templatePath, 'utf8');
-            const data = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+            const localizedOverrides = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+            let data = localizedOverrides;
+            if (lang !== DEFAULT_LANGUAGE) {
+                const missingLocalePaths = collectMissingPaths(defaultLocaleSource, localizedOverrides);
+                if (missingLocalePaths.length > 0) {
+                    console.error(`❌ Locale validation failed for ${lang}.json`);
+                    console.error(`Missing required localized fields (${missingLocalePaths.length}):`);
+                    for (const missingPath of missingLocalePaths) {
+                        console.error(`  - ${missingPath}`);
+                    }
+                    throw new Error(`Locale ${lang}.json is incomplete. Fill all required keys before build.`);
+                }
+                const fallbackBase = defaultLocaleData || defaultLocaleSource;
+                data = deepMerge(fallbackBase, localizedOverrides);
+            }
             
             // Add build timestamp for cache busting
             const buildTimestamp = Date.now();
@@ -132,9 +221,7 @@ function getRequiredString(obj, keyPath) {
             getRequiredString(data, 'meta.canonical');
             getRequiredString(data, 'header.download_url');
             getRequiredString(data, 'footer.privacy_link');
-            getRequiredString(data, 'footer.privacy_url');
             getRequiredString(data, 'footer.terms_link');
-            getRequiredString(data, 'footer.terms_url');
 
             // Build JSON-LD objects from translation data to avoid hardcoded strings in template
             const stripHtml = (value) => {
@@ -454,10 +541,6 @@ function getRequiredString(obj, keyPath) {
         }
     }
 
-    fs.writeFileSync(urlsPath, Array.from(allUrls).join('\n'), 'utf8');
-    console.log(`✅ Successfully built urls.txt file`);
-    console.log(`📁 Output saved to: ${urlsPath}`);
-
     if (defaultLocaleData) {
         const manifestConfig = {
             ...(SHARED_MANIFEST || {}),
@@ -480,9 +563,49 @@ function getRequiredString(obj, keyPath) {
         fs.writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
         console.log(`✅ Successfully built site.webmanifest`);
         console.log(`📁 Output saved to: ${manifestPath}`);
+
+        const llmsNow = new Date().toISOString().slice(0, 10);
+        const llmsLanguages = Array.isArray(SHARED_STRUCTURED_DATA?.software_application?.inLanguage)
+            ? SHARED_STRUCTURED_DATA.software_application.inLanguage.join(', ')
+            : 'en';
+        const llmsTemplateLines = Array.isArray(LLMS_TEMPLATE_LINES)
+            ? LLMS_TEMPLATE_LINES
+            : [];
+        if (llmsTemplateLines.length === 0) {
+            throw new Error('Missing required build constant: LLMS_TEMPLATE_LINES');
+        }
+        const llmsTokens = {
+            app_name: defaultLocaleData.header?.app_name || '',
+            meta_description: defaultLocaleData.meta?.description || '',
+            privacy_url: PRIVACY_POLICY_PATH,
+            terms_url: TERMS_OF_USE_PATH,
+            languages: llmsLanguages,
+            author: defaultLocaleData.meta?.author || '',
+            site_url: SITE_URL,
+            app_store_url: APP_STORE_URL,
+            date_iso: llmsNow
+        };
+        const llmsBody = llmsTemplateLines
+            .map((line) => (typeof line === 'string'
+                ? line.replace(/\{([a-z_]+)\}/g, (_, key) => (key in llmsTokens ? llmsTokens[key] : `{${key}}`))
+                : ''))
+            .join('\n');
+
+        fs.writeFileSync(llmsTxtPath, llmsBody, 'utf8');
+        console.log(`✅ Successfully built ${LLMS_TXT_PATH}`);
+        console.log(`📁 Output saved to: ${llmsTxtPath}`);
     } else {
         console.warn('⚠️ Skipped site.webmanifest generation: default locale data not found');
     }
+
+    for (const extraUrl of ADDITIONAL_URLS || []) {
+        if (extraUrl && typeof extraUrl === 'string') {
+            allUrls.add(extraUrl);
+        }
+    }
+    fs.writeFileSync(urlsPath, Array.from(allUrls).join('\n'), 'utf8');
+    console.log(`✅ Successfully built urls.txt file`);
+    console.log(`📁 Output saved to: ${urlsPath}`);
 
     console.log();
 })();

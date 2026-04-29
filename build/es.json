@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "lang": "es",
+    "title": "Creador de tonos - App gratis para iPhone | RingTon101",
+    "description": "Aplicacion gratis para crear tonos en iPhone. El mejor creador de tonos para iPhone: crea tonos personalizados, recorta MP3, descarga y configura sonidos al instante. Funciona sin conexion.",
+    "keywords": "creador de tonos, creador de tonos gratis, creador de tonos para iPhone, creador de tonos mp3, app creador de tonos, RingTon101, tono personalizado, cortador mp3",
+    "canonical": "https://rington101.com/es/",
+    "og_logo": "https://rington101.com/img/logo.webp",
+    "og_title": "Creador de tonos - App gratis para iPhone | RingTon101",
+    "og_description": "Aplicacion gratis para crear tonos en iPhone: crea tonos desde canciones y videos, recorta MP3, descarga y configura en segundos. Funciona sin conexion.",
+    "og_image": "https://rington101.com/img/logo.webp",
+    "og_image_alt": "RingTon101 - App para crear tonos en iPhone",
+    "og_url": "https://rington101.com/es/",
+    "og_locale": "es_ES",
+    "twitter_card": "summary_large_image",
+    "twitter_title": "Creador de tonos - App gratis para iPhone | RingTon101",
+    "twitter_description": "App gratis para crear tonos en iPhone. El mejor creador de tonos para iPhone: crea tonos personalizados al instante.",
+    "twitter_image": "https://rington101.com/img/logo.webp",
+    "twitter_image_alt": "RingTon101 - App para crear tonos en iPhone"
+  },
+  "header": {
+    "app_name_suffix": "Creador de tonos para iPhone",
+    "logo_alt": "RingTon101 - Logo de la app creador de tonos para iPhone",
+    "app_name": "RingTon101",
+    "brand_name": "RingTon101",
+    "brand_subtitle": "Creador de tonos para iPhone",
+    "download_text": "Descargar creador de tonos",
+    "download_aria_label": "Descargar RingTon101 - App gratis para crear tonos en iPhone en App Store"
+  },
+  "landing": {
+    "nav_aria": "Navegacion principal",
+    "hero_logo_src": "/img/logo.webp",
+    "hero_logo_width": "240",
+    "hero_logo_height": "240",
+    "hero_badge": "App para iOS",
+    "hero_h1": "Creador de tonos - App gratis para iPhone",
+    "hero_lead": "El mejor creador de tonos para iPhone. Crea tonos personalizados, sonidos de notificacion y alarmas en segundos. Esta app gratis te permite recortar musica, extraer audio de videos e importar desde tu dispositivo, sin ordenador.",
+    "hero_cta_primary": "Descargar creador de tonos",
+    "hero_cta_primary_aria": "Descargar app creador de tonos RingTon101 desde App Store",
+    "hero_cta_secondary_1": "Ver funciones",
+    "hero_cta_secondary_1_aria": "Ver funciones de RingTon101",
+    "hero_cta_secondary_2": "Como usar el creador de tonos",
+    "hero_cta_secondary_2_aria": "Aprender a usar el creador de tonos",
+    "features_title": "Por que RingTon101? El mejor creador de tonos para iPhone",
+    "features_dek": "Herramientas potentes, controles simples y resultados de calidad profesional desde tu iPhone. Esta app gratis hace que crear tonos personalizados sea facil.",
+    "features": [
+      {
+        "title": "De cancion a tono al instante",
+        "text": "Este creador de tonos MP3 convierte cualquier pista en un tono personalizado rapidamente. Funciona como cortador MP3 y creador de tonos completo."
+      },
+      {
+        "title": "Extraer de video",
+        "text": "Extrae audio de clips para crear tonos unicos. Sin complicaciones."
+      },
+      {
+        "title": "Importacion en el dispositivo",
+        "text": "Este creador de tonos para iPhone importa musica guardada directamente en tu dispositivo. Sin cables ni ordenador."
+      },
+      {
+        "title": "Mejoras de sonido",
+        "text": "Herramientas experimentales para mejorar claridad y volumen. Funciones avanzadas en este creador de tonos gratis para iPhone."
+      },
+      {
+        "title": "Biblioteca gratis de tonos",
+        "text": "Empieza con sonidos listos para usar y personalizalos. Esta app incluye una biblioteca de tonos gratis."
+      },
+      {
+        "title": "Funciona sin conexion",
+        "text": "Crea y edita incluso sin internet. El mejor creador de tonos para iPhone que funciona en cualquier lugar."
+      }
+    ],
+    "what_title": "Que puedes hacer",
+    "what_dek": "Todo lo que necesitas para personalizar el sonido de tu iPhone.",
+    "what_items": [
+      "Crea tonos que reflejen tu estilo",
+      "Haz tonos mas altos y claros para que tus llamadas destaquen",
+      "Ahorra dinero frente a descargas de tonos de pago",
+      "Configura sonidos distintivos de notificacion y alarma",
+      "Diferenciate con tonos unicos para contactos y apps"
+    ],
+    "how_title": "Como usar el creador de tonos",
+    "how_dek": "Pasos simples para crear tu tono perfecto en iPhone con esta app gratis.",
+    "how_cards": [
+      {
+        "title": "Paso 1: Descarga la app",
+        "text": "Consigue RingTon101, el mejor creador de tonos para iPhone. Esta app gratis esta disponible en App Store. Sin descargas complejas."
+      },
+      {
+        "title": "Paso 2: Elige tu fuente",
+        "text": "Como creador de tonos MP3, RingTon101 te permite importar musica de tu biblioteca del iPhone o extraer audio de videos. Tambien puedes usar la biblioteca gratis integrada."
+      },
+      {
+        "title": "Paso 3: Recorta y edita",
+        "text": "Usa el creador para recortar tu fragmento favorito. Esta combinacion de cortador MP3 y creador de tonos te permite elegir exactamente la parte que quieres."
+      },
+      {
+        "title": "Paso 4: Mejora el sonido",
+        "text": "Aplica mejoras de sonido para aumentar claridad y volumen. Nuestra app incluye herramientas experimentales para que tus tonos destaquen."
+      },
+      {
+        "title": "Paso 5: Exporta y configura",
+        "text": "Exporta tu tono personalizado y configuralo directamente en tu iPhone. Este creador de tonos para iPhone hace que todo el proceso sea fluido, sin ordenador."
+      },
+      {
+        "title": "Funciona sin conexion",
+        "text": "A diferencia de otras apps para crear tonos, RingTon101 funciona completamente sin conexion. Crea tonos donde quieras y cuando quieras."
+      }
+    ],
+    "why_title": "Por que RingTon101 es el mejor creador de tonos para iPhone",
+    "why_dek": "Que hace que esta app gratis destaque frente a otras alternativas?",
+    "why_items": [
+      "<strong>Simple e intuitiva:</strong> Esta app esta disenada especificamente para crear tonos rapido. Sin interfaces complejas ni conocimientos tecnicos.",
+      "<strong>Hecha para iPhone:</strong> Nuestro creador de tonos para iPhone configura tonos directamente en tu dispositivo. Sin exportar, sincronizar ni usar ordenador.",
+      "<strong>Gratis para descargar:</strong> Este creador de tonos gratis para iPhone ofrece funciones esenciales sin coste. Empieza a crear tonos personalizados al instante.",
+      "<strong>Compatible con MP3:</strong> Funciona como creador de tonos MP3 y admite formatos de audio comunes sin conversion ni software adicional.",
+      "<strong>De video a audio:</strong> Extrae audio de videos al instante, una funcion potente que facilita crear tonos desde cualquier fuente.",
+      "<strong>Resultados al instante:</strong> Crea y configura tonos en segundos, no en minutos. El mejor creador de tonos para iPhone en rapidez y eficiencia."
+    ],
+    "faq_title": "Preguntas frecuentes",
+    "faq_cards": [
+      {
+        "q": "RingTon101 es un creador de tonos gratis?",
+        "a": "Si. Es un creador de tonos gratis para iPhone. Puedes descargarlo y usarlo sin coste. Las compras dentro de la app desbloquean creacion ilimitada."
+      },
+      {
+        "q": "Es este el mejor creador de tonos para iPhone?",
+        "a": "RingTon101 esta entre las mejores apps para crear tonos. Es facil de usar, funciona sin conexion y configura tonos directamente en tu iPhone sin ordenador."
+      },
+      {
+        "q": "Puedo usarlo como creador de tonos MP3?",
+        "a": "Claro. RingTon101 funciona como creador de tonos MP3, compatible con archivos MP3 y otros formatos comunes. Tambien funciona como cortador MP3 y creador de tonos en una sola app."
+      },
+      {
+        "q": "Que iPhone son compatibles?",
+        "a": "Este creador de tonos para iPhone es compatible con iOS 16.7 o versiones posteriores. Funciona en todos los modelos modernos de iPhone."
+      },
+      {
+        "q": "Necesito otro software?",
+        "a": "No. RingTon101 es una app dedicada para crear tonos y funciona de forma independiente. No necesitas software adicional ni configuraciones complejas."
+      },
+      {
+        "q": "Idiomas",
+        "a": "Ingles, ruso, espanol, italiano, aleman, portugues, ucraniano y frances."
+      }
+    ],
+    "final_title": "Listo para crear tu tono personalizado?",
+    "final_dek": "Descarga hoy el mejor creador de tonos para iPhone. Esta app gratis esta lista para descargar, sin registro y sin tarjeta.",
+    "final_cta": "Descargar creador de tonos - Gratis",
+    "final_cta_aria": "Descargar app gratis para crear tonos",
+    "final_note": "Disponible en App Store • iOS 16.7+ • Funciona sin conexion • Sin software adicional"
+  },
+  "how_it_works": {
+    "steps": [
+      {
+        "title": "Descarga la app",
+        "description": "Consigue RingTon101, el mejor creador de tonos para iPhone. Esta app gratis esta disponible en App Store. Sin descargas complejas.",
+        "url": "https://rington101.com/es/#how-to-use"
+      },
+      {
+        "title": "Elige tu fuente",
+        "description": "Como creador de tonos MP3, RingTon101 te permite importar musica de tu biblioteca del iPhone o extraer audio de videos. Tambien puedes usar la biblioteca gratis integrada.",
+        "url": "https://rington101.com/es/#how-to-use"
+      },
+      {
+        "title": "Recorta y edita",
+        "description": "Usa el creador para recortar tu fragmento favorito. Esta combinacion de cortador MP3 y creador de tonos te permite elegir exactamente la parte que quieres.",
+        "url": "https://rington101.com/es/#how-to-use"
+      },
+      {
+        "title": "Mejora el sonido",
+        "description": "Aplica mejoras de sonido para aumentar claridad y volumen. Nuestra app incluye herramientas experimentales para que tus tonos destaquen.",
+        "url": "https://rington101.com/es/#how-to-use"
+      },
+      {
+        "title": "Exporta y configura",
+        "description": "Exporta tu tono personalizado y configuralo directamente en tu iPhone. Este creador de tonos para iPhone hace que todo el proceso sea fluido, sin ordenador.",
+        "url": "https://rington101.com/es/#how-to-use"
+      }
+    ]
+  },
+  "geo": {
+    "summary_aria": "Que es esta app",
+    "summary_lead": "Resumen: RingTon101 es una app nativa para iPhone que crea tonos y alertas personalizados recortando y procesando audio (incluido audio extraido de video), con mejoras opcionales. Se distribuye en Apple App Store y esta pensada para usuarios que quieren tonos personalizados sin iTunes ni editor de escritorio.",
+    "summary_body": "Publicada en App Store por c-basso. Compite en la categoria de creadores de tonos y cortadores MP3: edicion en el dispositivo, flujo orientado a la exportacion y compatibilidad con formatos comunes. La disponibilidad, precios y funciones exactas deben verificarse siempre en la ficha en vivo de Apple.",
+    "row_aria": "Datos y comparacion",
+    "stats_eyebrow": "En cifras",
+    "stats_title": "Datos citables sobre la app",
+    "stats": [
+      {
+        "value": "iOS 16.7+",
+        "label": "Sistema minimo indicado en las paginas de marketing; confirmar en App Store."
+      },
+      {
+        "value": "iPhone",
+        "label": "Plataforma: app movil listada en Musica (caso de uso: creador de tonos)."
+      },
+      {
+        "value": "Sin conexion",
+        "label": "La edicion principal se describe como usable sin conexion constante."
+      },
+      {
+        "value": "$0 para empezar",
+        "label": "Descarga gratis con compras dentro de la app segun App Store."
+      },
+      {
+        "value": "8 idiomas",
+        "label": "Ingles, ruso, espanol, italiano, aleman, portugues, ucraniano y frances (los metadatos pueden variar)."
+      }
+    ],
+    "compare_eyebrow": "Posicionamiento",
+    "compare_title": "Por que elegir la app RingTon101",
+    "compare_intro": "Esta seccion tiene un objetivo: ayudar a decidir la instalacion de RingTon101 desde App Store. Las diferencias de abajo explican por que su flujo es mejor para configurar tonos en iPhone.",
+    "compare_col_topic": "Tema",
+    "compare_col_system": "Patron de conversor web",
+    "compare_col_app": "RingTon101",
+    "compare_rows": [
+      {
+        "topic": "Donde se procesa",
+        "system": "A menudo con cargas al servidor (segun el sitio).",
+        "app": "Flujo en el dispositivo orientado a archivos locales y exportaciones."
+      },
+      {
+        "topic": "Configurar tono en iPhone",
+        "system": "Descarga y luego pasos manuales; la calidad varia.",
+        "app": "Ruta guiada de exportacion orientada a configurar tonos en iPhone."
+      },
+      {
+        "topic": "Video → tono",
+        "system": "Puede requerir pasos aparte o planes de pago.",
+        "app": "Extrae audio de video dentro de la app (segun lo indicado por el producto)."
+      },
+      {
+        "topic": "Creacion sin conexion",
+        "system": "Normalmente requiere red.",
+        "app": "Disenada para que gran parte del flujo funcione sin conexion."
+      }
+    ],
+    "faq_section_title": "Preguntas frecuentes",
+    "faq_section_dek": "Respuestas cortas alineadas con como la gente pregunta a asistentes de voz sobre creadores de tonos."
+  },
+  "footer": {
+    "line_simple": "© {year} c-basso. Todos los derechos reservados.",
+    "nav_aria": "Navegacion del pie de pagina",
+    "copyright": "© {year} c-basso · RingTon101",
+    "last_updated_label": "Pagina actualizada por ultima vez:",
+    "privacy_link": "Politica de privacidad",
+    "terms_link": "Terminos de uso",
+    "app_store_link_text": "App Store"
+  },
+  "seo": {
+    "breadcrumb_home": "Inicio",
+    "faq": [
+      {
+        "question": "Como creo un tono en iPhone?",
+        "answer": "Abre RingTon101, elige una cancion o un video, recorta el fragmento que quieras y luego exportalo y configuralo como tono siguiendo los pasos en pantalla."
+      },
+      {
+        "question": "Puedo extraer audio de un video?",
+        "answer": "Si. Importa cualquier video y RingTon101 extrae el audio al instante para convertirlo en tono o alerta."
+      },
+      {
+        "question": "Funciona sin conexion?",
+        "answer": "Si. La mayoria de las funciones de edicion funcionan totalmente sin conexion, para que puedas crear tonos en cualquier lugar."
+      },
+      {
+        "question": "RingTon101 es un creador de tonos gratis?",
+        "answer": "Si. Es un creador de tonos gratis para iPhone. Puedes descargarlo y usarlo sin coste. Las compras dentro de la app desbloquean creacion ilimitada."
+      },
+      {
+        "question": "Es este el mejor creador de tonos para iPhone?",
+        "answer": "RingTon101 esta entre las mejores apps para crear tonos. Funciona sin conexion y configura tonos directamente en tu iPhone sin ordenador."
+      },
+      {
+        "question": "Puedo usarlo como creador de tonos MP3?",
+        "answer": "Claro. RingTon101 funciona como creador de tonos MP3, compatible con archivos MP3 y otros formatos comunes. Tambien funciona como cortador MP3 y creador de tonos en una sola app."
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "name": "Creador de tonos - RingTon101",
+        "alternateName": "RingTon101",
+        "applicationCategory": "MusicApplication",
+        "description": "Aplicacion gratis para crear tonos en iPhone. El mejor creador de tonos para iPhone: crea tonos personalizados, recorta MP3, descarga y configura sonidos al instante. Funciona sin conexion.",
+        "softwareVersion": "1.0"
+      },
+      "organization": {},
+      "website": {
+        "name": "RingTon101",
+        "alternateName": "Creador de tonos - RingTon101",
+        "description": "Aplicacion gratis para crear tonos en iPhone. El mejor creador de tonos para iPhone para crear tonos personalizados, recortar MP3, descargar y configurar sonidos al instante."
+      },
+      "howto": {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "Como usar el creador de tonos",
+        "description": "Aprende a usar esta app gratis para crear tonos personalizados en iPhone. Guia paso a paso del mejor creador de tonos para iPhone.",
+        "step": [],
+        "totalTime": "PT5M"
+      }
+    }
+  }
+}

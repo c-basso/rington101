@@ -1,25 +1,29 @@
 const SITE_URL = "https://rington101.com/";
 const APP_ID = '6742054029';
 const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
+const LLMS_TXT_PATH = 'llms.txt';
+const LLMS_TXT_URL = `${SITE_URL}${LLMS_TXT_PATH}`;
+const PRIVACY_POLICY_PATH = '/privacy.html';
+const TERMS_OF_USE_PATH = '/terms.html';
 
 const DEFAULT_LANGUAGE = 'en';
 
 const LANGUAGES = [
     DEFAULT_LANGUAGE,
-    // 'de',
-    // 'es',
-    // 'fr',
-    // 'it',
-    // 'ko',
-    // 'nl',
-    // 'pl',
-    // 'pt',
-    // 'ro',
-    // 'ru',
-    // 'th',
-    // 'tr',
-    // 'uk',
-    // 'vi',
+    'de',
+    'es',
+    'fr',
+    'it',
+    'ko',
+    'nl',
+    'pl',
+    'pt',
+    'ro',
+    'ru',
+    'th',
+    'tr',
+    'uk',
+    'vi',
 ];
 
 const HREFLANG_BY_CODE = {
@@ -35,7 +39,7 @@ const URLS = LANGUAGES.map((code) => ({
 }));
 
 const ADDITIONAL_URLS = [
-    `${SITE_URL}llms.txt`
+    LLMS_TXT_URL
 ];
 
 // Expected JSON-LD types that should be present on each generated page.
@@ -97,6 +101,7 @@ const SHARED_STRUCTURED_DATA = {
     software_application: {
         '@context': 'https://schema.org',
         '@type': 'MobileApplication',
+        inLanguage: [...LANGUAGES],
         operatingSystem: 'iOS 16.7+',
         image: `${SITE_URL}img/logo.webp`,
         screenshot: `${SITE_URL}img/logo.webp`,
@@ -134,6 +139,39 @@ const SHARED_STRUCTURED_DATA = {
     }
 };
 
+const LLMS_TEMPLATE_LINES = [
+    '# {app_name}',
+    '',
+    '> {meta_description}',
+    '',
+    '## Main Sections',
+    '',
+    '- [Home](/): Product overview, features, FAQ, and App Store download.',
+    `- [Privacy Policy](${PRIVACY_POLICY_PATH}): Data collection and privacy information.`,
+    `- [Terms of Use](${TERMS_OF_USE_PATH}): Legal terms for using the website and app.`,
+    '',
+    '## Key Facts',
+    '',
+    '- Platform: iPhone (iOS 16.7+)',
+    '- Distribution: Apple App Store',
+    '- Pricing: Free download with optional in-app purchases',
+    '- Core workflows: Audio trim/edit, video-to-audio extraction, offline-capable editing',
+    '- Languages: {languages}',
+    '',
+    '## Entity Context',
+    '',
+    '- Product: {app_name}',
+    '- Category: Mobile ringtone maker and audio editor',
+    '- Publisher: {author}',
+    '- Website: {site_url}',
+    '- App Store: {app_store_url}',
+    '',
+    '## Last Updated',
+    '',
+    '{date_iso}',
+    ''
+];
+
 /** Site-wide meta duplicated across locales; merged at build time when needed. */
 const SHARED_SITE_META = {
     author: AUTHOR,
@@ -168,6 +206,10 @@ module.exports = {
     SITE_URL,
     APP_ID,
     APP_STORE_URL,
+    LLMS_TXT_PATH,
+    LLMS_TXT_URL,
+    PRIVACY_POLICY_PATH,
+    TERMS_OF_USE_PATH,
     URLS,
     DEFAULT_LANGUAGE,
     LANGUAGES,
@@ -178,6 +220,7 @@ module.exports = {
     SHARED_SITE_META,
     SHARED_MANIFEST,
     SHARED_STRUCTURED_DATA,
+    LLMS_TEMPLATE_LINES,
     YANDEX_METRIKA_ID,
     YANDEX_METRIKA_SNIPPET
 };

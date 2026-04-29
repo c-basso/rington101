@@ -50,8 +50,8 @@
     <link rel="dns-prefetch" href="{{meta.app_store_origin}}" />
     <link rel="dns-prefetch" href="https://mc.yandex.ru" />
 
-    <link rel="icon" href="{{head.favicon_data_uri}}" />
-    <link rel="apple-touch-icon" href="{{head.apple_touch_icon}}" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23000'/%3E%3Ctext x='50' y='58' font-size='50' text-anchor='middle' fill='%23fff' font-family='Arial,Helvetica,sans-serif'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="/img/logo.webp" />
     <link rel="manifest" href="/site.webmanifest" />
 
     <meta name="application-name" content="{{header.app_name}} – {{header.app_name_suffix}}" />
@@ -96,6 +96,51 @@
     </header>
 
     <main class="container">
+      <section class="section geo-summary" aria-label="{{geo.summary_aria}}">
+        <h2>{{header.brand_name}}</h2>
+        <p class="muted">{{geo.summary_lead}}</p>
+        <p class="muted">{{geo.summary_body}}</p>
+      </section>
+
+      <section class="section">
+        <p class="section-eyebrow">{{geo.stats_eyebrow}}</p>
+        <h2>{{geo.stats_title}}</h2>
+        <div class="grid">
+          {{#each geo.stats as |item|}}
+          <div class="card">
+            <h3>{{item.value}}</h3>
+            <p>{{item.label}}</p>
+          </div>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="section-eyebrow">{{geo.compare_eyebrow}}</p>
+        <h2>{{geo.compare_title}}</h2>
+        <p class="muted">{{geo.compare_intro}}</p>
+        <div class="table-wrap" role="region" aria-label="{{geo.row_aria}}">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">{{geo.compare_col_topic}}</th>
+                <th scope="col">{{geo.compare_col_system}}</th>
+                <th scope="col">{{geo.compare_col_app}}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {{#each geo.compare_rows as |row|}}
+              <tr>
+                <th scope="row">{{row.topic}}</th>
+                <td>{{row.system}}</td>
+                <td>{{row.app}}</td>
+              </tr>
+              {{/each}}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <section id="features" class="section">
         <h2>{{landing.features_title}}</h2>
         <p class="muted">{{landing.features_dek}}</p>
@@ -140,7 +185,8 @@
       </section>
 
       <section class="section">
-        <h2>{{landing.faq_title}}</h2>
+        <h2>{{geo.faq_section_title}}</h2>
+        <p class="muted">{{geo.faq_section_dek}}</p>
         <div class="grid">
           {{#each landing.faq_cards as |card|}}
           <div class="card"><h3>{{card.q}}</h3><p>{{card.a}}</p></div>
@@ -166,11 +212,12 @@
 
     <footer class="container footer" role="contentinfo">
       <div>{{footer.line_simple}}</div>
+      <div>{{footer.last_updated_label}} <time datetime="{{footer.last_updated_iso}}">{{footer.last_updated_iso}}</time></div>
       <nav aria-label="{{footer.nav_aria}}">
         <div>
-          <a href="{{footer.terms_url}}" rel="noopener nofollow">{{footer.terms_link}}</a>
+          <a href="/terms.html" rel="noopener">{{footer.terms_link}}</a>
           ·
-          <a href="{{footer.privacy_url}}" rel="noopener nofollow">{{footer.privacy_link}}</a>
+          <a href="/privacy.html" rel="noopener">{{footer.privacy_link}}</a>
           ·
           <a href="{{header.download_url}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a>
         </div>

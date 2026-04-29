@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "lang": "de",
+    "html_lang": "de",
+    "title": "Ringtone Maker - Kostenlose iPhone Ringtone-App | RingTon101",
+    "description": "Kostenlose Ringtone-Maker-App fur iPhone. Erstelle eigene Klingeltone, schneide MP3-Dateien, lade Tone herunter und setze sie sofort. Funktioniert offline.",
+    "keywords": "ringtone maker, kostenloser ringtone maker, iPhone klingelton app, mp3 ringtone maker, klingelton erstellen, RingTon101, eigener klingelton, mp3 cutter",
+    "canonical": "https://rington101.com/de/",
+    "og_logo": "https://rington101.com/img/logo.webp",
+    "og_title": "Ringtone Maker - Kostenlose iPhone Ringtone-App | RingTon101",
+    "og_description": "Kostenlose iPhone-Ringtone-App: eigene Klingeltone aus Songs und Videos erstellen, MP3 schneiden, schnell exportieren und setzen. Offline nutzbar.",
+    "og_image": "https://rington101.com/img/logo.webp",
+    "og_image_alt": "RingTon101 - iPhone Ringtone Maker App",
+    "og_url": "https://rington101.com/de/",
+    "og_locale": "de_DE",
+    "twitter_card": "summary_large_image",
+    "twitter_title": "Ringtone Maker - Kostenlose iPhone Ringtone-App | RingTon101",
+    "twitter_description": "Kostenlose Ringtone-Maker-App fur iPhone. Klingeltone in Sekunden erstellen und direkt verwenden.",
+    "twitter_image": "https://rington101.com/img/logo.webp",
+    "twitter_image_alt": "RingTon101 - iPhone Ringtone Maker App"
+  },
+  "header": {
+    "app_name_suffix": "Ringtone Maker fur iPhone",
+    "logo_alt": "RingTon101 - iPhone Ringtone Maker App Logo",
+    "app_name": "RingTon101",
+    "brand_name": "RingTon101",
+    "brand_subtitle": "Ringtone Maker fur iPhone",
+    "download_text": "Ringtone Maker herunterladen",
+    "download_aria_label": "RingTon101 - kostenlose iPhone Ringtone-App im App Store herunterladen"
+  },
+  "landing": {
+    "nav_aria": "Hauptnavigation",
+    "hero_logo_src": "/img/logo.webp",
+    "hero_logo_width": "240",
+    "hero_logo_height": "240",
+    "hero_badge": "iOS App",
+    "hero_h1": "Ringtone Maker - Kostenlose iPhone Ringtone-App",
+    "hero_lead": "Der beste Ringtone Maker fur iPhone. Erstelle personliche Klingeltone, Benachrichtigungstone und Alarmtone in Sekunden. Mit dieser kostenlosen App kannst du Musik schneiden, Audio aus Videos extrahieren und Dateien direkt vom Geraet importieren - ohne Computer.",
+    "hero_cta_primary": "Ringtone Maker herunterladen",
+    "hero_cta_primary_aria": "RingTon101 Ringtone Maker App aus dem App Store herunterladen",
+    "hero_cta_secondary_1": "Funktionen ansehen",
+    "hero_cta_secondary_1_aria": "RingTon101 Funktionen anzeigen",
+    "hero_cta_secondary_2": "So funktioniert es",
+    "hero_cta_secondary_2_aria": "Lernen, wie der Ringtone Maker funktioniert",
+    "features_title": "Warum RingTon101? Der beste Ringtone Maker fur iPhone",
+    "features_dek": "Leistungsstarke Tools, einfache Bedienung und Ergebnisse in Profi-Qualitat - direkt auf deinem iPhone.",
+    "features": [
+      {
+        "title": "Sofort von Song zu Klingelton",
+        "text": "Wandle jeden Track schnell in einen eigenen Ton um. Funktioniert als kompletter MP3-Cutter und Ringtone Maker."
+      },
+      {
+        "title": "Audio aus Video extrahieren",
+        "text": "Ziehe Audio aus Clips, um einzigartige Tone zu erstellen. Schnell und unkompliziert."
+      },
+      {
+        "title": "Import direkt vom Geraet",
+        "text": "Importiere Musik direkt von deinem iPhone. Keine Kabel und kein Computer erforderlich."
+      },
+      {
+        "title": "Klangverbesserungen",
+        "text": "Experimentelle Tools fur mehr Klarheit und Lautstarke."
+      },
+      {
+        "title": "Kostenlose Tonbibliothek",
+        "text": "Starte mit fertigen Sounds und passe sie individuell an."
+      },
+      {
+        "title": "Funktioniert offline",
+        "text": "Erstelle und bearbeite Tone auch ohne Internetverbindung."
+      }
+    ],
+    "what_title": "Was du machen kannst",
+    "what_dek": "Alles, was du brauchst, um den Sound deines iPhones zu personalisieren.",
+    "what_items": [
+      "Klingeltone erstellen, die zu deinem Stil passen",
+      "Lautere und klarere Tone fur eingehende Anrufe",
+      "Geld sparen im Vergleich zu bezahlten Klingelton-Downloads",
+      "Eigene Benachrichtigungs- und Alarmtone setzen",
+      "Mit individuellen Tonen fur Kontakte und Apps hervorstechen"
+    ],
+    "how_title": "So nutzt du den Ringtone Maker",
+    "how_dek": "Einfache Schritte zu deinem perfekten iPhone-Klingelton.",
+    "how_cards": [
+      {
+        "title": "Schritt 1: App herunterladen",
+        "text": "Lade RingTon101 aus dem App Store herunter und starte sofort."
+      },
+      {
+        "title": "Schritt 2: Quelle auswahlen",
+        "text": "Importiere Musik aus deiner iPhone-Mediathek oder extrahiere Audio aus Videos."
+      },
+      {
+        "title": "Schritt 3: Schneiden und bearbeiten",
+        "text": "Markiere den gewunschten Abschnitt und bearbeite ihn exakt."
+      },
+      {
+        "title": "Schritt 4: Klang verbessern",
+        "text": "Nutze Klangtools, um Lautstarke und Klarheit zu optimieren."
+      },
+      {
+        "title": "Schritt 5: Exportieren und setzen",
+        "text": "Exportiere deinen Klingelton und setze ihn direkt auf dem iPhone."
+      },
+      {
+        "title": "Offline nutzbar",
+        "text": "Viele Bearbeitungsfunktionen funktionieren komplett ohne Internet."
+      }
+    ],
+    "why_title": "Warum RingTon101 die beste Wahl fur iPhone ist",
+    "why_dek": "Was unterscheidet RingTon101 von anderen Klingelton-Apps?",
+    "why_items": [
+      "<strong>Einfach und intuitiv:</strong> Schnell Klingeltone erstellen, ohne komplizierte Menus.",
+      "<strong>Fur iPhone optimiert:</strong> Setze Tone direkt auf deinem Geraet.",
+      "<strong>Kostenloser Einstieg:</strong> Kernfunktionen ohne Kosten nutzen.",
+      "<strong>MP3-Unterstutzung:</strong> Gangkige Audioformate ohne Zusatztools verarbeiten.",
+      "<strong>Video zu Audio:</strong> Audio direkt aus Videos extrahieren.",
+      "<strong>Schnelle Ergebnisse:</strong> In Sekunden statt Minuten zum fertigen Ton."
+    ],
+    "faq_title": "Haufige Fragen",
+    "faq_cards": [
+      {
+        "q": "Ist RingTon101 kostenlos?",
+        "a": "Ja. Die App ist kostenlos nutzbar. Optionale In-App-Kaufe schalten unbegrenzte Erstellung frei."
+      },
+      {
+        "q": "Ist das ein guter Ringtone Maker fur iPhone?",
+        "a": "Ja. RingTon101 ist einfach, funktioniert offline und ist auf iPhone-Workflows ausgelegt."
+      },
+      {
+        "q": "Kann ich MP3-Dateien verwenden?",
+        "a": "Ja, RingTon101 unterstutzt MP3 und andere ubliche Formate."
+      },
+      {
+        "q": "Welche iPhones werden unterstutzt?",
+        "a": "Die App unterstutzt iOS 16.7 oder neuer."
+      },
+      {
+        "q": "Brauche ich zusatzliche Software?",
+        "a": "Nein. Die App funktioniert eigenstandig ohne Computer oder weitere Tools."
+      },
+      {
+        "q": "Sprachen",
+        "a": "Englisch, Russisch, Spanisch, Italienisch, Deutsch, Portugiesisch, Ukrainisch und Franzosisch."
+      }
+    ],
+    "final_title": "Bereit fur deinen eigenen Klingelton?",
+    "final_dek": "Lade den Ringtone Maker fur iPhone herunter und starte sofort - ohne Registrierung.",
+    "final_cta": "Ringtone Maker kostenlos herunterladen",
+    "final_cta_aria": "Kostenlose Ringtone-Maker-App herunterladen",
+    "final_note": "Im App Store verfugbar - iOS 16.7+ - offline nutzbar - keine Zusatzsoftware erforderlich"
+  },
+  "how_it_works": {
+    "steps": [
+      {
+        "title": "App herunterladen",
+        "description": "Lade RingTon101 aus dem App Store herunter.",
+        "url": "https://rington101.com/de/#how-to-use"
+      },
+      {
+        "title": "Quelle auswahlen",
+        "description": "Musik importieren oder Audio aus Videos extrahieren.",
+        "url": "https://rington101.com/de/#how-to-use"
+      },
+      {
+        "title": "Schneiden und bearbeiten",
+        "description": "Wahle den passenden Abschnitt und bearbeite ihn.",
+        "url": "https://rington101.com/de/#how-to-use"
+      },
+      {
+        "title": "Klang verbessern",
+        "description": "Optimiere Klarheit und Lautstarke fur bessere Ergebnisse.",
+        "url": "https://rington101.com/de/#how-to-use"
+      },
+      {
+        "title": "Exportieren und setzen",
+        "description": "Exportiere den Ton und setze ihn direkt auf dem iPhone.",
+        "url": "https://rington101.com/de/#how-to-use"
+      }
+    ]
+  },
+  "geo": {
+    "summary_aria": "Was diese App ist",
+    "summary_lead": "Kurzfassung: RingTon101 ist eine native iPhone-App fur benutzerdefinierte Klingel- und Benachrichtigungstone. Audio wird zugeschnitten und bearbeitet, optional auch aus Videos extrahiert.",
+    "summary_body": "Verfugbar im Apple App Store. Fokus auf Bearbeitung direkt auf dem Geraet, Export-Workflow und Unterstutzung ganguiger Formate.",
+    "row_aria": "Fakten und Vergleich",
+    "stats_eyebrow": "Auf einen Blick",
+    "stats_title": "Wichtige Fakten zur App",
+    "stats": [
+      {
+        "value": "iOS 16.7+",
+        "label": "Mindestversion laut Marketingseite."
+      },
+      {
+        "value": "iPhone",
+        "label": "Plattform: iPhone-App im Musik-Kontext."
+      },
+      {
+        "value": "Offline",
+        "label": "Kernfunktionen konnen ohne permanente Verbindung genutzt werden."
+      },
+      {
+        "value": "$0 Start",
+        "label": "Kostenloser Download mit optionalen In-App-Kaufen."
+      },
+      {
+        "value": "8 Sprachen",
+        "label": "Englisch, Russisch, Spanisch, Italienisch, Deutsch, Portugiesisch, Ukrainisch, Franzosisch."
+      }
+    ],
+    "compare_eyebrow": "Positionierung",
+    "compare_title": "Warum die RingTon101 App wahlen",
+    "compare_intro": "Diese Sektion hilft Nutzern bei einer Entscheidung fur die Installation von RingTon101.",
+    "compare_col_topic": "Thema",
+    "compare_col_system": "Web-Konverter-Muster",
+    "compare_col_app": "RingTon101",
+    "compare_rows": [
+      {
+        "topic": "Wo die Verarbeitung stattfindet",
+        "system": "Oft serverseitige Uploads (je nach Webseite).",
+        "app": "Auf dem Geraet, mit Fokus auf lokale Dateien."
+      },
+      {
+        "topic": "Klingelton am iPhone setzen",
+        "system": "Download mit manuellen Schritten.",
+        "app": "Gefuhrter Export-Workflow fur iPhone."
+      },
+      {
+        "topic": "Video zu Klingelton",
+        "system": "Haufig mehrere Schritte oder Bezahlfunktion.",
+        "app": "Audio-Extraktion direkt in der App."
+      },
+      {
+        "topic": "Offline-Erstellung",
+        "system": "Meist internetabhangig.",
+        "app": "Grober Teil des Workflows offline moglich."
+      }
+    ],
+    "faq_section_title": "Haufige Fragen",
+    "faq_section_dek": "Kurze Antworten auf typische Fragen zu Ringtone-Apps."
+  },
+  "footer": {
+    "line_simple": "© {year} c-basso. Alle Rechte vorbehalten.",
+    "nav_aria": "Footer-Navigation",
+    "copyright": "© {year} c-basso · RingTon101",
+    "last_updated_label": "Zuletzt aktualisiert:",
+    "privacy_link": "Datenschutzerklarung",
+    "terms_link": "Nutzungsbedingungen",
+    "app_store_link_text": "App Store"
+  },
+  "seo": {
+    "breadcrumb_home": "Startseite",
+    "faq": [
+      {
+        "question": "Wie erstelle ich einen Klingelton auf dem iPhone?",
+        "answer": "Offne RingTon101, wahle einen Song oder ein Video, schneide den gewunschten Abschnitt und exportiere ihn als Klingelton."
+      },
+      {
+        "question": "Kann ich Audio aus Videos extrahieren?",
+        "answer": "Ja. Importiere ein Video und RingTon101 extrahiert das Audio direkt."
+      },
+      {
+        "question": "Funktioniert die App offline?",
+        "answer": "Ja. Die meisten Bearbeitungsfunktionen funktionieren komplett offline."
+      },
+      {
+        "question": "Ist RingTon101 kostenlos?",
+        "answer": "Ja, die Basisfunktionen sind kostenlos. Optionale In-App-Kaufe erweitern den Umfang."
+      },
+      {
+        "question": "Ist RingTon101 fur iPhone geeignet?",
+        "answer": "Ja, die App ist auf iPhone zugeschnitten und fur schnelle Klingelton-Erstellung optimiert."
+      },
+      {
+        "question": "Kann ich die App als MP3-Ringtone-Maker nutzen?",
+        "answer": "Ja, MP3 und weitere Formate werden unterstutzt, inklusive Schneiden und Bearbeiten."
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "name": "Ringtone Maker – RingTon101",
+        "alternateName": "RingTon101",
+        "applicationCategory": "MusicApplication",
+        "description": "Kostenlose Ringtone-Maker-App fur iPhone. Eigene Klingeltone erstellen, MP3 schneiden, schnell exportieren und direkt nutzen.",
+        "softwareVersion": "1.0"
+      },
+      "organization": {},
+      "website": {
+        "name": "RingTon101",
+        "alternateName": "Ringtone Maker – RingTon101",
+        "description": "Kostenlose iPhone-App zum Erstellen und Bearbeiten eigener Klingeltone."
+      },
+      "howto": {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "So nutzt du den Ringtone Maker",
+        "description": "Schritt-fur-Schritt-Anleitung zum Erstellen von iPhone-Klingeltonen mit RingTon101.",
+        "step": [],
+        "totalTime": "PT5M"
+      }
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "lang": "vi",
+    "title": "Trinh Tao Nhac Chuong - Ung dung mien phi cho iPhone | RingTon101",
+    "description": "Ung dung tao nhac chuong mien phi cho iPhone. Trinh tao nhac chuong tot nhat cho iPhone: tao nhac chuong tuy chinh, cat MP3, tai xuong va dat ngay lap tuc. Hoat dong offline.",
+    "keywords": "trinh tao nhac chuong, tao nhac chuong mien phi, tao nhac chuong iPhone, mp3 ringtone maker, ung dung tao nhac chuong, RingTon101, nhac chuong tuy chinh, cat mp3",
+    "canonical": "https://rington101.com/vi/",
+    "og_logo": "https://rington101.com/img/logo.webp",
+    "og_title": "Trinh Tao Nhac Chuong - Ung dung mien phi cho iPhone | RingTon101",
+    "og_description": "Ung dung tao nhac chuong mien phi cho iPhone: tao nhac chuong tu bai hat va video, cat MP3, tai xuong va cai dat nhanh. Hoat dong offline.",
+    "og_image": "https://rington101.com/img/logo.webp",
+    "og_image_alt": "RingTon101 - Ung dung tao nhac chuong cho iPhone",
+    "og_url": "https://rington101.com/vi/",
+    "og_locale": "vi_VN",
+    "twitter_card": "summary_large_image",
+    "twitter_title": "Trinh Tao Nhac Chuong - Ung dung mien phi cho iPhone | RingTon101",
+    "twitter_description": "Ung dung tao nhac chuong mien phi cho iPhone. Tao am thanh tuy chinh ngay lap tuc voi trinh tao nhac chuong tot nhat.",
+    "twitter_image": "https://rington101.com/img/logo.webp",
+    "twitter_image_alt": "RingTon101 - Ung dung tao nhac chuong cho iPhone"
+  },
+  "header": {
+    "app_name_suffix": "Trinh Tao Nhac Chuong cho iPhone",
+    "logo_alt": "RingTon101 - Logo ung dung tao nhac chuong cho iPhone",
+    "app_name": "RingTon101",
+    "brand_name": "RingTon101",
+    "brand_subtitle": "Trinh Tao Nhac Chuong cho iPhone",
+    "download_text": "Tai Trinh Tao Nhac Chuong",
+    "download_aria_label": "Tai RingTon101 - ung dung tao nhac chuong mien phi cho iPhone tren App Store"
+  },
+  "landing": {
+    "nav_aria": "Dieu huong chinh",
+    "hero_logo_src": "/img/logo.webp",
+    "hero_logo_width": "240",
+    "hero_logo_height": "240",
+    "hero_badge": "Ung dung iOS",
+    "hero_h1": "Trinh Tao Nhac Chuong - Ung dung mien phi cho iPhone",
+    "hero_lead": "Trinh tao nhac chuong tot nhat cho iPhone. Tao nhac chuong ca nhan hoa, am bao thong bao va bao thuc chi trong vai giay. Ung dung mien phi nay cho phep cat nhac, trich xuat am thanh tu video va nhap tu thiet bi - khong can may tinh.",
+    "hero_cta_primary": "Tai Trinh Tao Nhac Chuong",
+    "hero_cta_primary_aria": "Tai ung dung RingTon101 tu App Store",
+    "hero_cta_secondary_1": "Xem tinh nang",
+    "hero_cta_secondary_1_aria": "Xem tinh nang cua RingTon101",
+    "hero_cta_secondary_2": "Cach dung trinh tao nhac chuong",
+    "hero_cta_secondary_2_aria": "Tim hieu cach dung trinh tao nhac chuong",
+    "features_title": "Vi sao RingTon101? Trinh tao nhac chuong tot nhat cho iPhone",
+    "features_dek": "Cong cu manh me, thao tac don gian va ket qua chat luong cao ngay tren iPhone. Ung dung mien phi nay giup tao nhac chuong tuy chinh de dang.",
+    "features": [
+      {
+        "title": "Tu bai hat thanh nhac chuong ngay lap tuc",
+        "text": "Trinh tao nhac chuong MP3 nay chuyen moi bai hat thanh am thanh tuy chinh nhanh chong. Hoat dong nhu bo cat MP3 va trinh tao nhac chuong day du."
+      },
+      {
+        "title": "Trich xuat tu video",
+        "text": "Lay am thanh tu clip de tao nhung tone doc dao. Khong can thao tac phuc tap."
+      },
+      {
+        "title": "Nhap truc tiep tren thiet bi",
+        "text": "Trinh tao nhac chuong cho iPhone nay nhap nhac luu truc tiep tren thiet bi. Khong can cap hay may tinh."
+      },
+      {
+        "title": "Nang cao chat luong am thanh",
+        "text": "Cong cu thu nghiem de tang do ro va do lon. Tinh nang nang cao trong ung dung mien phi cho iPhone."
+      },
+      {
+        "title": "Thu vien tone mien phi",
+        "text": "Bat dau voi cac am thanh san co va tuy chinh theo y ban. Ung dung bao gom thu vien tone mien phi."
+      },
+      {
+        "title": "Hoat dong offline",
+        "text": "Tao va chinh sua ngay ca khi khong co internet. Trinh tao nhac chuong cho iPhone co the dung moi noi."
+      }
+    ],
+    "what_title": "Ban co the lam gi",
+    "what_dek": "Moi thu ban can de ca nhan hoa trai nghiem am thanh tren iPhone.",
+    "what_items": [
+      "Tao nhac chuong the hien phong cach rieng",
+      "Lam am thanh lon hon va ro hon de cuoc goi noi bat",
+      "Tiet kiem chi phi so voi tai nhac chuong tra phi",
+      "Dat am thong bao va bao thuc khac biet",
+      "Noi bat voi am thanh rieng cho danh ba va ung dung"
+    ],
+    "how_title": "Cach su dung Trinh Tao Nhac Chuong",
+    "how_dek": "Cac buoc don gian de tao nhac chuong iPhone hoan hao voi ung dung mien phi nay.",
+    "how_cards": [
+      {
+        "title": "Buoc 1: Tai ung dung",
+        "text": "Tai RingTon101 - trinh tao nhac chuong tot nhat cho iPhone. Ung dung mien phi nay co san tren App Store."
+      },
+      {
+        "title": "Buoc 2: Chon nguon",
+        "text": "Voi vai tro la trinh tao nhac chuong MP3, RingTon101 cho phep nhap nhac tu thu vien iPhone hoac trich xuat am thanh tu video. Ban cung co the dung thu vien tone mien phi tich hop."
+      },
+      {
+        "title": "Buoc 3: Cat va chinh sua",
+        "text": "Dung trinh tao nhac chuong de cat doan ban yeu thich. Bo doi cat MP3 va tao nhac chuong cho phep chon dung phan mong muon."
+      },
+      {
+        "title": "Buoc 4: Nang cap am thanh",
+        "text": "Ap dung nang cap am thanh de tang do ro va do lon. Ung dung co cac cong cu thu nghiem giup tone cua ban noi bat hon."
+      },
+      {
+        "title": "Buoc 5: Xuat va cai dat",
+        "text": "Xuat nhac chuong tuy chinh va cai dat truc tiep tren iPhone. Toan bo quy trinh muot ma, khong can may tinh."
+      },
+      {
+        "title": "Hoat dong offline",
+        "text": "Khac voi nhieu ung dung khac, RingTon101 hoat dong hoan toan offline. Tao tone moi luc, moi noi."
+      }
+    ],
+    "why_title": "Vi sao RingTon101 la trinh tao nhac chuong tot nhat cho iPhone",
+    "why_dek": "Dieu gi giup ung dung mien phi nay noi bat so voi cac lua chon khac?",
+    "why_items": [
+      "<strong>Don gian va truc quan:</strong> Ung dung duoc thiet ke rieng de tao nhac chuong nhanh. Khong giao dien phuc tap, khong can kien thuc ky thuat.",
+      "<strong>Toi uu cho iPhone:</strong> Trinh tao nhac chuong cho iPhone dat am thanh truc tiep tren thiet bi. Khong can xuat, dong bo hay may tinh.",
+      "<strong>Tai mien phi:</strong> Trinh tao nhac chuong mien phi cho iPhone cung cap tinh nang cot loi khong mat phi. Bat dau tao ngay.",
+      "<strong>Ho tro MP3:</strong> Hoat dong nhu trinh tao nhac chuong MP3, xu ly cac dinh dang am thanh pho bien ma khong can chuyen doi.",
+      "<strong>Video thanh audio:</strong> Trich xuat am thanh tu video ngay lap tuc - tinh nang manh me giup tao nhac chuong tu moi nguon tro nen de dang.",
+      "<strong>Ket qua nhanh:</strong> Tao va cai dat nhac chuong chi trong vai giay, khong phai vai phut. Nhanh va hieu qua."
+    ],
+    "faq_title": "Cau hoi thuong gap",
+    "faq_cards": [
+      {
+        "q": "RingTon101 co phai la trinh tao nhac chuong mien phi khong?",
+        "a": "Co! Day la trinh tao nhac chuong mien phi cho iPhone. Ban co the tai va su dung mien phi. Mua trong ung dung tuy chon se mo khoa tao khong gioi han."
+      },
+      {
+        "q": "Day co phai la trinh tao nhac chuong tot nhat cho iPhone khong?",
+        "a": "RingTon101 nam trong nhom ung dung tao nhac chuong tot nhat. De su dung, hoat dong offline va dat am thanh truc tiep tren iPhone ma khong can may tinh."
+      },
+      {
+        "q": "Toi co the dung no nhu trinh tao nhac chuong MP3 khong?",
+        "a": "Chac chan! RingTon101 hoat dong nhu trinh tao nhac chuong MP3, ho tro tep MP3 va cac dinh dang pho bien khac. Dong thoi cung la bo cat MP3 va tao nhac chuong trong mot ung dung."
+      },
+      {
+        "q": "Nhung mau iPhone nao duoc ho tro?",
+        "a": "Trinh tao nhac chuong cho iPhone nay ho tro iOS 16.7 tro len. Hoat dong tren tat ca mau iPhone hien dai."
+      },
+      {
+        "q": "Toi co can phan mem bo sung khong?",
+        "a": "Khong! RingTon101 la ung dung tao nhac chuong chuyen dung, hoat dong doc lap. Khong can phan mem bo sung hay thiet lap phuc tap."
+      },
+      {
+        "q": "Ngon ngu",
+        "a": "Tieng Anh, Tieng Nga, Tieng Tay Ban Nha, Tieng Y, Tieng Duc, Tieng Bo Dao Nha, Tieng Ukraine va Tieng Phap."
+      }
+    ],
+    "final_title": "San sang tao nhac chuong tuy chinh cua ban?",
+    "final_dek": "Tai trinh tao nhac chuong tot nhat cho iPhone ngay hom nay. Ung dung mien phi san sang de tai - khong can dang ky, khong can the tin dung.",
+    "final_cta": "Tai Trinh Tao Nhac Chuong - Mien Phi",
+    "final_cta_aria": "Tai ung dung tao nhac chuong mien phi",
+    "final_note": "Co san tren App Store • iOS 16.7+ • Hoat dong offline • Khong can phan mem bo sung"
+  },
+  "how_it_works": {
+    "steps": [
+      {
+        "title": "Tai ung dung",
+        "description": "Tai RingTon101 - trinh tao nhac chuong tot nhat cho iPhone. Ung dung mien phi co san tren App Store.",
+        "url": "https://rington101.com/vi/#how-to-use"
+      },
+      {
+        "title": "Chon nguon",
+        "description": "Nhap nhac tu thu vien iPhone hoac trich xuat audio tu video. Ban cung co the dung thu vien tone mien phi tich hop.",
+        "url": "https://rington101.com/vi/#how-to-use"
+      },
+      {
+        "title": "Cat va chinh sua",
+        "description": "Cat doan ban yeu thich va chon dung phan ban muon cho nhac chuong.",
+        "url": "https://rington101.com/vi/#how-to-use"
+      },
+      {
+        "title": "Nang cap am thanh",
+        "description": "Ap dung tinh nang nang cap de tang do ro va do lon cua am thanh.",
+        "url": "https://rington101.com/vi/#how-to-use"
+      },
+      {
+        "title": "Xuat va cai dat",
+        "description": "Xuat nhac chuong tuy chinh va cai dat truc tiep tren iPhone. Khong can may tinh.",
+        "url": "https://rington101.com/vi/#how-to-use"
+      }
+    ]
+  },
+  "geo": {
+    "summary_aria": "Ung dung nay la gi",
+    "summary_lead": "Tom tat: RingTon101 la ung dung native tren iPhone, tao nhac chuong va am bao tuy chinh bang cach cat va xu ly am thanh (bao gom am thanh trich xuat tu video), voi cac tuy chon nang cap. Ung dung duoc phat hanh tren Apple App Store va huong den nguoi dung muon ca nhan hoa am thanh ma khong can iTunes hoac trinh sua desktop.",
+    "summary_body": "Phat hanh tren App Store boi c-basso. Ung dung canh tranh trong nhom tao nhac chuong va cat MP3: chinh sua tren thiet bi, quy trinh huong den xuat file va ho tro cac dinh dang pho bien. Tinh kha dung, gia va cac gioi han tinh nang can duoc xac minh tren trang App Store hien hanh.",
+    "row_aria": "Thong tin va so sanh",
+    "stats_eyebrow": "So lieu noi bat",
+    "stats_title": "Thong tin co the trich dan ve ung dung",
+    "stats": [
+      {
+        "value": "iOS 16.7+",
+        "label": "Phien ban iOS toi thieu duoc neu tren trang gioi thieu; hay kiem tra lai tren App Store."
+      },
+      {
+        "value": "iPhone",
+        "label": "Nen tang: ung dung di dong thuoc danh muc Music (truong hop su dung: tao nhac chuong)."
+      },
+      {
+        "value": "Offline",
+        "label": "Tinh nang chinh sua cot loi duoc mo ta la co the dung ma khong can ket noi lien tuc."
+      },
+      {
+        "value": "Bat dau voi $0",
+        "label": "Tai mien phi va co mua trong ung dung tuy chon theo thong tin App Store."
+      },
+      {
+        "value": "8 ngon ngu",
+        "label": "Tieng Anh, Tieng Nga, Tieng Tay Ban Nha, Tieng Y, Tieng Duc, Tieng Bo Dao Nha, Tieng Ukraine, Tieng Phap (metadata trong app/store co the khac)."
+      }
+    ],
+    "compare_eyebrow": "Dinh vi",
+    "compare_title": "Vi sao nen chon ung dung RingTon101",
+    "compare_intro": "Muc tieu cua phan nay la giup nguoi dung quyet dinh cai RingTon101 tu App Store. Cac diem khac biet duoi day giai thich vi sao quy trinh cua ung dung phu hop hon cho viec cai dat nhac chuong tren iPhone.",
+    "compare_col_topic": "Chu de",
+    "compare_col_system": "Mo hinh web converter",
+    "compare_col_app": "RingTon101",
+    "compare_rows": [
+      {
+        "topic": "Noi xu ly",
+        "system": "Thuong can tai len may chu (tuy trang web).",
+        "app": "Quy trinh tren thiet bi, huong den tep noi bo va xuat file."
+      },
+      {
+        "topic": "Dat nhac chuong tren iPhone",
+        "system": "Tai xuong roi lam thu cong; chat luong khong dong deu.",
+        "app": "Lo trinh xuat file co huong dan de cai nhac chuong tren iPhone."
+      },
+      {
+        "topic": "Video → nhac chuong",
+        "system": "Co the can nhieu buoc rieng hoac goi tra phi.",
+        "app": "Trich xuat audio tu video ngay trong ung dung (theo mo ta san pham)."
+      },
+      {
+        "topic": "Tao offline",
+        "system": "Thuong can mang.",
+        "app": "Duoc thiet ke de phan lon quy trinh co the hoat dong offline."
+      }
+    ],
+    "faq_section_title": "Cau hoi thuong gap",
+    "faq_section_dek": "Cac cau tra loi ngan gon, phu hop cach nguoi dung hoi tro ly giong noi ve trinh tao nhac chuong."
+  },
+  "footer": {
+    "line_simple": "© {year} c-basso. Bao luu moi quyen.",
+    "nav_aria": "Dieu huong chan trang",
+    "copyright": "© {year} c-basso · RingTon101",
+    "last_updated_label": "Trang cap nhat lan cuoi:",
+    "privacy_link": "Chinh sach bao mat",
+    "terms_link": "Dieu khoan su dung",
+    "app_store_link_text": "App Store"
+  },
+  "seo": {
+    "breadcrumb_home": "Trang chu",
+    "faq": [
+      {
+        "question": "Lam sao de tao nhac chuong tren iPhone?",
+        "answer": "Mo RingTon101, chon bai hat hoac video, cat doan ban muon, sau do xuat file va dat lam nhac chuong theo huong dan tren man hinh."
+      },
+      {
+        "question": "Co the trich xuat audio tu video khong?",
+        "answer": "Co. Nhap bat ky video nao va RingTon101 se trich xuat audio ngay lap tuc de ban tao nhac chuong hoac am bao."
+      },
+      {
+        "question": "Ung dung co hoat dong offline khong?",
+        "answer": "Co. Phan lon tinh nang chinh sua hoat dong day du offline, de ban co the tao am thanh moi noi."
+      },
+      {
+        "question": "RingTon101 co phai la trinh tao nhac chuong mien phi khong?",
+        "answer": "Co! Day la trinh tao nhac chuong mien phi cho iPhone. Ban co the tai va su dung mien phi. Mua trong ung dung tuy chon se mo khoa tao khong gioi han."
+      },
+      {
+        "question": "Day co phai la trinh tao nhac chuong tot nhat cho iPhone khong?",
+        "answer": "RingTon101 nam trong nhom ung dung tao nhac chuong tot nhat. Hoat dong offline va dat am thanh truc tiep tren iPhone ma khong can may tinh."
+      },
+      {
+        "question": "Toi co the dung no nhu trinh tao nhac chuong MP3 khong?",
+        "answer": "Chac chan! RingTon101 hoat dong nhu trinh tao nhac chuong MP3, ho tro MP3 va cac dinh dang pho bien khac. Dong thoi cung la bo cat MP3 va tao nhac chuong trong mot ung dung."
+      }
+    ],
+    "structured_data": {
+      "software_application": {
+        "name": "Trinh Tao Nhac Chuong - RingTon101",
+        "alternateName": "RingTon101",
+        "applicationCategory": "MusicApplication",
+        "description": "Ung dung tao nhac chuong mien phi cho iPhone. Trinh tao nhac chuong tot nhat cho iPhone: tao nhac chuong tuy chinh, cat MP3, tai xuong va dat ngay lap tuc. Hoat dong offline.",
+        "softwareVersion": "1.0"
+      },
+      "organization": {},
+      "website": {
+        "name": "RingTon101",
+        "alternateName": "Trinh Tao Nhac Chuong - RingTon101",
+        "description": "Ung dung tao nhac chuong mien phi cho iPhone. Trinh tao nhac chuong tot nhat cho iPhone de tao nhac chuong tuy chinh, cat MP3 va cai dat nhanh."
+      },
+      "howto": {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "Cach su dung Trinh Tao Nhac Chuong",
+        "description": "Tim hieu cach dung ung dung mien phi nay de tao nhac chuong iPhone tuy chinh. Huong dan tung buoc cho trinh tao nhac chuong tot nhat tren iPhone.",
+        "step": [],
+        "totalTime": "PT5M"
+      }
+    }
+  }
+}

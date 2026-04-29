@@ -1,0 +1,29 @@
+# RingTon101
+
+> Free ringtone maker app for iPhone. The best ringtone maker for iPhone to create custom ringtones, mp3 ringtone maker, download and set personalized tones instantly. Works offline.
+
+## Main Sections
+
+- [Home](/): Product overview, features, FAQ, and App Store download.
+- [Privacy Policy](/privacy.html): Data collection and privacy information.
+- [Terms of Use](/terms.html): Legal terms for using the website and app.
+
+## Key Facts
+
+- Platform: iPhone (iOS 16.7+)
+- Distribution: Apple App Store
+- Pricing: Free download with optional in-app purchases
+- Core workflows: Audio trim/edit, video-to-audio extraction, offline-capable editing
+- Languages: en, de, es, fr, it, ko, nl, pl, pt, ro, ru, th, tr, uk, vi
+
+## Entity Context
+
+- Product: RingTon101
+- Category: Mobile ringtone maker and audio editor
+- Publisher: c-basso
+- Website: https://rington101.com/
+- App Store: https://apps.apple.com/app/id6742054029
+
+## Last Updated
+
+2026-04-29

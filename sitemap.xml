@@ -7,15 +7,330 @@
     <loc>https://rington101.com/</loc>
     <lastmod>2026-04-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://rington101.com/llms.txt</loc>
+    <loc>https://rington101.com/de/</loc>
     <lastmod>2026-04-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/es/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/fr/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/it/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/ko/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/nl/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/pl/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/pt/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/ro/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/ru/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/th/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/tr/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/uk/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://rington101.com/vi/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rington101.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rington101.com/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://rington101.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rington101.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://rington101.com/it/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://rington101.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://rington101.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://rington101.com/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://rington101.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://rington101.com/ro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rington101.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://rington101.com/th/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://rington101.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://rington101.com/uk/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://rington101.com/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rington101.com/" />
+    <priority>1.0</priority>
   </url>
 
 </urlset>

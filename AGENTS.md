@@ -23,6 +23,12 @@ Usage notes:
 <available_skills>
 
 <skill>
+<name>app-website-translation</name>
+<description>High-quality, human-in-the-loop UI and marketing copy translation for mobile apps, web apps, and marketing sites. Builds and enforces a project glossary, follows Apple (and web) platform terminology per locale, handles plurals, gender, expansion, and formality. Use when translating in-app strings, website copy, or App Store/Play metadata so it reads at native level and does not break layouts. Triggers for locales, l10n, localization, i18n, strings, xcstrings, po/mo, JSON i18n, and “translate our app/website.”</description>
+<location>project</location>
+</skill>
+
+<skill>
 <name>frontend-design</name>
 <description>Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics.</description>
 <location>project</location>
@@ -31,6 +37,12 @@ Usage notes:
 <skill>
 <name>geo-optimization</name>
 <description>"Generative Engine Optimization (GEO) for AI search visibility. Optimize content to appear in ChatGPT, Perplexity, Claude, and Google AI Overviews. Use when optimizing websites, pages, or content for LLM discoverability and citation."</description>
+<location>project</location>
+</skill>
+
+<skill>
+<name>seo-audit</name>
+<description>When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO," "meta tags review," "SEO health check," "my traffic dropped," "lost rankings," "not showing up in Google," "site isn't ranking," "Google update hit me," "page speed," "core web vitals," "crawl errors," or "indexing issues." Use this even if the user just says something vague like "my SEO is bad" or "help with SEO" — start with an audit. For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema-markup. For AI search optimization, see ai-seo.</description>
 <location>project</location>
 </skill>
 
@@ -45,3 +57,4 @@ Usage notes:
 - Make page/content/layout changes in `build/template.html` (and related build data files) only.
 - After template/data edits, regenerate `index.html` via `npm run build`.
 - Do not hardcode user-facing copy in templates or scripts. All UI text must come from locale JSON files (e.g. `build/en.json`).
+- Product intent for GEO/comparison messaging: do not promote websites as the destination; optimize messaging to drive App Store install of RingTon101.
