@@ -1,30 +1,25 @@
 {
   "meta": {
     "lang": "vi",
-    "title": "Trinh Tao Nhac Chuong - Ung dung mien phi cho iPhone | RingTon101",
-    "description": "Ung dung tao nhac chuong mien phi cho iPhone. Trinh tao nhac chuong tot nhat cho iPhone: tao nhac chuong tuy chinh, cat MP3, tai xuong va dat ngay lap tuc. Hoat dong offline.",
+    "title": "Trình Tạo Nhạc Chuông - Ứng dụng miễn phí cho iPhone | RingTon101",
+    "description": "Ứng dụng tạo nhạc chuông miễn phí cho iPhone. Trình tạo nhạc chuông tốt nhất cho iPhone: tạo nhạc chuông tùy chỉnh, cắt MP3, tải xuống và đặt ngay lập tức. Hoạt động ngoại tuyến.",
     "keywords": "trinh tao nhac chuong, tao nhac chuong mien phi, tao nhac chuong iPhone, mp3 ringtone maker, ung dung tao nhac chuong, RingTon101, nhac chuong tuy chinh, cat mp3",
     "canonical": "https://rington101.com/vi/",
-    "og_logo": "https://rington101.com/img/logo.webp",
-    "og_title": "Trinh Tao Nhac Chuong - Ung dung mien phi cho iPhone | RingTon101",
+    "og_title": "Trình Tạo Nhạc Chuông - Ứng dụng miễn phí cho iPhone | RingTon101",
     "og_description": "Ung dung tao nhac chuong mien phi cho iPhone: tao nhac chuong tu bai hat va video, cat MP3, tai xuong va cai dat nhanh. Hoat dong offline.",
-    "og_image": "https://rington101.com/img/logo.webp",
-    "og_image_alt": "RingTon101 - Ung dung tao nhac chuong cho iPhone",
     "og_url": "https://rington101.com/vi/",
     "og_locale": "vi_VN",
     "twitter_card": "summary_large_image",
-    "twitter_title": "Trinh Tao Nhac Chuong - Ung dung mien phi cho iPhone | RingTon101",
-    "twitter_description": "Ung dung tao nhac chuong mien phi cho iPhone. Tao am thanh tuy chinh ngay lap tuc voi trinh tao nhac chuong tot nhat.",
-    "twitter_image": "https://rington101.com/img/logo.webp",
-    "twitter_image_alt": "RingTon101 - Ung dung tao nhac chuong cho iPhone"
+    "twitter_title": "Trình Tạo Nhạc Chuông - Ứng dụng miễn phí cho iPhone | RingTon101",
+    "twitter_description": "Ung dung tao nhac chuong mien phi cho iPhone. Tao am thanh tuy chinh ngay lap tuc voi trinh tao nhac chuong tot nhat."
   },
   "header": {
-    "app_name_suffix": "Trinh Tao Nhac Chuong cho iPhone",
+    "app_name_suffix": "Trình Tạo Nhạc Chuông cho iPhone",
     "logo_alt": "RingTon101 - Logo ung dung tao nhac chuong cho iPhone",
     "app_name": "RingTon101",
     "brand_name": "RingTon101",
-    "brand_subtitle": "Trinh Tao Nhac Chuong cho iPhone",
-    "download_text": "Tai Trinh Tao Nhac Chuong",
+    "brand_subtitle": "Trình Tạo Nhạc Chuông cho iPhone",
+    "download_text": "Tải Trình Tạo Nhạc Chuông",
     "download_aria_label": "Tai RingTon101 - ung dung tao nhac chuong mien phi cho iPhone tren App Store"
   },
   "landing": {
@@ -33,15 +28,15 @@
     "hero_logo_width": "240",
     "hero_logo_height": "240",
     "hero_badge": "Ung dung iOS",
-    "hero_h1": "Trinh Tao Nhac Chuong - Ung dung mien phi cho iPhone",
+    "hero_h1": "Trình Tạo Nhạc Chuông - Ứng dụng miễn phí cho iPhone",
     "hero_lead": "Trinh tao nhac chuong tot nhat cho iPhone. Tao nhac chuong ca nhan hoa, am bao thong bao va bao thuc chi trong vai giay. Ung dung mien phi nay cho phep cat nhac, trich xuat am thanh tu video va nhap tu thiet bi - khong can may tinh.",
-    "hero_cta_primary": "Tai Trinh Tao Nhac Chuong",
+    "hero_cta_primary": "Tải Trình Tạo Nhạc Chuông",
     "hero_cta_primary_aria": "Tai ung dung RingTon101 tu App Store",
-    "hero_cta_secondary_1": "Xem tinh nang",
+    "hero_cta_secondary_1": "Xem tính năng",
     "hero_cta_secondary_1_aria": "Xem tinh nang cua RingTon101",
-    "hero_cta_secondary_2": "Cach dung trinh tao nhac chuong",
+    "hero_cta_secondary_2": "Cách dùng trình tạo nhạc chuông",
     "hero_cta_secondary_2_aria": "Tim hieu cach dung trinh tao nhac chuong",
-    "features_title": "Vi sao RingTon101? Trinh tao nhac chuong tot nhat cho iPhone",
+    "features_title": "Vì sao RingTon101? Trình tạo nhạc chuông tốt nhất cho iPhone",
     "features_dek": "Cong cu manh me, thao tac don gian va ket qua chat luong cao ngay tren iPhone. Ung dung mien phi nay giup tao nhac chuong tuy chinh de dang.",
     "features": [
       {
@@ -78,7 +73,7 @@
       "Dat am thong bao va bao thuc khac biet",
       "Noi bat voi am thanh rieng cho danh ba va ung dung"
     ],
-    "how_title": "Cach su dung Trinh Tao Nhac Chuong",
+    "how_title": "Cách sử dụng Trình Tạo Nhạc Chuông",
     "how_dek": "Cac buoc don gian de tao nhac chuong iPhone hoan hao voi ung dung mien phi nay.",
     "how_cards": [
       {
@@ -116,7 +111,7 @@
       "<strong>Video thanh audio:</strong> Trich xuat am thanh tu video ngay lap tuc - tinh nang manh me giup tao nhac chuong tu moi nguon tro nen de dang.",
       "<strong>Ket qua nhanh:</strong> Tao va cai dat nhac chuong chi trong vai giay, khong phai vai phut. Nhanh va hieu qua."
     ],
-    "faq_title": "Cau hoi thuong gap",
+    "faq_title": "Câu hỏi thường gặp",
     "faq_cards": [
       {
         "q": "RingTon101 co phai la trinh tao nhac chuong mien phi khong?",
@@ -145,7 +140,7 @@
     ],
     "final_title": "San sang tao nhac chuong tuy chinh cua ban?",
     "final_dek": "Tai trinh tao nhac chuong tot nhat cho iPhone ngay hom nay. Ung dung mien phi san sang de tai - khong can dang ky, khong can the tin dung.",
-    "final_cta": "Tai Trinh Tao Nhac Chuong - Mien Phi",
+    "final_cta": "Tải Trình Tạo Nhạc Chuông - Miễn Phí",
     "final_cta_aria": "Tai ung dung tao nhac chuong mien phi",
     "final_note": "Co san tren App Store • iOS 16.7+ • Hoat dong offline • Khong can phan mem bo sung"
   },
@@ -179,7 +174,7 @@
     ]
   },
   "geo": {
-    "summary_aria": "Ung dung nay la gi",
+    "summary_aria": "Ứng dụng này là gì",
     "summary_lead": "Tom tat: RingTon101 la ung dung native tren iPhone, tao nhac chuong va am bao tuy chinh bang cach cat va xu ly am thanh (bao gom am thanh trich xuat tu video), voi cac tuy chon nang cap. Ung dung duoc phat hanh tren Apple App Store va huong den nguoi dung muon ca nhan hoa am thanh ma khong can iTunes hoac trinh sua desktop.",
     "summary_body": "Phat hanh tren App Store boi c-basso. Ung dung canh tranh trong nhom tao nhac chuong va cat MP3: chinh sua tren thiet bi, quy trinh huong den xuat file va ho tro cac dinh dang pho bien. Tinh kha dung, gia va cac gioi han tinh nang can duoc xac minh tren trang App Store hien hanh.",
     "row_aria": "Thong tin va so sanh",
@@ -235,16 +230,16 @@
         "app": "Duoc thiet ke de phan lon quy trinh co the hoat dong offline."
       }
     ],
-    "faq_section_title": "Cau hoi thuong gap",
+    "faq_section_title": "Câu hỏi thường gặp",
     "faq_section_dek": "Cac cau tra loi ngan gon, phu hop cach nguoi dung hoi tro ly giong noi ve trinh tao nhac chuong."
   },
   "footer": {
-    "line_simple": "© {year} c-basso. Bao luu moi quyen.",
+    "line_simple": "© {year} c-basso. Bảo lưu mọi quyền.",
     "nav_aria": "Dieu huong chan trang",
     "copyright": "© {year} c-basso · RingTon101",
     "last_updated_label": "Trang cap nhat lan cuoi:",
-    "privacy_link": "Chinh sach bao mat",
-    "terms_link": "Dieu khoan su dung",
+    "privacy_link": "Chính sách bảo mật",
+    "terms_link": "Điều khoản sử dụng",
     "app_store_link_text": "App Store"
   },
   "seo": {

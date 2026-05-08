@@ -5,18 +5,13 @@
     "description": "Application gratuite pour créer des sonneries sur iPhone. Le meilleur créateur de sonneries pour iPhone : créez des sonneries personnalisées, coupez des MP3, téléchargez et définissez vos sons instantanément. Fonctionne hors ligne.",
     "keywords": "créateur de sonneries, créateur de sonneries gratuit, créateur de sonneries iPhone, créateur de sonneries mp3, app créateur de sonneries, RingTon101, sonnerie personnalisée, coupeur mp3",
     "canonical": "https://rington101.com/fr/",
-    "og_logo": "https://rington101.com/img/logo.webp",
     "og_title": "Créateur de sonneries - App iPhone gratuite | RingTon101",
-    "og_description": "Application gratuite de sonneries iPhone : creez des sonneries depuis chansons et videos, coupez des MP3, puis telechargez et appliquez vite. Hors ligne.",
-    "og_image": "https://rington101.com/img/logo.webp",
-    "og_image_alt": "RingTon101 - App de création de sonneries pour iPhone",
+    "og_description": "App gratuite de sonneries iPhone : créez depuis chansons/vidéos, coupez des MP3, téléchargez et appliquez vite. Fonctionne hors ligne.",
     "og_url": "https://rington101.com/fr/",
     "og_locale": "fr_FR",
     "twitter_card": "summary_large_image",
     "twitter_title": "Créateur de sonneries - App iPhone gratuite | RingTon101",
-    "twitter_description": "App gratuite pour créer des sonneries sur iPhone. Le meilleur créateur de sonneries pour iPhone - créez vos sons personnalisés instantanément.",
-    "twitter_image": "https://rington101.com/img/logo.webp",
-    "twitter_image_alt": "RingTon101 - App de création de sonneries pour iPhone"
+    "twitter_description": "App gratuite pour créer des sonneries sur iPhone. Le meilleur créateur de sonneries pour iPhone - créez vos sons personnalisés instantanément."
   },
   "header": {
     "app_name_suffix": "Créateur de sonneries pour iPhone",
@@ -50,11 +45,11 @@
       },
       {
         "title": "Extraire depuis une vidéo",
-        "text": "Récupérez l'audio des clips pour créer des sonneries uniques. Sans complexité."
+        "text": "Récupérez l'audio des clips pour créer des sonneries uniques, sans complexité."
       },
       {
         "title": "Import sur l'appareil",
-        "text": "Ce créateur de sonneries pour iPhone importe la musique stockée directement sur votre appareil. Sans câble ni ordinateur."
+        "text": "Ce créateur de sonneries pour iPhone importe la musique stockée directement sur votre appareil, sans câble ni ordinateur."
       },
       {
         "title": "Améliorations audio",
@@ -91,7 +86,7 @@
       },
       {
         "title": "Étape 3 : Coupez et modifiez",
-        "text": "Utilisez le créateur de sonneries pour couper votre passage préféré. Ce combo coupeur MP3 et créateur de sonneries vous permet de sélectionner exactement la partie voulue."
+        "text": "Utilisez le créateur de sonneries pour couper votre passage préféré. Ce combo coupeur MP3 et créateur de sonneries vous permet de sélectionner exactement la partie souhaitée."
       },
       {
         "title": "Étape 4 : Améliorez le son",
@@ -99,7 +94,7 @@
       },
       {
         "title": "Étape 5 : Exportez et définissez",
-        "text": "Exportez votre sonnerie personnalisée et définissez-la directement sur votre iPhone. Ce créateur de sonneries pour iPhone rend tout le processus fluide, sans ordinateur."
+        "text": "Exportez votre sonnerie personnalisée et définissez-la directement sur votre iPhone. Ce créateur de sonneries pour iPhone rend tout le processus simple et fluide, sans ordinateur."
       },
       {
         "title": "Fonctionne hors ligne",
@@ -163,7 +158,7 @@
       },
       {
         "title": "Coupez et modifiez",
-        "description": "Utilisez le créateur de sonneries pour couper votre passage préféré. Ce combo coupeur MP3 et créateur de sonneries vous permet de sélectionner exactement la partie voulue.",
+        "description": "Utilisez le créateur de sonneries pour couper votre passage préféré. Ce combo coupeur MP3 et créateur de sonneries vous permet de sélectionner exactement la partie souhaitée.",
         "url": "https://rington101.com/fr/#how-to-use"
       },
       {
@@ -173,7 +168,7 @@
       },
       {
         "title": "Exportez et définissez",
-        "description": "Exportez votre sonnerie personnalisée et définissez-la directement sur votre iPhone. Ce créateur de sonneries pour iPhone rend tout le processus fluide, sans ordinateur.",
+        "description": "Exportez votre sonnerie personnalisée et définissez-la directement sur votre iPhone. Ce créateur de sonneries pour iPhone rend tout le processus simple et fluide, sans ordinateur.",
         "url": "https://rington101.com/fr/#how-to-use"
       }
     ]

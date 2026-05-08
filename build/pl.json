@@ -1,85 +1,80 @@
 {
   "meta": {
     "lang": "pl",
-    "title": "Kreator dzwonkow - Darmowa aplikacja na iPhone | RingTon101",
-    "description": "Darmowa aplikacja do tworzenia dzwonkow na iPhone. Najlepszy kreator dzwonkow na iPhone: tworz wlasne dzwonki, przycinaj MP3, pobieraj i ustawiaj dzwieki od razu. Dziala offline.",
+    "title": "Kreator dzwonków - Darmowa aplikacja na iPhone | RingTon101",
+    "description": "Darmowa aplikacja do tworzenia dzwonków na iPhone. Najlepszy kreator dzwonków na iPhone: twórz własne dzwonki, przycinaj MP3, pobieraj i ustawiaj dźwięki od razu. Działa offline.",
     "keywords": "kreator dzwonkow, darmowy kreator dzwonkow, kreator dzwonkow iPhone, kreator dzwonkow mp3, aplikacja do dzwonkow, RingTon101, wlasny dzwonek, przycinacz mp3",
     "canonical": "https://rington101.com/pl/",
-    "og_logo": "https://rington101.com/img/logo.webp",
-    "og_title": "Kreator dzwonkow - Darmowa aplikacja na iPhone | RingTon101",
-    "og_description": "Darmowy kreator dzwonkow na iPhone: tworz wlasne dzwonki z piosenek i wideo, przycinaj MP3, pobieraj i ustawiaj szybko. Dziala offline.",
-    "og_image": "https://rington101.com/img/logo.webp",
-    "og_image_alt": "RingTon101 - Aplikacja do tworzenia dzwonkow na iPhone",
+    "og_title": "Kreator dzwonków - Darmowa aplikacja na iPhone | RingTon101",
+    "og_description": "Darmowy kreator dzwonków na iPhone: twórz własne dzwonki z piosenek i wideo, przycinaj MP3, pobieraj i ustawiaj szybko. Działa offline.",
     "og_url": "https://rington101.com/pl/",
     "og_locale": "pl_PL",
     "twitter_card": "summary_large_image",
-    "twitter_title": "Kreator dzwonkow - Darmowa aplikacja na iPhone | RingTon101",
-    "twitter_description": "Darmowa aplikacja do tworzenia dzwonkow na iPhone. Najlepszy kreator dzwonkow na iPhone - tworz wlasne dzwieki natychmiast.",
-    "twitter_image": "https://rington101.com/img/logo.webp",
-    "twitter_image_alt": "RingTon101 - Aplikacja do tworzenia dzwonkow na iPhone"
+    "twitter_title": "Kreator dzwonków - Darmowa aplikacja na iPhone | RingTon101",
+    "twitter_description": "Darmowa aplikacja do tworzenia dzwonków na iPhone. Najlepszy kreator dzwonków na iPhone - twórz własne dźwięki natychmiast."
   },
   "header": {
-    "app_name_suffix": "Kreator dzwonkow na iPhone",
-    "logo_alt": "RingTon101 - Logo aplikacji do tworzenia dzwonkow na iPhone",
+    "app_name_suffix": "Kreator dzwonków na iPhone",
+    "logo_alt": "RingTon101 - Logo aplikacji do tworzenia dzwonków na iPhone",
     "app_name": "RingTon101",
     "brand_name": "RingTon101",
-    "brand_subtitle": "Kreator dzwonkow na iPhone",
-    "download_text": "Pobierz kreator dzwonkow",
-    "download_aria_label": "Pobierz RingTon101 - Darmowa aplikacja do tworzenia dzwonkow na iPhone z App Store"
+    "brand_subtitle": "Kreator dzwonków na iPhone",
+    "download_text": "Pobierz kreator dzwonków",
+    "download_aria_label": "Pobierz RingTon101 - Darmowa aplikacja do tworzenia dzwonków na iPhone z App Store"
   },
   "landing": {
-    "nav_aria": "Nawigacja glowna",
+    "nav_aria": "Nawigacja główna",
     "hero_logo_src": "/img/logo.webp",
     "hero_logo_width": "240",
     "hero_logo_height": "240",
     "hero_badge": "Aplikacja iOS",
-    "hero_h1": "Kreator dzwonkow - Darmowa aplikacja na iPhone",
-    "hero_lead": "Najlepszy kreator dzwonkow na iPhone. Tworz spersonalizowane dzwonki, dzwieki powiadomien i alarmy w kilka sekund. Ta darmowa aplikacja pozwala przycinac muzyke, wyodrebniac audio z wideo i importowac pliki z urzadzenia - bez komputera.",
-    "hero_cta_primary": "Pobierz kreator dzwonkow",
+    "hero_h1": "Kreator dzwonków - Darmowa aplikacja na iPhone",
+    "hero_lead": "Najlepszy kreator dzwonków na iPhone. Twórz spersonalizowane dzwonki, dźwięki powiadomień i alarmy w kilka sekund. Ta darmowa aplikacja pozwala przycinać muzykę, wyodrębniać audio z wideo i importować pliki z urządzenia - bez komputera.",
+    "hero_cta_primary": "Pobierz kreator dzwonków",
     "hero_cta_primary_aria": "Pobierz aplikacje RingTon101 z App Store",
     "hero_cta_secondary_1": "Zobacz funkcje",
     "hero_cta_secondary_1_aria": "Zobacz funkcje RingTon101",
-    "hero_cta_secondary_2": "Jak uzywac kreatora dzwonkow",
-    "hero_cta_secondary_2_aria": "Dowiedz sie, jak uzywac kreatora dzwonkow",
-    "features_title": "Dlaczego RingTon101? Najlepszy kreator dzwonkow na iPhone",
-    "features_dek": "Mocne narzedzia, prosta obsluga i profesjonalne efekty - bezposrednio na iPhone. Ta darmowa aplikacja ulatwia tworzenie wlasnych dzwonkow.",
+    "hero_cta_secondary_2": "Jak używać kreatora dzwonków",
+    "hero_cta_secondary_2_aria": "Dowiedz się, jak używać kreatora dzwonków",
+    "features_title": "Dlaczego RingTon101? Najlepszy kreator dzwonków na iPhone",
+    "features_dek": "Mocne narzędzia, prosta obsługa i profesjonalne efekty - bezpośrednio na iPhone. Ta darmowa aplikacja ułatwia tworzenie własnych dzwonków.",
     "features": [
       {
         "title": "Natychmiast: piosenka na dzwonek",
-        "text": "Ten kreator dzwonkow MP3 szybko zamienia dowolny utwor na wlasny dzwonek. Dziala jako pelny przycinacz MP3 i kreator dzwonkow."
+        "text": "Ten kreator dzwonków MP3 szybko zamienia dowolny utwór na własny dzwonek. Działa jako pełny przycinacz MP3 i kreator dzwonków."
       },
       {
-        "title": "Wyodrebnianie z wideo",
-        "text": "Pobieraj audio z klipow i tworz unikalne dzwonki. Bez komplikacji."
+        "title": "Wyodrębnianie z wideo",
+        "text": "Pobieraj audio z klipów i twórz unikalne dzwonki. Bez komplikacji."
       },
       {
-        "title": "Import z urzadzenia",
-        "text": "Ten kreator dzwonkow na iPhone importuje muzyke zapisana bezposrednio na urzadzeniu. Bez kabli i bez komputera."
+        "title": "Import z urządzenia",
+        "text": "Ten kreator dzwonków na iPhone importuje muzykę zapisaną bezpośrednio na urządzeniu. Bez kabli i bez komputera."
       },
       {
-        "title": "Ulepszenia dzwieku",
-        "text": "Eksperymentalne narzedzia zwiekszajace klarownosc i glosnosc. Zaawansowane funkcje w darmowej aplikacji na iPhone."
+        "title": "Ulepszenia dźwięku",
+        "text": "Eksperymentalne narzędzia zwiększające klarowność i głośność. Zaawansowane funkcje w darmowej aplikacji na iPhone."
       },
       {
-        "title": "Darmowa biblioteka tonow",
-        "text": "Zacznij od gotowych dzwiekow i dostosuj je do siebie. Aplikacja zawiera biblioteke darmowych tonow."
+        "title": "Darmowa biblioteka tonów",
+        "text": "Zacznij od gotowych dźwięków i dostosuj je do siebie. Aplikacja zawiera bibliotekę darmowych tonów."
       },
       {
-        "title": "Dziala offline",
-        "text": "Tworz i edytuj nawet bez internetu. Najlepszy kreator dzwonkow na iPhone, ktory dziala wszedzie."
+        "title": "Działa offline",
+        "text": "Twórz i edytuj nawet bez internetu. Najlepszy kreator dzwonków na iPhone, który działa wszędzie."
       }
     ],
-    "what_title": "Co mozesz zrobic",
-    "what_dek": "Wszystko, czego potrzebujesz, by spersonalizowac dzwieki na iPhone.",
+    "what_title": "Co możesz zrobić",
+    "what_dek": "Wszystko, czego potrzebujesz, by spersonalizować dźwięki na iPhone.",
     "what_items": [
-      "Tworz dzwonki, ktore pasuja do Twojego stylu",
-      "Tworz glosniejsze i wyrazniejsze tony, aby polaczenia sie wyroznialy",
-      "Oszczedzaj pieniadze wzgledem platnych pobran dzwonkow",
-      "Ustawiaj wyrozniajace sie dzwieki powiadomien i alarmow",
-      "Wyroznij sie unikalnymi dzwiekami dla kontaktow i aplikacji"
+      "Twórz dzwonki, które pasują do Twojego stylu",
+      "Twórz głośniejsze i wyraźniejsze tony, aby połączenia się wyróżniały",
+      "Oszczędzaj pieniądze względem płatnych pobrań dzwonków",
+      "Ustawiaj wyróżniające się dźwięki powiadomień i alarmów",
+      "Wyróżnij się unikalnymi dźwiękami dla kontaktów i aplikacji"
     ],
-    "how_title": "Jak korzystac z kreatora dzwonkow",
-    "how_dek": "Proste kroki, aby utworzyc idealny dzwonek iPhone w tej darmowej aplikacji.",
+    "how_title": "Jak korzystać z kreatora dzwonków",
+    "how_dek": "Proste kroki, aby utworzyć idealny dzwonek iPhone w tej darmowej aplikacji.",
     "how_cards": [
       {
         "title": "Krok 1: Pobierz aplikacje",

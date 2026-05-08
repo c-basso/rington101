@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { readImageDimensions } = require('./lib/imageDimensions');
 
 const {
     URLS,
@@ -105,7 +106,24 @@ function collectMissingPaths(base, candidate, currentPath = '') {
     return missing;
 }
 
-(function() {
+function getPreviewImageUrl(lang) {
+    const relative = getPreviewImageRelativePath(lang);
+    return `${SITE_URL}${relative}`;
+}
+
+function getPreviewImageRelativePath(lang) {
+    const relative = lang === DEFAULT_LANGUAGE ? 'site_preview.png' : `${lang}/site_preview.png`;
+    const rootPreview = 'site_preview.png';
+    const rootPreviewAbsolute = path.join(__dirname, '..', rootPreview);
+    const absolute = path.join(__dirname, '..', relative);
+    return fs.existsSync(absolute)
+        ? relative
+        : fs.existsSync(rootPreviewAbsolute)
+            ? rootPreview
+            : 'img/logo.webp';
+}
+
+(async function() {
     const urlsPath = path.join(__dirname, '..', 'urls.txt');
     const manifestPath = path.join(__dirname, '..', 'site.webmanifest');
     const llmsTxtPath = path.join(__dirname, '..', LLMS_TXT_PATH);
@@ -159,7 +177,17 @@ function collectMissingPaths(base, candidate, currentPath = '') {
             data.meta.alternate_languages = URLS;
             data.meta.app_store_origin = new URL(APP_STORE_URL).origin;
             data.meta.app_store_id = data.meta.app_store_id || String(APP_ID);
-            data.meta.og_logo = data.meta.og_logo || `${SITE_URL}img/logo.webp`;
+            const previewImageRelativePath = getPreviewImageRelativePath(lang);
+            const previewImagePath = path.join(__dirname, '..', previewImageRelativePath);
+            const previewImageUrl = getPreviewImageUrl(lang);
+            const previewImageDimensions = await readImageDimensions(previewImagePath);
+            data.meta.og_image = previewImageUrl;
+            data.meta.twitter_image = previewImageUrl;
+            data.meta.og_logo = previewImageUrl;
+            data.meta.og_image_width = String(previewImageDimensions.width);
+            data.meta.og_image_height = String(previewImageDimensions.height);
+            data.meta.twitter_image_width = String(previewImageDimensions.width);
+            data.meta.twitter_image_height = String(previewImageDimensions.height);
             data.meta.og_site_name = data.meta.og_site_name || data.header?.app_name || 'RingTon101';
             data.meta.og_locale = data.meta.og_locale || ({
                 en: 'en_US',

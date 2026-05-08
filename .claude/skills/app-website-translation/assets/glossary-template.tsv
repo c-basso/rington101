@@ -1,6 +1,15 @@
-key	en-US	de-DE	fr-FR	notes	apple_or_web_verified
-concept_id_unique	stable source English	locale1	locale2	what this means in UI; register (du/Sie)	no / yes + where (e.g. Settings 18.2)
-settings	Settings	…	…	entry point to preferences	yes iOS
-cancel	Cancel	…	…	verb, dismisses sheet	yes
-done	Done	…	…	complete action; not same as OK everywhere	yes
-ADD_MORE_ROWS	…	…	…	one row per app-specific term. Add columns for each BCP-47 you ship.	
+key	en-US	de-DE	fr-FR	es-ES	it-IT	ko-KR	nl-NL	pl-PL	pt-PT	ro-RO	ru-RU	th-TH	tr-TR	uk-UA	vi-VN	notes	apple_or_web_verified
+concept_id_unique	stable source English	locale1	locale2	locale3	locale4	locale5	locale6	locale7	locale8	locale9	locale10	locale11	locale12	locale13	locale14	what this means in UI; register (du/Sie/tú/usted/tu/해요체/je/ty/tu-você policy/tu/вы/สุภาพ/sen/ви/bạn)	no / yes + where (e.g. Settings 18.2)
+settings	Settings	…	Réglages	Ajustes	Impostazioni	설정	Instellingen	Ustawienia	Definições	Configurări	Настройки	การตั้งค่า	Ayarlar	Налаштування	Cài đặt	entry point to preferences	yes iOS
+cancel	Cancel	…	Annuler	Cancelar	Annulla	취소	Annuleer	Anuluj	Cancelar	Anulează	Отмена	ยกเลิก	İptal	Скасувати	Hủy	verb, dismisses sheet	yes
+done	Done	…	OK	Hecho	Fine	완료	Gereed	Gotowe	OK	Gata	Готово	เสร็จสิ้น	Bitti	Готово	Xong	complete action; not same as OK everywhere	yes
+ringtone_maker	Ringtone Maker	Ringtone Maker	Créateur de sonneries	Creador de tonos	Creatore di suonerie	벨소리 메이커	Ringtone maker	Kreator dzwonków	Criador de Toques	Creator de tonuri de apel	Создатель рингтонов	แอปทำริงโทน	Zil Sesi Yapıcı	Рингтон-мейкер	Trình tạo nhạc chuông	Keep as product/SEO phrase in headings where helpful; otherwise localized app phrase.	no (brand/SEO term)
+download_cta	Download	Herunterladen	Télécharger	Descargar	Scarica	다운로드	Downloaden	Pobierz	Descarregar	Descarcă	Скачать	ดาวน์โหลด	İndir	Завантажити	Tải xuống	CTA verb; avoid noun-heavy CTA phrasing.	yes (iOS pattern)
+custom_ringtone	Custom ringtone	Eigener Klingelton	Sonnerie personnalisée	Tono personalizado	Suoneria personalizzata	맞춤 벨소리	Aangepaste ringtone	Własny dzwonek	Toque personalizado	Ton personalizat	Персональный рингтон	ริงโทนส่วนตัว	Kişisel zil sesi	Персональний рингтон	Nhạc chuông cá nhân	User-facing benefit phrase.	no
+works_offline	Works offline	Funktioniert offline	Fonctionne hors ligne	Funciona sin conexión	Funziona offline	오프라인 지원	Werkt offline	Działa offline	Funciona offline	Funcționează offline	Работает офлайн	ใช้งานออฟไลน์ได้	Çevrimdışı çalışır	Працює офлайн	Hoạt động ngoại tuyến	Short proof point phrase.	no
+in_app_purchases	In-app purchases	In-App-Käufe	Achats intégrés	Compras dentro de la app	Acquisti in-app	인앱 구매	In-app aankopen	Zakupy w aplikacji	Compras na app	Achiziții în aplicație	Встроенные покупки	การซื้อภายในแอป	Uygulama içi satın alımlar	Покупки в застосунку	Mua hàng trong ứng dụng	Billing/FAQ term; App Store-style wording for supported locales.	yes (App Store)
+app_store	App Store	App Store	App Store	App Store	App Store	App Store	App Store	App Store	App Store	App Store	App Store	App Store	App Store	App Store	App Store	Do not translate store brand.	yes
+tone_library	Free tone library	Kostenlose Tonbibliothek	Bibliothèque gratuite de sons	Biblioteca gratuita de tonos	Libreria gratuita di suoni	무료 톤 라이브러리	Gratis tonenbibliotheek	Darmowa biblioteka dźwięków	Biblioteca gratuita de toques	Bibliotecă gratuită de tonuri	Бесплатная библиотека тонов	คลังโทนเสียงฟรี	Ücretsiz ton kütüphanesi	Безкоштовна бібліотека тонів	Thư viện âm thanh miễn phí	Feature section heading.	no
+audio_extraction	Extract from video	Audio aus Videos extrahieren	Extraire l'audio des vidéos	Extraer audio de vídeos	Estrai audio dai video	영상에서 오디오 추출	Audio uit video halen	Wyodrębnianie audio z wideo	Extrair áudio de vídeo	Extrage audio din video	Извлечение аудио из видео	ดึงเสียงจากวิดีโอ	Videodan ses çıkarma	Витягування аудіо з відео	Trích xuất âm thanh từ video	Feature/action wording; keep explicit media source.	no
+formality_voice	You form (product voice)	du	vous	tú	tu	해요체	je	ty	tu	tu	вы	สุภาพ	sen	ви	bạn	Consumer app: keep a single voice in each locale.	n/a
+ADD_MORE_ROWS	…	…	…	…	…	…	…	…	…	…	…	…	…	…	…	one row per app-specific term. Add columns for each BCP-47 you ship.	
