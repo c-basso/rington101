@@ -1,19 +1,30 @@
 # RingTon101
 
-> Free ringtone maker app for iPhone. The best ringtone maker for iPhone to create custom ringtones, mp3 ringtone maker, download and set personalized tones instantly. Works offline.
+> Free iPhone ringtone maker: trim any song, video or voice memo into a custom ringtone, text tone or alarm in a minute. No computer, no iTunes. iOS 18.6+.
 
 ## Main Sections
 
-- [Home](/): Product overview, features, FAQ, and App Store download.
+- [Home](/): Product overview, screenshots, how it works, FAQ, and App Store download.
+- [How to make a song your ringtone on iPhone](/guides/how-to-make-a-song-your-ringtone-on-iphone/): Make any song your iPhone ringtone in about a minute: import the track, trim 30 seconds, boost the volume and set it — no iTunes, no computer. Works on iOS 18.6 and iOS 26.
+- [Free ringtone maker for iPhone: what actually works](/guides/free-ringtone-maker-for-iphone/): Looking for a free ringtone maker for iPhone? Compare GarageBand, web converters, iOS 26's built-in option and RingTon101 — and see which one actually installs the tone.
+- [MP3 ringtone maker: convert any MP3 into an iPhone ringtone](/guides/mp3-ringtone-maker/): Turn an MP3 into an iPhone ringtone on the phone itself: import from Files, cut 30 seconds, convert to M4R and set it. No renaming, no iTunes, no computer.
+- [How to make a video a ringtone on iPhone](/guides/make-ringtone-from-video-iphone/): Turn the sound from any video into an iPhone ringtone: save the clip to Photos, share it to RingTon101, trim 30 seconds and set it. Works for TikTok sounds, Reels and home videos.
+- [Custom notification sound on iPhone](/guides/custom-notification-sound-iphone/): Set a custom notification or text tone on iPhone from any song, video or recording: make a 2–10 second clip in RingTon101, export as a Text Tone, and pick it in Settings or per app.
+- [Custom alarm sound on iPhone from any song](/guides/custom-alarm-sound-iphone/): Set any song, video or recording as your iPhone alarm without Apple Music: make a 30-second tone in RingTon101, install it, then pick it under Clock → Alarm → Sound.
+- [Turn a voice memo into a ringtone](/guides/voice-memo-ringtone-iphone/): Make a voice memo your iPhone ringtone or text tone: share the recording to RingTon101, trim it, boost the quiet audio and install it — no computer needed.
+- [GarageBand ringtone maker, the easy way](/guides/garageband-ringtone-maker/): How to make a ringtone with GarageBand on iPhone — the manual 12-step way and the 3-tap way where RingTon101 trims the clip and GarageBand only does the export.
+- [Custom ringtone without iTunes or a computer](/guides/custom-ringtone-iphone-without-itunes/): Add a custom ringtone to your iPhone without iTunes, Finder or any computer: import, trim and install the tone entirely on the phone with RingTon101. Works on iOS 18.6 and iOS 26.
+- [How to use Ringtone Maker: full walkthrough](/guides/how-to-use-ringtone-maker/): Complete walkthrough of the RingTon101 ringtone maker app: import from Music, Photos, Files or Voice Memos, trim, boost, export as Ringtone or Song, save projects, and set the tone.
 - [Privacy Policy](/privacy.html): Data collection and privacy information.
 - [Terms of Use](/terms.html): Legal terms for using the website and app.
 
 ## Key Facts
 
-- Platform: iPhone (iOS 16.7+)
-- Distribution: Apple App Store
-- Pricing: Free download with optional in-app purchases
-- Core workflows: Audio trim/edit, video-to-audio extraction, offline-capable editing
+- App Store name: MP3 Ringtone Maker (brand: RingTon101)
+- Platform: iPhone (iOS 18.6 or later)
+- Distribution: Apple App Store (app id 6742054029)
+- Pricing: Free download with optional one-time in-app purchases
+- Core workflows: song/video/voice memo → trim 20–30 s → boost volume → export via GarageBand → set as ringtone, text tone or alarm
 - Languages: en, de, es, fr, it, ko, nl, pl, pt, ro, ru, th, tr, uk, vi
 
 ## Entity Context
@@ -26,4 +37,4 @@
 
 ## Last Updated
 
-2026-05-08
+2026-09-16

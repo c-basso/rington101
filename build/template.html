@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="{{meta.apple_mobile_web_app_status_bar_style}}">
 <meta name="apple-itunes-app" content="app-id={{meta.app_store_id}}">
 <title>{{meta.title}}</title>
-<meta name="description" content="{{meta.description}}" />
+<meta name="description" content="{{meta.description|html_attr}}" />
 <link rel="canonical" href="{{meta.canonical}}" />
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 
@@ -25,8 +25,8 @@
 
     <!-- Open Graph -->
     <meta property="og:type" content="{{meta.og_type}}" />
-    <meta property="og:title" content="{{meta.og_title}}" />
-    <meta property="og:description" content="{{meta.og_description}}" />
+    <meta property="og:title" content="{{meta.og_title|html_attr}}" />
+    <meta property="og:description" content="{{meta.og_description|html_attr}}" />
     <meta property="og:url" content="{{meta.og_url}}" />
     <meta property="og:image" content="{{meta.og_image}}" />
     <meta property="og:image:width" content="{{meta.og_image_width}}" />
@@ -37,8 +37,8 @@
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="{{meta.twitter_card}}" />
-    <meta name="twitter:title" content="{{meta.twitter_title}}" />
-    <meta name="twitter:description" content="{{meta.twitter_description}}" />
+    <meta name="twitter:title" content="{{meta.twitter_title|html_attr}}" />
+    <meta name="twitter:description" content="{{meta.twitter_description|html_attr}}" />
     <meta name="twitter:url" content="{{meta.og_url}}" />
     <meta name="twitter:image" content="{{meta.twitter_image}}" />
     <meta name="twitter:image:width" content="{{meta.twitter_image_width}}" />
@@ -46,183 +46,216 @@
     <meta name="twitter:site" content="{{meta.twitter_site}}" />
     <meta name="twitter:creator" content="{{meta.twitter_creator}}" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="{{meta.app_store_origin}}" />
-    <link rel="preconnect" href="https://mc.yandex.ru" />
-    <link rel="dns-prefetch" href="{{meta.app_store_origin}}" />
     <link rel="dns-prefetch" href="https://mc.yandex.ru" />
+    <link rel="preload" as="image" href="{{hero.phone_src}}" fetchpriority="high" />
 
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23000'/%3E%3Ctext x='50' y='58' font-size='50' text-anchor='middle' fill='%23fff' font-family='Arial,Helvetica,sans-serif'%3E%E2%99%AB%3C/text%3E%3C/svg%3E" />
-    <link rel="apple-touch-icon" href="/img/logo.webp" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon-64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/icon-180.png" />
     <link rel="manifest" href="/site.webmanifest" />
 
     <meta name="application-name" content="{{header.app_name}} – {{header.app_name_suffix}}" />
 
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Onest:wght@400;500;600;700&display=swap" />
     <link rel="stylesheet" href="/style.css?v={{meta.version}}" />
   </head>
   <body>
-    <header class="container hero">
-      <nav aria-label="{{landing.nav_aria}}">
-        <a
-          href="{{header.download_url}}"
-          rel="noopener noreferrer"
-          target="_blank"
-          aria-label="{{header.download_aria_label}}"
-          class="logo-link"
-        >
-          <img
-            src="{{landing.hero_logo_src}}"
-            alt="{{header.logo_alt}}"
-            class="logo"
-            width="{{landing.hero_logo_width}}"
-            height="{{landing.hero_logo_height}}"
-            loading="eager"
-            decoding="async"
-          />
+    <a class="skip-link" href="#main">{{header.skip_link}}</a>
+
+    <header class="site-header">
+      <div class="container nav-row">
+        <a href="/" class="brand" aria-label="{{header.app_name}} – {{header.app_name_suffix}}">
+          <img src="/img/icon-180.png" alt="{{header.logo_alt|html_attr}}" width="40" height="40" loading="eager" decoding="async" />
+          <span class="brand-text"><strong>{{header.brand_name}}</strong><span>{{header.brand_subtitle}}</span></span>
         </a>
-      </nav>
-      <span class="badge">{{landing.hero_badge}}</span>
-      <h1>{{landing.hero_h1}}</h1>
-      <p class="lead">{{landing.hero_lead}}</p>
-      <div class="cta">
-        <a
-          class="btn"
-          href="{{header.download_url}}"
-          rel="noopener noreferrer"
-          target="_blank"
-          aria-label="{{landing.hero_cta_primary_aria}}"
-        >{{landing.hero_cta_primary}}</a>
-        <a class="btn secondary" href="#features" aria-label="{{landing.hero_cta_secondary_1_aria}}">{{landing.hero_cta_secondary_1}}</a>
-        <a class="btn secondary" href="#how-to-use" aria-label="{{landing.hero_cta_secondary_2_aria}}">{{landing.hero_cta_secondary_2}}</a>
+        <nav class="site-nav" aria-label="{{header.nav_aria}}">
+          {{#each header.nav as |item|}}
+          <a href="{{item.href}}">{{item.label}}</a>
+          {{/each}}
+        </nav>
+        <a class="btn btn-sm" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{header.download_aria_label|html_attr}}">{{header.download_text}}</a>
       </div>
     </header>
 
-    <main class="container">
-      <section class="section geo-summary" aria-label="{{geo.summary_aria}}">
-        <h2>{{header.brand_name}}</h2>
-        <p class="muted">{{geo.summary_lead}}</p>
-        <p class="muted">{{geo.summary_body}}</p>
-      </section>
-
-      <section class="section">
-        <p class="section-eyebrow">{{geo.stats_eyebrow}}</p>
-        <h2>{{geo.stats_title}}</h2>
-        <div class="grid">
-          {{#each geo.stats as |item|}}
-          <div class="card">
-            <h3>{{item.value}}</h3>
-            <p>{{item.label}}</p>
-          </div>
-          {{/each}}
-        </div>
-      </section>
-
-      <section class="section">
-        <p class="section-eyebrow">{{geo.compare_eyebrow}}</p>
-        <h2>{{geo.compare_title}}</h2>
-        <p class="muted">{{geo.compare_intro}}</p>
-        <div class="table-wrap" role="region" aria-label="{{geo.row_aria}}">
-          <table class="compare-table">
-            <thead>
-              <tr>
-                <th scope="col">{{geo.compare_col_topic}}</th>
-                <th scope="col">{{geo.compare_col_system}}</th>
-                <th scope="col">{{geo.compare_col_app}}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {{#each geo.compare_rows as |row|}}
-              <tr>
-                <th scope="row">{{row.topic}}</th>
-                <td>{{row.system}}</td>
-                <td>{{row.app}}</td>
-              </tr>
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">{{hero.eyebrow}}</p>
+            <h1 id="hero-title">{{hero.h1}}</h1>
+            <p class="lead">{{hero.lead}}</p>
+            <div class="cta-row">
+              <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{hero.cta_primary_aria|html_attr}}">{{hero.cta_primary}}</a>
+              <a class="btn btn-ghost btn-lg" href="#how-it-works" aria-label="{{hero.cta_secondary_aria|html_attr}}">{{hero.cta_secondary}}</a>
+            </div>
+            <ul class="chips" aria-label="Supported sources">
+              {{#each hero.chips as |chip|}}
+              <li>{{chip}}</li>
               {{/each}}
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section id="features" class="section">
-        <h2>{{landing.features_title}}</h2>
-        <p class="muted">{{landing.features_dek}}</p>
-        <div class="grid">
-          {{#each landing.features as |item|}}
-          <div class="card"><h3>{{item.title}}</h3><p>{{item.text}}</p></div>
-          {{/each}}
-        </div>
-      </section>
-
-      <section class="section">
-        <h2>{{landing.what_title}}</h2>
-        <p class="muted">{{landing.what_dek}}</p>
-        <ul class="list">
-          {{#each landing.what_items as |item|}}
-          <li>{{item}}</li>
-          {{/each}}
-        </ul>
-      </section>
-
-      <section class="section" id="how-to-use">
-        <h2>{{landing.how_title}}</h2>
-        <p class="muted">{{landing.how_dek}}</p>
-        <div class="grid">
-          {{#each landing.how_cards as |card|}}
-          <div class="card">
-            <h3>{{card.title}}</h3>
-            <p>{{card.text}}</p>
+            </ul>
+            <dl class="proof">
+              {{#each hero.proof as |item|}}
+              <div><dt>{{item.value}}</dt><dd>{{item.label}}</dd></div>
+              {{/each}}
+            </dl>
           </div>
-          {{/each}}
+          <div class="hero-visual" aria-hidden="false">
+            <div class="wave" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <img class="hero-phone" src="{{hero.phone_src}}" alt="{{hero.phone_alt|html_attr}}" width="{{hero.phone_width}}" height="{{hero.phone_height}}" loading="eager" decoding="async" fetchpriority="high" />
+          </div>
         </div>
       </section>
 
-      <section class="section">
-        <h2>{{landing.why_title}}</h2>
-        <p class="muted">{{landing.why_dek}}</p>
-        <ul class="list">
-          {{#each landing.why_items as |item|}}
-          <li>{{item|unsafe_html}}</li>
-          {{/each}}
-        </ul>
-      </section>
-
-      <section class="section">
-        <h2>{{geo.faq_section_title}}</h2>
-        <p class="muted">{{geo.faq_section_dek}}</p>
-        <div class="grid">
-          {{#each landing.faq_cards as |card|}}
-          <div class="card"><h3>{{card.q}}</h3><p>{{card.a}}</p></div>
-          {{/each}}
+      <!-- DOWNLOAD -->
+      <section id="download" class="section download" aria-labelledby="download-title">
+        <div class="container download-grid">
+          <div class="download-icon">
+            <img src="/img/icon-512.png" alt="{{header.logo_alt|html_attr}}" width="512" height="512" loading="lazy" decoding="async" />
+          </div>
+          <div class="download-copy">
+            <p class="eyebrow">{{download.eyebrow}}</p>
+            <h2 id="download-title">{{download.title}}</h2>
+            <p class="dek">{{download.dek}}</p>
+            <ul class="bullets">
+              {{#each download.bullets as |b|}}
+              <li><strong>{{b.title}}</strong><span>{{b.text}}</span></li>
+              {{/each}}
+            </ul>
+            <a class="store-badge" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{download.cta_aria|html_attr}}">
+              <span class="store-badge-small">{{download.app_store_label_small}}</span>
+              <span class="store-badge-big">{{download.app_store_label_big}}</span>
+            </a>
+            <p class="fine">{{download.note}}</p>
+          </div>
         </div>
       </section>
 
-      <section class="section">
-        <h2>{{landing.final_title}}</h2>
-        <p class="muted">{{landing.final_dek}}</p>
-        <div class="cta">
-          <a
-            class="btn"
-            href="{{header.download_url}}"
-            rel="noopener noreferrer"
-            target="_blank"
-            aria-label="{{landing.final_cta_aria}}"
-          >{{landing.final_cta}}</a>
+      <!-- SCREENSHOTS -->
+      <section id="screenshots" class="section screenshots" aria-labelledby="screens-title">
+        <div class="container">
+          <p class="eyebrow">{{screenshots.eyebrow}}</p>
+          <h2 id="screens-title">{{screenshots.title}}</h2>
+          <p class="dek">{{screenshots.dek}}</p>
         </div>
-        <p class="muted final-note">{{landing.final_note}}</p>
+        <div class="gallery" role="list">
+          {{#each screenshots.items as |shot|}}
+          <figure class="shot" role="listitem">
+            <img src="{{shot.src}}" alt="{{shot.alt|html_attr}}" width="600" height="1298" loading="lazy" decoding="async" />
+            <figcaption>{{shot.caption}}</figcaption>
+          </figure>
+          {{/each}}
+        </div>
+        <p class="scroll-hint container" aria-hidden="true">{{screenshots.scroll_hint}} →</p>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how-it-works" class="section how" aria-labelledby="how-title">
+        <div class="container">
+          <p class="eyebrow">{{how.eyebrow}}</p>
+          <h2 id="how-title">{{how.title}}</h2>
+          <p class="dek">{{how.dek}}</p>
+          <ol class="steps">
+            {{#each how.steps as |step|}}
+            <li class="step">
+              <span class="step-num" aria-hidden="true"></span>
+              <div class="step-body">
+                <h3 class="step-title">{{step.title}}</h3>
+                <p>{{step.text}}</p>
+              </div>
+            </li>
+            {{/each}}
+          </ol>
+          <aside class="callout tip" role="note"><strong>{{how.note_title}}</strong> {{how.note}}</aside>
+          <div class="cta-row center">
+            <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{hero.cta_primary_aria|html_attr}}">{{how.cta}}</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section id="features" class="section features" aria-labelledby="features-title">
+        <div class="container">
+          <p class="eyebrow">{{features.eyebrow}}</p>
+          <h2 id="features-title">{{features.title}}</h2>
+          <div class="grid">
+            {{#each features.items as |f|}}
+            <article class="card"><h3>{{f.title}}</h3><p>{{f.text}}</p></article>
+            {{/each}}
+          </div>
+        </div>
+      </section>
+
+      <!-- GUIDES -->
+      <section id="guides" class="section guides" aria-labelledby="guides-title">
+        <div class="container">
+          <p class="eyebrow">{{guides.eyebrow}}</p>
+          <h2 id="guides-title">{{guides.title}}</h2>
+          <p class="dek">{{guides.dek}}</p>
+          <div class="grid guide-grid">
+            {{#each guides.items as |g|}}
+            <a class="card guide-card" href="{{g.url}}">
+              <span class="guide-eyebrow">{{g.eyebrow}}</span>
+              <h3>{{g.title}}</h3>
+              <p>{{g.dek}}</p>
+              <span class="guide-link">{{guides.read_label}} →</span>
+            </a>
+            {{/each}}
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section faq" aria-labelledby="faq-title">
+        <div class="container narrow">
+          <p class="eyebrow">{{faq.eyebrow}}</p>
+          <h2 id="faq-title">{{faq.title}}</h2>
+          <p class="dek">{{faq.dek}}</p>
+          <div class="faq-list">
+            {{#each faq.items as |item|}}
+            <details class="faq-item">
+              <summary><h3>{{item.q}}</h3></summary>
+              <div class="faq-answer">
+                <p>{{item.a}}</p>
+                <a class="learn-more" href="{{item.learn_more_url}}">{{faq.learn_more_label}} →</a>
+              </div>
+            </details>
+            {{/each}}
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL CTA -->
+      <section id="get-the-app" class="section final" aria-labelledby="final-title">
+        <div class="container final-box">
+          <img src="/img/icon-180.png" alt="" width="96" height="96" loading="lazy" decoding="async" />
+          <h2 id="final-title">{{final.title}}</h2>
+          <p class="dek">{{final.dek}}</p>
+          <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{final.cta_aria|html_attr}}">{{final.cta}}</a>
+          <p class="fine">{{final.note}}</p>
+        </div>
       </section>
     </main>
 
-    <footer class="container footer" role="contentinfo">
-      <div>{{footer.line_simple}}</div>
-      <div>{{footer.last_updated_label}} <time datetime="{{footer.last_updated_iso}}">{{footer.last_updated_iso}}</time></div>
-      <nav aria-label="{{footer.nav_aria}}">
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
         <div>
-          <a href="/terms.html" rel="noopener">{{footer.terms_link}}</a>
-          ·
-          <a href="/privacy.html" rel="noopener">{{footer.privacy_link}}</a>
-          ·
-          <a href="{{header.download_url}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a>
+          <div class="footer-brand"><strong>{{header.brand_name}}</strong> · {{header.brand_subtitle}}</div>
+          <p class="fine">{{footer.tagline}}</p>
+          <p class="fine">{{footer.line_simple}} · {{footer.last_updated_label}} <time datetime="{{footer.last_updated_iso}}">{{footer.last_updated_iso}}</time></p>
         </div>
-      </nav>
+        <nav aria-label="{{footer.nav_aria}}" class="footer-nav">
+          <a href="#guides">{{footer.guides_link_text}}</a>
+          <a href="/terms.html" rel="noopener">{{footer.terms_link}}</a>
+          <a href="/privacy.html" rel="noopener">{{footer.privacy_link}}</a>
+          <a href="{{header.download_url}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a>
+        </nav>
+      </div>
+      <p class="container fine disclaimer">{{footer.disclaimer}}</p>
     </footer>
 
     <!-- Structured Data (JSON-LD) for SEO -->

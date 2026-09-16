@@ -1,0 +1,87 @@
+{
+  "slug": "custom-alarm-sound-iphone",
+  "order": 6,
+  "published": "2026-09-16",
+  "updated": "2026-09-16",
+  "eyebrow": "Alarms",
+  "meta": {
+    "title": "Custom Alarm Sound on iPhone: Wake Up to Your Own Song (Free)",
+    "description": "Set any song, video or recording as your iPhone alarm without Apple Music: make a 30-second tone in RingTon101, install it, then pick it under Clock → Alarm → Sound."
+  },
+  "card": {
+    "title": "Custom alarm sound on iPhone from any song",
+    "dek": "No Apple Music subscription needed: make a 30-second tone, install it, and choose it in the Clock app."
+  },
+  "h1": "How to set a custom alarm sound on iPhone",
+  "intro_html": "The Clock app can use any installed ringtone as an alarm — which means any song, video or recording you turn into a ringtone with RingTon101 can wake you up. This is the free alternative to the \"Pick a song\" option, which only works with Apple Music tracks and a subscription. Here's how to make a wake-up tone that's loud enough, loops cleanly, and actually gets you out of bed.",
+  "quick_answer": {
+    "label": "Quick answer",
+    "html": "Make a 30 s clip in RingTon101 → <strong>Ringtone → Download</strong> → GarageBand <strong>Share → Ringtone → Export</strong> → <strong>Standard Ringtone</strong>. Then <strong>Clock → Alarm → Edit → Sound</strong> and pick it from the Ringtones list. The clip loops until you stop the alarm."
+  },
+  "sections": [
+    {
+      "id": "apple-music-vs-custom",
+      "h2": "\"Pick a song\" vs. a custom tone",
+      "blocks": [
+        { "type": "p", "html": "In Clock → Alarm → Sound, the <em>Pick a song</em> option only shows tracks from Apple Music or songs synced through the Music app. If you have an MP3, a downloaded song, a voice recording or a video clip, that option can't use it — and if you don't subscribe to Apple Music, it's mostly empty. A custom ringtone sidesteps all of that: it's a file installed on the phone, so it works offline, without a subscription, and it's listed under <em>Ringtones</em> in the same menu." },
+        { "type": "table", "head": ["", "Pick a song (Apple Music)", "Custom tone (RingTon101)"],
+          "rows": [
+            ["Needs a subscription", "Yes, for streamed songs", "No"],
+            ["Works with MP3 / video / voice memo", "No", "Yes"],
+            ["Plays the exact part you chose", "Starts from the beginning", "Yes — you pick the 30 s"],
+            ["Volume boost", "No", "Up to 7×"],
+            ["Works offline / in Airplane mode", "Only if downloaded", "Always"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "h2": "Step by step: song to alarm",
+      "blocks": [
+        { "type": "steps", "items": [
+          { "title": "Choose the wake-up sound", "text": "Open RingTon101 and import the song, video or recording. Upbeat songs with a clear beat make better alarms than slow intros — you're going to hear it half asleep." },
+          { "title": "Trim 30 seconds that loop well", "text": "Drag the handles to the most energetic 30 seconds. Alarms repeat the tone until dismissed, so end the selection at the end of a phrase, not mid-word, and add a short fade so the loop point isn't a click." },
+          { "title": "Boost the volume", "text": "Set <strong>Boost Volume</strong> higher than you would for a ringtone — 3× or more. The alarm volume also follows Settings → Sounds &amp; Haptics → Ringtone and Alert Volume." },
+          { "title": "Export and install", "text": "Tap <strong>Ringtone → Download</strong>, then in GarageBand <strong>Share → Ringtone → Export → Standard Ringtone</strong>." },
+          { "title": "Set it in Clock", "text": "Open <strong>Clock → Alarm</strong>, tap an alarm (or +), tap <strong>Sound</strong>, scroll to <strong>Ringtones</strong> and choose your tone. It appears at the top of the list." }
+        ]},
+        { "type": "cta" }
+      ]
+    },
+    {
+      "id": "tips",
+      "h2": "Making an alarm that actually wakes you",
+      "blocks": [
+        { "type": "ul", "items": [
+          "<strong>Start loud.</strong> Skip quiet intros; begin on the drop or the chorus.",
+          "<strong>Loop-friendly ending.</strong> Because the alarm repeats, cut at the end of a bar so the restart feels natural.",
+          "<strong>Two alarms, two tones.</strong> A gentle tone at 6:50, your loudest cut at 7:00.",
+          "<strong>Check silent mode.</strong> Alarms play even with the Ring/Silent switch on silent, but Focus modes can quiet notifications — alarms still fire.",
+          "<strong>Sleep schedule alarms</strong> (Health → Sleep) use the same Ringtones list, so your custom tone works there too."
+        ]}
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "h2": "Troubleshooting",
+      "blocks": [
+        { "type": "h3", "text": "My tone isn't listed under Sound" },
+        { "type": "p", "html": "Scroll down — custom tones sit under the <em>Ringtones</em> header, above Apple's built-in ones. If it's missing entirely, the GarageBand export didn't complete or the clip was over 30 seconds." },
+        { "type": "h3", "text": "The alarm is quieter than the preview" },
+        { "type": "p", "html": "Alarm volume is set by Ringtone and Alert Volume in Settings → Sounds &amp; Haptics (and \"Change with Buttons\" if enabled). Turn that up, and re-export with a higher Boost if needed." },
+        { "type": "h3", "text": "It plays once and stops" },
+        { "type": "p", "html": "That's the snooze/stop behavior — alarms loop until dismissed or for about 15 minutes. If it stops immediately, check that the alarm's Sound isn't set to None." }
+      ]
+    }
+  ],
+  "faq": [
+    { "q": "Can I set a song as my alarm on iPhone without Apple Music?", "a": "Yes. Turn the song into a custom ringtone with RingTon101 and choose it under Clock → Alarm → Sound → Ringtones. No subscription required." },
+    { "q": "How long can an alarm sound be?", "a": "Alarms use ringtones, so the clip is up to 30 seconds and loops until you stop it." },
+    { "q": "Can I use a voice recording or a video as an alarm?", "a": "Yes. Import the voice memo or video into RingTon101, trim it and export as a ringtone; it then appears in the alarm sound list." },
+    { "q": "Why can't I pick my MP3 in the Clock app?", "a": "Pick a song only reads the Music app / Apple Music library. Files and MP3s aren't visible there — install the clip as a ringtone instead." },
+    { "q": "Does the custom alarm work in Do Not Disturb?", "a": "Yes. Alarms fire through Focus modes and silent mode." }
+  ],
+  "related": ["how-to-make-a-song-your-ringtone-on-iphone", "custom-notification-sound-iphone", "voice-memo-ringtone-iphone", "free-ringtone-maker-for-iphone"],
+  "howto": { "name": "How to set a custom alarm sound on iPhone", "total_time": "PT3M" }
+}

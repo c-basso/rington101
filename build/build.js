@@ -2,11 +2,14 @@ const fs = require('fs');
 const path = require('path');
 const { readImageDimensions } = require('./lib/imageDimensions');
 
+const { loadGuides, renderGuideBody, collectHowToSteps, stripHtml: stripGuideHtml } = require('./lib/guides');
+
 const {
     URLS,
     SITE_URL,
     DEFAULT_LANGUAGE,
     LANGUAGES,
+    V2_LANGUAGES,
     APP_ID,
     APP_STORE_URL,
     LLMS_TXT_PATH,
@@ -123,34 +126,225 @@ function getPreviewImageRelativePath(lang) {
             : 'img/logo.webp';
 }
 
+function renderTemplate(template, data) {
+    // Function to get value from nested object path
+    function getValue(obj, path) {
+        const keys = path.split('.');
+        let value = obj;
+    
+        for (const k of keys) {
+            if (value && typeof value === 'object' && k in value) {
+                value = value[k];
+            } else {
+                return undefined;
+            }
+        }
+    
+        return value;
+    }
+
+    function escapeHtmlAttr(str) {
+        if (typeof str !== 'string') return str;
+        return str
+            .replace(/&/g, '&amp;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;');
+    }
+
+    // Function to get value from nested object path, checking context variables first
+    function getValueFromContext(context, path) {
+        // First try direct path (e.g., "content.sections" from root)
+        let value = getValue(context, path);
+        if (value !== undefined) {
+            return value;
+        }
+    
+        // If path contains dots, try to resolve from context variables (for nested #each)
+        // This handles cases like "section.list_items" where "section" is a variable from outer loop
+        if (path.includes('.')) {
+            const parts = path.split('.');
+            const firstPart = parts[0];
+        
+            // Check if firstPart is a direct property in context (set by outer #each loop)
+            // This is the key: when we have nested #each, the outer loop sets variables like "section"
+            // in the mergedContext, so we need to check if firstPart exists as a direct property
+            if (firstPart in context) {
+                const firstValue = context[firstPart];
+                // Allow both objects and arrays (arrays are objects in JS, but we want to traverse them)
+                if (firstValue && typeof firstValue === 'object' && firstValue !== null) {
+                    const restPath = parts.slice(1).join('.');
+                    if (restPath) {
+                        value = getValue(firstValue, restPath);
+                        if (value !== undefined) {
+                            return value;
+                        }
+                    } else {
+                        // If no rest path, return the object itself
+                        return firstValue;
+                    }
+                }
+            }
+        }
+    
+        return undefined;
+    }
+
+    // Function to replace variables in template
+    function replaceVariables(template, context) {
+        // Match `{{key}}` but not Handlebars-style raw HTML `{{{ ... }}}` (triple braces).
+        return template.replace(/\{\{(?!\{)([^}]+)\}\}(?!\})/g, (match, key) => {
+            const rawKey = key.trim();
+        
+            // Skip #each blocks and /each - these are handled by processEachBlocks
+            if (rawKey.startsWith('#each') || rawKey === '/each') {
+                return match; // Keep as-is, will be processed by processEachBlocks
+            }
+        
+            const [pathExpression, ...filters] = rawKey
+                .split('|')
+                .map(s => s.trim())
+                .filter(Boolean);
+
+            let value = getValue(context, pathExpression);
+        
+            if (value !== undefined) {
+                for (const filter of filters) {
+                    if (filter === 'json') {
+                        value = JSON.stringify(value);
+                    } else if (filter === 'unsafe_html') {
+                        // Trusted locale-controlled HTML fragments only (no additional escaping).
+                        value = String(value);
+                    } else if (filter === 'html_attr') {
+                        value = escapeHtmlAttr(String(value));
+                    } else {
+                        console.warn(`Warning: Unknown filter "${filter}" in ${rawKey}`);
+                    }
+                }
+                return value;
+            } else {
+                // Only warn for variables that aren't from #each loops (which are processed separately)
+                // Variables like "item" are expected to be in the context when processing inner #each blocks
+                // If they're not found, it means the #each block wasn't processed, which is a different issue
+                // Don't warn for common loop variable names that might be processed later
+                // Also don't warn for structured_data properties that are created dynamically by the build script
+                const isLoopVariable = ['item', 'feature', 'section'].includes(pathExpression);
+                const isStructuredData = pathExpression.startsWith('seo.structured_data.');
+                if (!isLoopVariable && !isStructuredData) {
+                    console.warn(`Warning: Variable ${pathExpression} not found in data`);
+                }
+                return match; // Keep original placeholder if not found
+            }
+        });
+    }
+
+    // Function to process #each blocks (handles nested blocks recursively)
+    function processEachBlocks(template, data) {
+        // Pattern to match {{#each path as |varName|}}...{{/each}}
+        const eachPattern = /\{\{#each\s+([^\s]+)\s+as\s+\|([^|]+)\|\}\}([\s\S]*?)\{\{\/each\}\}/;
+        let result = template;
+        let match;
+    
+        // Keep processing until no more #each blocks are found
+        while ((match = result.match(eachPattern)) !== null) {
+            const fullMatch = match[0];
+            const arrayPath = match[1].trim();
+            const varName = match[2].trim();
+            let blockContent = match[3];
+        
+            // Get the array from data, checking context variables for nested paths
+            let array = getValueFromContext(data, arrayPath);
+        
+            if (!Array.isArray(array)) {
+                // Only warn if it's not an empty array (which is valid)
+                if (array !== undefined && array !== null) {
+                    console.warn(`Warning: ${arrayPath} is not an array (got ${typeof array})`);
+                } else {
+                    // Don't warn for nested paths that might not exist in some sections
+                    if (!arrayPath.includes('.')) {
+                        console.warn(`Warning: ${arrayPath} is not an array or not found`);
+                    }
+                }
+                result = result.replace(fullMatch, '');
+                continue;
+            }
+        
+            // Process each item in the array
+            let processedBlocks = array.map((item, index) => {
+                // Create context with the item accessible by varName
+                const itemContext = { [varName]: item };
+                const mergedContext = { ...data, ...itemContext };
+            
+                // Recursively process nested #each blocks first
+                let processedContent = processEachBlocks(blockContent, mergedContext);
+            
+                // Then process variables in the block content
+                processedContent = replaceVariables(processedContent, mergedContext);
+            
+                return processedContent;
+            }).join('');
+        
+            // Remove trailing comma after the last item in JSON-LD arrays
+            // Pattern: }, followed by newline, optional whitespace/newlines, then closing bracket
+            processedBlocks = processedBlocks.replace(/,\s*\n[\s\n]*\]/g, '\n            ]');
+            // Also handle comma on same line as closing bracket (fallback)
+            processedBlocks = processedBlocks.replace(/,\s*\]/g, ']');
+        
+            // Replace the entire #each block with processed content
+            result = result.replace(fullMatch, processedBlocks);
+        }
+    
+        return result;
+    }
+
+
+    // First process #each blocks, then replace remaining variables
+    let result = processEachBlocks(template, data);
+    result = replaceVariables(result, data);
+
+    // Final cleanup: remove any trailing commas before closing brackets in JSON-LD
+    result = result.replace(/,\s*\n[\s\n]*\]/g, '\n            ]');
+    result = result.replace(/,\s*\]/g, ']');
+    return result;
+}
+
 (async function() {
     const urlsPath = path.join(__dirname, '..', 'urls.txt');
     const manifestPath = path.join(__dirname, '..', 'site.webmanifest');
     const llmsTxtPath = path.join(__dirname, '..', LLMS_TXT_PATH);
     const defaultLocaleJsonPath = path.join(__dirname, `${DEFAULT_LANGUAGE}.json`);
     const defaultLocaleSource = JSON.parse(fs.readFileSync(defaultLocaleJsonPath, 'utf8'));
+    // Locales not yet migrated to the v2 landing keep the legacy template + legacy key set.
+    const legacyLocaleJsonPath = path.join(__dirname, `${DEFAULT_LANGUAGE}.legacy.json`);
+    const legacyLocaleSource = fs.existsSync(legacyLocaleJsonPath)
+        ? JSON.parse(fs.readFileSync(legacyLocaleJsonPath, 'utf8'))
+        : defaultLocaleSource;
     const allUrls = new Set(URLS.map(({ url }) => url));
     let defaultLocaleData = null;
+    const guidesByLang = {};
 
 
     for (const lang of LANGUAGES) {
         try {
             const htmlDir = path.join(__dirname, lang === DEFAULT_LANGUAGE ? '..' : `../${lang}/`);
+            const isV2 = V2_LANGUAGES.includes(lang);
 
             // Read the template and JSON files
-            const templatePath = path.join(__dirname, 'template.html');
+            const templatePath = path.join(__dirname, isV2 ? 'template.html' : 'template.legacy.html');
             const jsonPath = path.join(__dirname, `${lang}.json`);
             const outputPath = path.join(htmlDir, 'index.html');
 
             if (!fs.existsSync(htmlDir)) {
                 fs.mkdirSync(htmlDir, { recursive: true });
             }
-            
+
             const template = fs.readFileSync(templatePath, 'utf8');
             const localizedOverrides = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
             let data = localizedOverrides;
             if (lang !== DEFAULT_LANGUAGE) {
-                const missingLocalePaths = collectMissingPaths(defaultLocaleSource, localizedOverrides);
+                const baseSource = isV2 ? defaultLocaleSource : legacyLocaleSource;
+                const missingLocalePaths = collectMissingPaths(baseSource, localizedOverrides);
                 if (missingLocalePaths.length > 0) {
                     console.error(`❌ Locale validation failed for ${lang}.json`);
                     console.error(`Missing required localized fields (${missingLocalePaths.length}):`);
@@ -159,8 +353,30 @@ function getPreviewImageRelativePath(lang) {
                     }
                     throw new Error(`Locale ${lang}.json is incomplete. Fill all required keys before build.`);
                 }
-                const fallbackBase = defaultLocaleData || defaultLocaleSource;
+                const fallbackBase = isV2 ? (defaultLocaleData || defaultLocaleSource) : legacyLocaleSource;
                 data = deepMerge(fallbackBase, localizedOverrides);
+            }
+
+            // v2 landing: derive secondary structures from the primary copy so nothing is duplicated in JSON.
+            if (isV2) {
+                const guides = loadGuides(lang);
+                guidesByLang[lang] = guides;
+                if (!data.guides) data.guides = {};
+                data.guides.items = guides.map((g) => ({
+                    title: g.card?.title || g.h1,
+                    dek: g.card?.dek || g.meta?.description,
+                    url: g.url,
+                    eyebrow: g.eyebrow || ''
+                }));
+                if (Array.isArray(data.how?.steps) && !data.how_it_works) {
+                    data.how_it_works = {
+                        steps: data.how.steps.map((s) => ({ title: s.title, description: s.text, url: `${data.meta?.canonical}#how-it-works` }))
+                    };
+                }
+                if (Array.isArray(data.faq?.items) && !data.seo?.faq) {
+                    if (!data.seo) data.seo = {};
+                    data.seo.faq = data.faq.items.map((f) => ({ question: f.q, answer: f.a }));
+                }
             }
             
             // Add build timestamp for cache busting
@@ -376,185 +592,7 @@ function getPreviewImageRelativePath(lang) {
                 ]
             };
             
-            // Function to get value from nested object path
-            function getValue(obj, path) {
-                const keys = path.split('.');
-                let value = obj;
-                
-                for (const k of keys) {
-                    if (value && typeof value === 'object' && k in value) {
-                        value = value[k];
-                    } else {
-                        return undefined;
-                    }
-                }
-                
-                return value;
-            }
-
-            function escapeHtmlAttr(str) {
-                if (typeof str !== 'string') return str;
-                return str
-                    .replace(/&/g, '&amp;')
-                    .replace(/"/g, '&quot;')
-                    .replace(/'/g, '&#39;')
-                    .replace(/</g, '&lt;')
-                    .replace(/>/g, '&gt;');
-            }
-            
-            // Function to get value from nested object path, checking context variables first
-            function getValueFromContext(context, path) {
-                // First try direct path (e.g., "content.sections" from root)
-                let value = getValue(context, path);
-                if (value !== undefined) {
-                    return value;
-                }
-                
-                // If path contains dots, try to resolve from context variables (for nested #each)
-                // This handles cases like "section.list_items" where "section" is a variable from outer loop
-                if (path.includes('.')) {
-                    const parts = path.split('.');
-                    const firstPart = parts[0];
-                    
-                    // Check if firstPart is a direct property in context (set by outer #each loop)
-                    // This is the key: when we have nested #each, the outer loop sets variables like "section"
-                    // in the mergedContext, so we need to check if firstPart exists as a direct property
-                    if (firstPart in context) {
-                        const firstValue = context[firstPart];
-                        // Allow both objects and arrays (arrays are objects in JS, but we want to traverse them)
-                        if (firstValue && typeof firstValue === 'object' && firstValue !== null) {
-                            const restPath = parts.slice(1).join('.');
-                            if (restPath) {
-                                value = getValue(firstValue, restPath);
-                                if (value !== undefined) {
-                                    return value;
-                                }
-                            } else {
-                                // If no rest path, return the object itself
-                                return firstValue;
-                            }
-                        }
-                    }
-                }
-                
-                return undefined;
-            }
-            
-            // Function to replace variables in template
-            function replaceVariables(template, context) {
-                // Match `{{key}}` but not Handlebars-style raw HTML `{{{ ... }}}` (triple braces).
-                return template.replace(/\{\{(?!\{)([^}]+)\}\}(?!\})/g, (match, key) => {
-                    const rawKey = key.trim();
-                    
-                    // Skip #each blocks and /each - these are handled by processEachBlocks
-                    if (rawKey.startsWith('#each') || rawKey === '/each') {
-                        return match; // Keep as-is, will be processed by processEachBlocks
-                    }
-                    
-                    const [pathExpression, ...filters] = rawKey
-                        .split('|')
-                        .map(s => s.trim())
-                        .filter(Boolean);
-
-                    let value = getValue(context, pathExpression);
-                    
-                    if (value !== undefined) {
-                        for (const filter of filters) {
-                            if (filter === 'json') {
-                                value = JSON.stringify(value);
-                            } else if (filter === 'unsafe_html') {
-                                // Trusted locale-controlled HTML fragments only (no additional escaping).
-                                value = String(value);
-                            } else if (filter === 'html_attr') {
-                                value = escapeHtmlAttr(String(value));
-                            } else {
-                                console.warn(`Warning: Unknown filter "${filter}" in ${rawKey}`);
-                            }
-                        }
-                        return value;
-                    } else {
-                        // Only warn for variables that aren't from #each loops (which are processed separately)
-                        // Variables like "item" are expected to be in the context when processing inner #each blocks
-                        // If they're not found, it means the #each block wasn't processed, which is a different issue
-                        // Don't warn for common loop variable names that might be processed later
-                        // Also don't warn for structured_data properties that are created dynamically by the build script
-                        const isLoopVariable = ['item', 'feature', 'section'].includes(pathExpression);
-                        const isStructuredData = pathExpression.startsWith('seo.structured_data.');
-                        if (!isLoopVariable && !isStructuredData) {
-                            console.warn(`Warning: Variable ${pathExpression} not found in data`);
-                        }
-                        return match; // Keep original placeholder if not found
-                    }
-                });
-            }
-            
-            // Function to process #each blocks (handles nested blocks recursively)
-            function processEachBlocks(template, data) {
-                // Pattern to match {{#each path as |varName|}}...{{/each}}
-                const eachPattern = /\{\{#each\s+([^\s]+)\s+as\s+\|([^|]+)\|\}\}([\s\S]*?)\{\{\/each\}\}/;
-                let result = template;
-                let match;
-                
-                // Keep processing until no more #each blocks are found
-                while ((match = result.match(eachPattern)) !== null) {
-                    const fullMatch = match[0];
-                    const arrayPath = match[1].trim();
-                    const varName = match[2].trim();
-                    let blockContent = match[3];
-                    
-                    // Get the array from data, checking context variables for nested paths
-                    let array = getValueFromContext(data, arrayPath);
-                    
-                    if (!Array.isArray(array)) {
-                        // Only warn if it's not an empty array (which is valid)
-                        if (array !== undefined && array !== null) {
-                            console.warn(`Warning: ${arrayPath} is not an array (got ${typeof array})`);
-                        } else {
-                            // Don't warn for nested paths that might not exist in some sections
-                            if (!arrayPath.includes('.')) {
-                                console.warn(`Warning: ${arrayPath} is not an array or not found`);
-                            }
-                        }
-                        result = result.replace(fullMatch, '');
-                        continue;
-                    }
-                    
-                    // Process each item in the array
-                    let processedBlocks = array.map((item, index) => {
-                        // Create context with the item accessible by varName
-                        const itemContext = { [varName]: item };
-                        const mergedContext = { ...data, ...itemContext };
-                        
-                        // Recursively process nested #each blocks first
-                        let processedContent = processEachBlocks(blockContent, mergedContext);
-                        
-                        // Then process variables in the block content
-                        processedContent = replaceVariables(processedContent, mergedContext);
-                        
-                        return processedContent;
-                    }).join('');
-                    
-                    // Remove trailing comma after the last item in JSON-LD arrays
-                    // Pattern: }, followed by newline, optional whitespace/newlines, then closing bracket
-                    processedBlocks = processedBlocks.replace(/,\s*\n[\s\n]*\]/g, '\n            ]');
-                    // Also handle comma on same line as closing bracket (fallback)
-                    processedBlocks = processedBlocks.replace(/,\s*\]/g, ']');
-                    
-                    // Replace the entire #each block with processed content
-                    result = result.replace(fullMatch, processedBlocks);
-                }
-                
-                return result;
-            }
-            
-            // First process #each blocks, then replace remaining variables
-            let result = processEachBlocks(template, data);
-            result = replaceVariables(result, data);
-            
-            // Final cleanup: remove any trailing commas before closing brackets in JSON-LD
-            // This catches any trailing commas that might have been missed
-            result = result.replace(/,\s*\n[\s\n]*\]/g, '\n            ]');
-            result = result.replace(/,\s*\]/g, ']');
+            const result = renderTemplate(template, data);
             
             // Write the result to en.html
             fs.writeFileSync(outputPath, result, 'utf8');
@@ -566,6 +604,127 @@ function getPreviewImageRelativePath(lang) {
         } catch (error) {
             console.error('❌ Error building HTML:', error.message);
             process.exit(1);
+        }
+    }
+
+    // Guide pages (long-tail SEO articles) for v2 locales.
+    const guideTemplatePath = path.join(__dirname, 'guide-template.html');
+    const guideTemplate = fs.existsSync(guideTemplatePath) ? fs.readFileSync(guideTemplatePath, 'utf8') : null;
+    const builtGuides = [];
+    for (const [lang, guides] of Object.entries(guidesByLang)) {
+        if (!guideTemplate || guides.length === 0) continue;
+        const localeData = lang === DEFAULT_LANGUAGE
+            ? defaultLocaleData
+            : JSON.parse(fs.readFileSync(path.join(__dirname, `${lang}.json`), 'utf8'));
+        const isoDate = new Date().toISOString().slice(0, 10);
+        const guideBySlug = Object.fromEntries(guides.map((g) => [g.slug, g]));
+
+        for (const guide of guides) {
+            try {
+                const ctx = {
+                    cta: { ...(localeData.guide_ui?.cta || {}), ...(guide.cta || {}) },
+                    download_url: APP_STORE_URL
+                };
+                const related = (guide.related || [])
+                    .map((slug) => guideBySlug[slug])
+                    .filter(Boolean)
+                    .map((g) => ({ title: g.card?.title || g.h1, dek: g.card?.dek || '', url: g.url }));
+                const howToSteps = collectHowToSteps(guide);
+                const canonical = guide.url;
+                const guideMeta = {
+                    ...(SHARED_SITE_META || {}),
+                    ...(localeData.meta || {}),
+                    title: guide.meta.title,
+                    description: guide.meta.description,
+                    canonical,
+                    og_title: guide.meta.title,
+                    og_description: guide.meta.description,
+                    og_url: canonical,
+                    og_type: 'article',
+                    twitter_title: guide.meta.title,
+                    twitter_description: guide.meta.description,
+                    og_image: guide.og_image ? `${SITE_URL}${guide.og_image.replace(/^\//, '')}` : localeData.meta.og_image,
+                    twitter_image: guide.og_image ? `${SITE_URL}${guide.og_image.replace(/^\//, '')}` : localeData.meta.twitter_image,
+                    version: Date.now(),
+                    yandex_metrika_snippet: YANDEX_METRIKA_SNIPPET,
+                    app_store_origin: new URL(APP_STORE_URL).origin
+                };
+                const structured = {
+                    article: {
+                        '@context': 'https://schema.org',
+                        '@type': 'Article',
+                        headline: guide.h1,
+                        description: guide.meta.description,
+                        url: canonical,
+                        mainEntityOfPage: canonical,
+                        inLanguage: lang,
+                        datePublished: guide.published || isoDate,
+                        dateModified: guide.updated || isoDate,
+                        image: guideMeta.og_image,
+                        author: { '@type': 'Organization', name: SHARED_STRUCTURED_DATA.organization.name, url: SITE_URL },
+                        publisher: { ...SHARED_STRUCTURED_DATA.organization, sameAs: SHARED_STRUCTURED_DATA.organization.sameAs },
+                        about: { '@type': 'MobileApplication', name: localeData.seo?.structured_data?.software_application?.name, url: SITE_URL, operatingSystem: SHARED_STRUCTURED_DATA.software_application.operatingSystem, applicationCategory: 'MusicApplication' }
+                    },
+                    howto: howToSteps.length > 0 ? {
+                        '@context': 'https://schema.org',
+                        '@type': 'HowTo',
+                        name: guide.howto?.name || guide.h1,
+                        description: guide.howto?.description || guide.meta.description,
+                        totalTime: guide.howto?.total_time || 'PT5M',
+                        tool: [{ '@type': 'HowToTool', name: localeData.header?.app_name_full || localeData.header?.app_name }],
+                        step: howToSteps
+                    } : null,
+                    faqpage: Array.isArray(guide.faq) && guide.faq.length > 0 ? {
+                        '@context': 'https://schema.org',
+                        '@type': 'FAQPage',
+                        mainEntity: guide.faq.map((f) => ({
+                            '@type': 'Question',
+                            name: stripGuideHtml(f.q),
+                            acceptedAnswer: { '@type': 'Answer', text: stripGuideHtml(f.a) }
+                        }))
+                    } : null,
+                    breadcrumb_list: {
+                        '@context': 'https://schema.org',
+                        '@type': 'BreadcrumbList',
+                        itemListElement: [
+                            { '@type': 'ListItem', position: 1, name: localeData.seo?.breadcrumb_home || 'Home', item: localeData.meta.canonical },
+                            { '@type': 'ListItem', position: 2, name: localeData.guide_ui?.breadcrumb_guides || 'Guides', item: `${localeData.meta.canonical}#guides` },
+                            { '@type': 'ListItem', position: 3, name: guide.h1, item: canonical }
+                        ]
+                    }
+                };
+                const pageData = {
+                    ...localeData,
+                    meta: guideMeta,
+                    guide: {
+                        ...guide,
+                        body_html: renderGuideBody(guide, ctx),
+                        related,
+                        published_iso: guide.published || isoDate,
+                        updated_iso: guide.updated || isoDate,
+                        faq: guide.faq || [],
+                        toc: guide.sections.map((s) => ({ id: s.id, title: s.h2 }))
+                    },
+                    guide_cta: ctx.cta,
+                    guide_structured_data: structured,
+                    all_guides: guides.map((g) => ({ title: g.card?.title || g.h1, url: g.url }))
+                };
+                let html = renderTemplate(guideTemplate, pageData);
+                // Drop empty optional JSON-LD scripts (howto/faq may be null).
+                html = html.replace(/<script type="application\/ld\+json">\s*null\s*<\/script>\s*/g, '');
+
+                const outDir = lang === DEFAULT_LANGUAGE
+                    ? path.join(__dirname, '..', 'guides', guide.slug)
+                    : path.join(__dirname, '..', lang, 'guides', guide.slug);
+                fs.mkdirSync(outDir, { recursive: true });
+                fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
+                allUrls.add(canonical);
+                builtGuides.push({ lang, slug: guide.slug, url: canonical, title: guide.card?.title || guide.h1, description: guide.meta.description });
+                console.log(`✅ Built guide ${lang}/${guide.slug}`);
+            } catch (error) {
+                console.error(`❌ Error building guide ${lang}/${guide.slug}:`, error.message);
+                process.exit(1);
+            }
         }
     }
 
@@ -611,6 +770,11 @@ function getPreviewImageRelativePath(lang) {
             author: defaultLocaleData.meta?.author || '',
             site_url: SITE_URL,
             app_store_url: APP_STORE_URL,
+            app_store_id: String(APP_ID),
+            guides_lines: builtGuides
+                .filter((g) => g.lang === DEFAULT_LANGUAGE)
+                .map((g) => `- [${g.title}](${g.url.replace(SITE_URL, '/')}): ${g.description}`)
+                .join('\n'),
             date_iso: llmsNow
         };
         const llmsBody = llmsTemplateLines

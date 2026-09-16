@@ -1,296 +1,262 @@
 {
   "meta": {
     "lang": "en",
-    "title": "Ringtone Maker - Free iPhone Ringtone Maker App | RingTon101",
-    "description": "Free ringtone maker app for iPhone. The best ringtone maker for iPhone to create custom ringtones, mp3 ringtone maker, download and set personalized tones instantly. Works offline.",
-    "keywords": "ringtone maker, free ringtone maker, iPhone ringtone maker, mp3 ringtone maker, ringtone maker app, RingTon101, custom ringtone, mp3 cutter",
+    "title": "iPhone Ringtone Maker – Turn Any Song or Video Into a Ringtone",
+    "description": "Free iPhone ringtone maker: trim any song, video or voice memo into a custom ringtone, text tone or alarm in a minute. No computer, no iTunes. iOS 18.6+.",
+    "keywords": "iphone ringtone maker, ringtone maker app, custom ringtone iphone, mp3 ringtone maker, free ringtone maker for iphone, video to ringtone, RingTon101",
     "canonical": "https://rington101.com/",
-    "og_title": "Ringtone Maker - Free iPhone Ringtone Maker App | RingTon101",
-    "og_description": "Free ringtone maker app for iPhone: create custom ringtones from songs & video, trim MP3s, download & set tones fast. Works offline.",
+    "og_title": "iPhone Ringtone Maker – Any Song or Video Into a Ringtone",
+    "og_description": "Trim a song, video or voice memo into a custom iPhone ringtone, text tone or alarm. Free app, no computer needed.",
     "og_url": "https://rington101.com/",
     "og_locale": "en_US",
     "twitter_card": "summary_large_image",
-    "twitter_title": "Ringtone Maker - Free iPhone Ringtone Maker App | RingTon101",
-    "twitter_description": "Free ringtone maker app for iPhone. Best ringtone maker for iPhone - create custom tones instantly."
+    "twitter_title": "iPhone Ringtone Maker – Any Song or Video Into a Ringtone",
+    "twitter_description": "Trim a song, video or voice memo into a custom iPhone ringtone, text tone or alarm. Free app, no computer needed."
   },
   "header": {
-    "app_name_suffix": "Ringtone Maker for iPhone",
-    "logo_alt": "RingTon101 - iPhone Ringtone Maker App Logo",
     "app_name": "RingTon101",
+    "app_name_full": "MP3 Ringtone Maker by RingTon101",
+    "app_name_suffix": "iPhone Ringtone Maker",
     "brand_name": "RingTon101",
-    "brand_subtitle": "Ringtone Maker for iPhone",
-    "download_text": "Ringtone Maker Download",
-    "download_aria_label": "Download RingTon101 - Free iPhone Ringtone Maker App on the App Store"
-  },
-  "landing": {
+    "brand_subtitle": "MP3 Ringtone Maker for iPhone",
+    "logo_alt": "RingTon101 – MP3 Ringtone Maker app icon",
+    "download_text": "Get the app",
+    "download_aria_label": "Download MP3 Ringtone Maker by RingTon101 on the App Store",
     "nav_aria": "Main navigation",
-    "hero_logo_src": "/img/logo.webp",
-    "hero_logo_width": "240",
-    "hero_logo_height": "240",
-    "hero_badge": "iOS App",
-    "hero_h1": "Ringtone Maker – Free iPhone Ringtone Maker App",
-    "hero_lead": "The best ringtone maker for iPhone. Create personalized ringtones, notification sounds, and alarm tones in seconds. This free ringtone maker app lets you trim music, extract audio from videos, and import from your device — no computer needed.",
-    "hero_cta_primary": "Ringtone Maker Download",
-    "hero_cta_primary_aria": "Download RingTon101 Ringtone Maker App from App Store",
-    "hero_cta_secondary_1": "See features",
-    "hero_cta_secondary_1_aria": "View RingTon101 features",
-    "hero_cta_secondary_2": "How to use ringtone maker",
-    "hero_cta_secondary_2_aria": "Learn how to use ringtone maker",
-    "features_title": "Why RingTon101? The Best Ringtone Maker for iPhone",
-    "features_dek": "Powerful tools, simple controls, and pro-quality results — right on your iPhone. This free ringtone maker app makes creating custom ringtones effortless.",
-    "features": [
-      {
-        "title": "Instant song to ringtone",
-        "text": "This mp3 ringtone maker converts any track into a custom tone — fast. Works as a complete mp3 cutter and ringtone maker."
-      },
-      {
-        "title": "Extract from video",
-        "text": "Grab audio from clips to create unique tones. No need for complexity."
-      },
-      {
-        "title": "On-device import",
-        "text": "This ringtone maker for iPhone imports music stored directly on your device. No cables or computer needed."
-      },
-      {
-        "title": "Sound enhancements",
-        "text": "Experimental tools to boost clarity and loudness. Advanced features in this free ringtone maker for iPhone."
-      },
-      {
-        "title": "Free tone library",
-        "text": "Start with ready-to-use sounds and customize. This ringtone maker app includes a library of free tones."
-      },
-      {
-        "title": "Works offline",
-        "text": "Create and edit even without an internet connection. The best ringtone maker for iPhone that works anywhere."
-      }
+    "nav": [
+      { "label": "How it works", "href": "#how-it-works" },
+      { "label": "Screenshots", "href": "#screenshots" },
+      { "label": "Guides", "href": "#guides" },
+      { "label": "FAQ", "href": "#faq" }
     ],
-    "what_title": "What you can do",
-    "what_dek": "Everything you need to personalize your iPhone's sound experience.",
-    "what_items": [
-      "Create ringtones that reflect your style",
-      "Make louder, clearer tones so calls stand out",
-      "Save money vs. paid ringtone downloads",
-      "Set distinctive notification and alarm sounds",
-      "Stand out with unique tones for contacts and apps"
-    ],
-    "how_title": "How to Use Ringtone Maker",
-    "how_dek": "Simple steps to create your perfect iPhone ringtone with this free ringtone maker app.",
-    "how_cards": [
-      {
-        "title": "Step 1: Download the App",
-        "text": "Get RingTon101 - the best ringtone maker for iPhone. This free ringtone maker app is available on the App Store. No need for complex ringtone maker downloads."
-      },
-      {
-        "title": "Step 2: Choose Your Source",
-        "text": "As an mp3 ringtone maker, RingTon101 lets you import music from your iPhone library or extract audio from videos. You can also use the built-in free tone library."
-      },
-      {
-        "title": "Step 3: Trim & Edit",
-        "text": "Use the ringtone maker to trim your favorite segment. This mp3 cutter and ringtone maker combo lets you select the exact part you want for your custom ringtone."
-      },
-      {
-        "title": "Step 4: Enhance Sound",
-        "text": "Apply sound enhancements to boost clarity and loudness. Our ringtone maker app includes experimental tools to make your tones stand out."
-      },
-      {
-        "title": "Step 5: Export & Set",
-        "text": "Export your custom ringtone and set it directly on your iPhone. This ringtone maker for iPhone makes the entire process seamless - no computer required."
-      },
-      {
-        "title": "Works Offline",
-        "text": "Unlike other ringtone maker apps, RingTon101 works completely offline. Create tones anywhere, anytime with this free ringtone maker for iPhone."
-      }
-    ],
-    "why_title": "Why RingTon101 is the Best Ringtone Maker for iPhone",
-    "why_dek": "What makes this free ringtone maker app stand out from other ringtone maker alternatives?",
-    "why_items": [
-      "<strong>Simple and intuitive:</strong> This ringtone maker app is designed specifically for creating ringtones quickly. No complex interfaces or technical knowledge needed.",
-      "<strong>Built for iPhone:</strong> Our iPhone ringtone maker sets tones directly on your device. No exporting, syncing, or computer required.",
-      "<strong>Free to download:</strong> This free ringtone maker for iPhone offers core features at no cost. Start creating custom ringtones immediately.",
-      "<strong>MP3 support:</strong> Works as an mp3 ringtone maker, handling all common audio formats without conversion or additional software.",
-      "<strong>Video to audio:</strong> Extract audio from videos instantly - a powerful feature that makes creating ringtones from any source effortless.",
-      "<strong>Instant results:</strong> Create and set ringtones in seconds, not minutes. The best ringtone maker for iPhone efficiency and speed."
-    ],
-    "faq_title": "Frequently asked questions",
-    "faq_cards": [
-      {
-        "q": "Is RingTon101 a free ringtone maker?",
-        "a": "Yes! This is a free ringtone maker for iPhone. You can download and use it for free. Optional in‑app purchases unlock unlimited creation."
-      },
-      {
-        "q": "Is this the best ringtone maker for iPhone?",
-        "a": "RingTon101 is among the best ringtone maker apps available. It's simple to use, works offline, and sets tones directly on your iPhone without a computer."
-      },
-      {
-        "q": "Can I use this as an mp3 ringtone maker?",
-        "a": "Absolutely! RingTon101 works as an mp3 ringtone maker, supporting MP3 files and other common formats. It also functions as an mp3 cutter and ringtone maker in one app."
-      },
-      {
-        "q": "Which iPhones are supported?",
-        "a": "This ringtone maker for iPhone supports iOS 16.7 or later. Works on all modern iPhone models."
-      },
-      {
-        "q": "Do I need other software?",
-        "a": "No! RingTon101 is a dedicated ringtone maker app that works independently. No additional software or complex setup required."
-      },
-      {
-        "q": "Languages",
-        "a": "English, Russian, Spanish, Italian, German, Portuguese, Ukrainian, and French."
-      }
-    ],
-    "final_title": "Ready to Create Your Custom Ringtone?",
-    "final_dek": "Download the best ringtone maker for iPhone today. This free ringtone maker app is ready to download - no signup required, no credit card needed.",
-    "final_cta": "Ringtone Maker Download - Free",
-    "final_cta_aria": "Download free ringtone maker app",
-    "final_note": "Available on the App Store • iOS 16.7+ • Works offline • No additional software needed"
+    "skip_link": "Skip to content"
   },
-  "how_it_works": {
+  "hero": {
+    "eyebrow": "iPhone ringtone maker · free on the App Store",
+    "h1": "Turn any song or video into your iPhone ringtone",
+    "lead": "RingTon101 is a ringtone maker app for iPhone: pick a track, a video or a voice memo, trim the best 20–30 seconds, boost the volume and set it as your ringtone, text tone or alarm. No computer, no iTunes, no cables.",
+    "cta_primary": "Download free",
+    "cta_primary_aria": "Download MP3 Ringtone Maker free on the App Store",
+    "cta_secondary": "See how it works",
+    "cta_secondary_aria": "Jump to the how-it-works steps",
+    "proof": [
+      { "value": "4.5★", "label": "App Store rating" },
+      { "value": "30 s", "label": "from song to ringtone" },
+      { "value": "0", "label": "computers required" }
+    ],
+    "phone_alt": "MP3 Ringtone Maker app trimming a video clip into a ringtone on iPhone",
+    "phone_src": "/img/screenshots/03-trim-video.webp",
+    "phone_width": "600",
+    "phone_height": "1298",
+    "chips": [
+      "Songs from your library",
+      "Videos & TikTok clips",
+      "Voice memos",
+      "MP3, M4A, WAV, AAC"
+    ]
+  },
+  "download": {
+    "eyebrow": "Free download",
+    "title": "The free ringtone maker for iPhone that actually sets the tone",
+    "dek": "Most \"ringtone maker\" websites hand you a file and leave you to figure out iTunes. RingTon101 runs on the phone and walks you to the finish line: your tone shows up in Settings → Sounds & Haptics.",
+    "bullets": [
+      { "title": "Free to start", "text": "Download and make your first ringtones at no cost. Optional one-time upgrades unlock unlimited exports and extras — no subscription needed." },
+      { "title": "iOS 18.6 or later", "text": "Built for current iPhones and iOS 26. 48 MB, 29 languages, works offline once your media is on the phone." },
+      { "title": "Your own media", "text": "Import from Files, Photos (videos) and your on-device music library. Your audio never leaves the phone." }
+    ],
+    "cta": "Get it on the App Store",
+    "cta_aria": "Open MP3 Ringtone Maker on the App Store",
+    "note": "Free with optional in-app purchases · iPhone · iOS 18.6+ · 4+",
+    "app_store_label_small": "Download on the",
+    "app_store_label_big": "App Store"
+  },
+  "screenshots": {
+    "eyebrow": "Screenshots",
+    "title": "From \"I love this song\" to a ringtone in six taps",
+    "dek": "Real screens from the app — every step happens on your iPhone.",
+    "scroll_hint": "Swipe to see more",
+    "items": [
+      { "src": "/img/screenshots/01-share-from-photos.webp", "alt": "Sharing a video from the Photos app to Ringtone Maker on iPhone", "caption": "Share any video or song straight from Photos or Files" },
+      { "src": "/img/screenshots/02-sound-library.webp", "alt": "Ringtone Maker sound library with electronic, classic and jazz melody ringtones", "caption": "Or start from the built-in library of melody ringtones" },
+      { "src": "/img/screenshots/03-trim-video.webp", "alt": "Trimming a video clip with yellow handles to make a ringtone", "caption": "Drag the handles to pick the perfect 30 seconds" },
+      { "src": "/img/screenshots/04-export-ringtone.webp", "alt": "Choosing the Ringtone format and tapping Download to export", "caption": "Tap Ringtone, then Download — the app formats it for iPhone" },
+      { "src": "/img/screenshots/05-boost-volume-save.webp", "alt": "Boost volume slider and Save Ringtone button in Ringtone Maker", "caption": "Boost quiet tracks up to 7× so you never miss a call" },
+      { "src": "/img/screenshots/06-projects.webp", "alt": "List of saved ringtone projects with play, edit and set-as-ringtone buttons", "caption": "Every tone is saved as a project you can re-cut later" }
+    ]
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "How to make a custom ringtone on iPhone",
+    "dek": "Four steps, about a minute. Works for ringtones, text tones and alarm sounds.",
     "steps": [
+      { "title": "Pick a source", "text": "Open RingTon101 and choose a song from your library, a video from Photos, a voice memo or any audio file in Files. You can also share a clip straight into the app from the iOS share sheet." },
+      { "title": "Trim the best part", "text": "Drag the yellow handles on the waveform to select up to 30 seconds — the length Apple allows for ringtones. Preview until the drop lands exactly where you want it." },
+      { "title": "Boost and polish", "text": "Quiet recording? Slide Boost Volume up to 7×. Add fades so the tone starts and ends cleanly, then tap Save Ringtone." },
+      { "title": "Set it on your iPhone", "text": "Tap Ringtone → Download. The app hands the clip to GarageBand (free from Apple), where you tap Share → Ringtone → Export and choose Standard Ringtone, Text Tone or a contact. Done — it's now in Settings → Sounds & Haptics." }
+    ],
+    "note_title": "Why GarageBand?",
+    "note": "Apple only lets a handful of its own apps install ringtones. RingTon101 does the hard part — importing, trimming, boosting and formatting — and uses GarageBand as the final, Apple-approved hand-off, so no computer or iTunes is ever involved.",
+    "cta": "Try it on your iPhone"
+  },
+  "features": {
+    "eyebrow": "What you get",
+    "title": "Everything a ringtone maker app should do",
+    "items": [
+      { "title": "Song to ringtone", "text": "Any non-DRM track on your phone — purchased, downloaded or transferred — becomes a ringtone in seconds." },
+      { "title": "Video to ringtone", "text": "Pull the audio out of a video, TikTok clip or screen recording saved to Photos. No separate converter." },
+      { "title": "Text tones & alarms", "text": "Export shorter clips as notification sounds, or use a full 30-second cut as a custom alarm." },
+      { "title": "Volume boost up to 7×", "text": "Old recordings and phone videos are quiet. Boost them so your ringtone is loud enough to hear across the room." },
+      { "title": "Free sound library", "text": "Not sure what to use? Start from ready-made melody ringtones in electronic, classic, jazz and more." },
+      { "title": "Projects, not one-offs", "text": "Every ringtone stays as an editable project. Re-cut it, re-boost it, or set it for a different contact later." }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guides",
+    "title": "Step-by-step ringtone guides",
+    "dek": "Searching for a specific thing? Each guide answers one question, then shows exactly how to do it with the app.",
+    "read_label": "Read the guide",
+    "items": []
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "dek": "Short answers, with a full guide behind each one.",
+    "learn_more_label": "Learn more",
+    "items": [
       {
-        "title": "Download the App",
-        "description": "Get RingTon101 - the best ringtone maker for iPhone. This free ringtone maker app is available on the App Store. No need for complex ringtone maker downloads.",
-        "url": "https://rington101.com/#how-to-use"
+        "q": "How do I make a song my ringtone on iPhone?",
+        "a": "Open RingTon101, pick the song from your library or Files, trim up to 30 seconds, tap Ringtone → Download, then in GarageBand tap Share → Ringtone → Export and choose Standard Ringtone. The song appears under Settings → Sounds & Haptics → Ringtone.",
+        "learn_more_url": "/guides/how-to-make-a-song-your-ringtone-on-iphone/"
       },
       {
-        "title": "Choose Your Source",
-        "description": "As an mp3 ringtone maker, RingTon101 lets you import music from your iPhone library or extract audio from videos. You can also use the built-in free tone library.",
-        "url": "https://rington101.com/#how-to-use"
+        "q": "Can I make a ringtone from a video or a TikTok sound?",
+        "a": "Yes. Save the video to Photos, share it to RingTon101 (or import it inside the app), and the audio track is extracted automatically. Trim it like any song and export.",
+        "learn_more_url": "/guides/make-ringtone-from-video-iphone/"
       },
       {
-        "title": "Trim & Edit",
-        "description": "Use the ringtone maker to trim your favorite segment. This mp3 cutter and ringtone maker combo lets you select the exact part you want for your custom ringtone.",
-        "url": "https://rington101.com/#how-to-use"
+        "q": "Is there a free ringtone maker for iPhone?",
+        "a": "RingTon101 is free to download and make ringtones with. Optional one-time purchases add unlimited exports and extras — there is no subscription requirement.",
+        "learn_more_url": "/guides/free-ringtone-maker-for-iphone/"
       },
       {
-        "title": "Enhance Sound",
-        "description": "Apply sound enhancements to boost clarity and loudness. Our ringtone maker app includes experimental tools to make your tones stand out.",
-        "url": "https://rington101.com/#how-to-use"
+        "q": "Can I use an MP3 as an iPhone ringtone?",
+        "a": "Yes. Import the MP3 from Files, trim it to 30 seconds or less and export. The app converts it to the M4R/AAC format iPhone ringtones require — no manual renaming.",
+        "learn_more_url": "/guides/mp3-ringtone-maker/"
       },
       {
-        "title": "Export & Set",
-        "description": "Export your custom ringtone and set it directly on your iPhone. This ringtone maker for iPhone makes the entire process seamless - no computer required.",
-        "url": "https://rington101.com/#how-to-use"
+        "q": "How do I set a custom notification or text tone?",
+        "a": "Make a short clip (2–10 seconds works best) and, at the GarageBand export step, choose Use sound as → Standard Text Tone. You can also pick it later under Settings → Sounds & Haptics → Text Tone.",
+        "learn_more_url": "/guides/custom-notification-sound-iphone/"
+      },
+      {
+        "q": "Can I use my own song as an alarm sound?",
+        "a": "Yes. Any custom ringtone you create shows up in Clock → Alarm → Sound under Ringtones, so a 30-second cut of your song can wake you up — no Apple Music subscription required.",
+        "learn_more_url": "/guides/custom-alarm-sound-iphone/"
+      },
+      {
+        "q": "Can I turn a voice memo into a ringtone?",
+        "a": "Yes. Share the memo from Voice Memos to RingTon101, trim it, boost the volume (voice recordings are usually quiet) and export it as a ringtone or text tone.",
+        "learn_more_url": "/guides/voice-memo-ringtone-iphone/"
+      },
+      {
+        "q": "Do I need GarageBand?",
+        "a": "For the final hand-off, yes — GarageBand is free from Apple and is the sanctioned way to install a custom tone. RingTon101 does the importing, trimming, boosting and formatting so the GarageBand part is three taps.",
+        "learn_more_url": "/guides/garageband-ringtone-maker/"
+      },
+      {
+        "q": "Do I need a computer or iTunes?",
+        "a": "No. Everything — importing, trimming, exporting and setting the tone — happens on the iPhone. iTunes, Finder syncing and cables are not involved.",
+        "learn_more_url": "/guides/custom-ringtone-iphone-without-itunes/"
+      },
+      {
+        "q": "Why is my ringtone limited to 30 seconds?",
+        "a": "iOS caps ringtones at 30 seconds and the trimmer enforces it so the export never fails. Text tones should be much shorter, and alarms simply loop your 30-second clip.",
+        "learn_more_url": "/guides/mp3-ringtone-maker/#thirty-seconds"
+      },
+      {
+        "q": "Can I use Apple Music or Spotify songs?",
+        "a": "No app can — streamed songs are DRM-protected and cannot be edited. Use a track you own (purchased on iTunes, downloaded MP3, ripped CD) or the audio from a video you have saved.",
+        "learn_more_url": "/guides/how-to-make-a-song-your-ringtone-on-iphone/#apple-music"
+      },
+      {
+        "q": "Can I give one contact its own ringtone?",
+        "a": "Yes. At the GarageBand export step choose Use sound as → Assign to contact, or later open Contacts → the person → Edit → Ringtone and pick your custom tone.",
+        "learn_more_url": "/guides/how-to-make-a-song-your-ringtone-on-iphone/#per-contact"
+      },
+      {
+        "q": "Which iPhones and iOS versions are supported?",
+        "a": "Any iPhone running iOS 18.6 or later, including iOS 26. The app is iPhone-only and available in 29 languages.",
+        "learn_more_url": "/guides/how-to-use-ringtone-maker/"
       }
     ]
   },
-  "geo": {
-    "summary_aria": "What this app is",
-    "summary_lead": "Summary: RingTon101 is a native iPhone app that creates custom ringtones and alerts by trimming and processing audio (including audio extracted from video), with optional enhancements. It is distributed on the Apple App Store and is aimed at users who want personalized tones without iTunes or a desktop editor.",
-    "summary_body": "Published on the App Store by c-basso. It competes in the ringtone maker and mp3 cutter category: on-device editing, export-oriented workflow, and support for common consumer formats. Availability, pricing, and exact feature gates should always be verified on Apple’s live listing.",
-    "row_aria": "Facts and comparison",
-    "stats_eyebrow": "By the numbers",
-    "stats_title": "Quotable facts about the app",
-    "stats": [
-      {
-        "value": "iOS 16.7+",
-        "label": "Minimum OS stated on marketing pages; confirm on the App Store."
-      },
-      {
-        "value": "iPhone",
-        "label": "Platform: mobile app listed under Music (ringtone maker use case)."
-      },
-      {
-        "value": "Offline",
-        "label": "Core editing is described as usable without a constant connection."
-      },
-      {
-        "value": "$0 to start",
-        "label": "Free download with optional in-app purchases per App Store listing."
-      },
-      {
-        "value": "8 languages",
-        "label": "English, Russian, Spanish, Italian, German, Portuguese, Ukrainian, French (in-app/store metadata may vary)."
-      }
-    ],
-    "compare_eyebrow": "Positioning",
-    "compare_title": "Why choose the RingTon101 app",
-    "compare_intro": "This section supports one outcome: help users decide to install RingTon101 from the App Store. Differences below explain why the app workflow is better for iPhone ringtone setup.",
-    "compare_col_topic": "Topic",
-    "compare_col_system": "Web converter pattern",
-    "compare_col_app": "RingTon101",
-    "compare_rows": [
-      {
-        "topic": "Where processing happens",
-        "system": "Often server-side uploads (varies by site).",
-        "app": "On-device workflow oriented around local files and exports."
-      },
-      {
-        "topic": "Setting tone on iPhone",
-        "system": "Download then manual steps; quality varies.",
-        "app": "Guided export path aimed at iPhone ringtone setup."
-      },
-      {
-        "topic": "Video → ringtone",
-        "system": "May require separate steps or paid tiers.",
-        "app": "Extract audio from video inside the app (per product claims)."
-      },
-      {
-        "topic": "Offline creation",
-        "system": "Usually needs network.",
-        "app": "Designed so much of the workflow works offline."
-      }
-    ],
-    "faq_section_title": "Frequently asked questions",
-    "faq_section_dek": "Short answers aligned with how people ask voice assistants about ringtone makers."
+  "final": {
+    "title": "Your next call deserves a better ringtone",
+    "dek": "Download RingTon101, pick a song or video, and hear it ring in about a minute.",
+    "cta": "Download free on the App Store",
+    "cta_aria": "Download MP3 Ringtone Maker free on the App Store",
+    "note": "Free · iPhone · iOS 18.6+ · No account required"
+  },
+  "guide_ui": {
+    "breadcrumb_guides": "Guides",
+    "toc_title": "In this guide",
+    "faq_title": "Questions people also ask",
+    "related_title": "Related guides",
+    "all_guides_title": "All guides",
+    "back_home": "Back to RingTon101",
+    "published_label": "Published",
+    "updated_label": "Updated",
+    "reading_label": "Guide",
+    "cta": {
+      "title": "Do it on your iPhone now",
+      "text": "RingTon101 is free on the App Store. Import, trim, boost and set your tone in about a minute — no computer needed.",
+      "button": "Download free",
+      "aria": "Download MP3 Ringtone Maker free on the App Store"
+    }
   },
   "footer": {
-    "line_simple": "© {year} c-basso. All rights reserved.",
+    "line_simple": "© {year} c-basso · RingTon101 · MP3 Ringtone Maker for iPhone",
     "nav_aria": "Footer navigation",
     "copyright": "© {year} c-basso · RingTon101",
     "last_updated_label": "Page last updated:",
     "privacy_link": "Privacy Policy",
     "terms_link": "Terms of Use",
-    "app_store_link_text": "App Store"
+    "app_store_link_text": "App Store",
+    "guides_link_text": "Guides",
+    "tagline": "Made for people who are tired of the default ringtone.",
+    "disclaimer": "iPhone, GarageBand, App Store and Apple Music are trademarks of Apple Inc. RingTon101 is an independent app and is not affiliated with Apple."
   },
   "seo": {
     "breadcrumb_home": "Home",
-    "faq": [
-      {
-        "question": "How do I make a ringtone on iPhone?",
-        "answer": "Open RingTon101, choose a song or video, trim the segment you want, then export and set it as your ringtone following the on-screen steps."
-      },
-      {
-        "question": "Can I extract audio from video?",
-        "answer": "Yes. Import any video and RingTon101 instantly extracts the audio so you can turn it into a ringtone or alert."
-      },
-      {
-        "question": "Does it work offline?",
-        "answer": "Yes. Most editing features work fully offline, so you can create tones anywhere."
-      },
-      {
-        "question": "Is RingTon101 a free ringtone maker?",
-        "answer": "Yes! This is a free ringtone maker for iPhone. You can download and use it for free. Optional in‑app purchases unlock unlimited creation."
-      },
-      {
-        "question": "Is this the best ringtone maker for iPhone?",
-        "answer": "RingTon101 is among the best ringtone maker apps available. It works offline and sets tones directly on your iPhone without a computer."
-      },
-      {
-        "question": "Can I use this as an mp3 ringtone maker?",
-        "answer": "Absolutely! RingTon101 works as an mp3 ringtone maker, supporting MP3 files and other common formats. It also functions as an mp3 cutter and ringtone maker in one app."
-      }
-    ],
     "structured_data": {
       "software_application": {
-        "name": "Ringtone Maker – RingTon101",
-        "alternateName": "RingTon101",
+        "name": "MP3 Ringtone Maker",
+        "alternateName": "RingTon101 – iPhone Ringtone Maker",
         "applicationCategory": "MusicApplication",
-        "description": "Free ringtone maker app for iPhone. The best ringtone maker for iPhone to create custom ringtones, mp3 ringtone maker, download and set personalized tones instantly. Works offline.",
-        "softwareVersion": "1.0"
+        "description": "Free iPhone ringtone maker app: trim any song, video or voice memo into a custom ringtone, text tone or alarm. No computer, no iTunes. iOS 18.6+.",
+        "softwareVersion": "1.2.0",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.5",
+          "ratingCount": "4",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
       },
       "organization": {},
       "website": {
         "name": "RingTon101",
-        "alternateName": "Ringtone Maker – RingTon101",
-        "description": "Free ringtone maker app for iPhone. The best ringtone maker for iPhone to create custom ringtones, mp3 ringtone maker, download and set personalized tones instantly."
+        "alternateName": "MP3 Ringtone Maker – RingTon101",
+        "description": "Guides and download page for RingTon101, the iPhone ringtone maker app that turns songs, videos and voice memos into custom ringtones."
       },
       "howto": {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "How to Use Ringtone Maker",
-        "description": "Learn how to use this free ringtone maker app to create custom iPhone ringtones. Step-by-step guide for the best ringtone maker for iPhone.",
+        "name": "How to make a custom ringtone on iPhone",
+        "description": "Make a custom iPhone ringtone from a song, video or voice memo with the RingTon101 ringtone maker app in four steps.",
         "step": [],
-        "totalTime": "PT5M"
+        "totalTime": "PT2M",
+        "tool": [{ "@type": "HowToTool", "name": "MP3 Ringtone Maker by RingTon101" }, { "@type": "HowToTool", "name": "GarageBand for iOS" }]
       }
     }
   }

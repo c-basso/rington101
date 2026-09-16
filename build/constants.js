@@ -26,6 +26,17 @@ const LANGUAGES = [
     'vi',
 ];
 
+/**
+ * Locales rendered with the current landing template (`template.html` + `<lang>.json`).
+ * Every other locale in LANGUAGES keeps rendering with `template.legacy.html`
+ * (validated against `en.legacy.json`) until its JSON is migrated to the new structure.
+ */
+const V2_LANGUAGES = [DEFAULT_LANGUAGE];
+
+/** Guide (long-tail SEO) pages: one JSON per guide in build/guides/<lang>/, rendered with guide-template.html. */
+const GUIDES_DIR = 'guides';
+const GUIDES_URL_PREFIX = `${SITE_URL}guides/`;
+
 const HREFLANG_BY_CODE = {
     cn: 'zh-CN',
     jp: 'ja'
@@ -89,9 +100,15 @@ const SHARED_MANIFEST = {
     theme_color: THEME_COLOR,
     icons: [
         {
-            src: '/img/logo.webp',
+            src: '/img/icon-512.png',
             sizes: '512x512',
-            type: 'image/webp',
+            type: 'image/png',
+            purpose: 'any'
+        },
+        {
+            src: '/img/icon-180.png',
+            sizes: '180x180',
+            type: 'image/png',
             purpose: 'any'
         }
     ]
@@ -102,9 +119,29 @@ const SHARED_STRUCTURED_DATA = {
         '@context': 'https://schema.org',
         '@type': 'MobileApplication',
         inLanguage: [...LANGUAGES],
-        operatingSystem: 'iOS 16.7+',
-        image: `${SITE_URL}img/logo.webp`,
-        screenshot: `${SITE_URL}img/logo.webp`,
+        operatingSystem: 'iOS 18.6 or later',
+        applicationCategory: 'MusicApplication',
+        image: `${SITE_URL}img/icon-512.png`,
+        screenshot: [
+            `${SITE_URL}img/screenshots/01-share-from-photos.webp`,
+            `${SITE_URL}img/screenshots/02-sound-library.webp`,
+            `${SITE_URL}img/screenshots/03-trim-video.webp`,
+            `${SITE_URL}img/screenshots/04-export-ringtone.webp`,
+            `${SITE_URL}img/screenshots/05-boost-volume-save.webp`,
+            `${SITE_URL}img/screenshots/06-projects.webp`
+        ],
+        softwareVersion: '1.2.0',
+        datePublished: '2025-05-12',
+        contentRating: '4+',
+        featureList: [
+            'Make a ringtone from any song in your library',
+            'Create ringtones from video clips',
+            'Trim and edit the perfect 20–30-second clip',
+            'Set custom notification sounds and alarm tones',
+            'Boost volume and improve quality',
+            'Free ringtone sound library',
+            'Works offline'
+        ],
         offers: {
             '@type': 'Offer',
             price: '0',
@@ -146,16 +183,18 @@ const LLMS_TEMPLATE_LINES = [
     '',
     '## Main Sections',
     '',
-    '- [Home](/): Product overview, features, FAQ, and App Store download.',
+    '- [Home](/): Product overview, screenshots, how it works, FAQ, and App Store download.',
+    '{guides_lines}',
     `- [Privacy Policy](${PRIVACY_POLICY_PATH}): Data collection and privacy information.`,
     `- [Terms of Use](${TERMS_OF_USE_PATH}): Legal terms for using the website and app.`,
     '',
     '## Key Facts',
     '',
-    '- Platform: iPhone (iOS 16.7+)',
-    '- Distribution: Apple App Store',
-    '- Pricing: Free download with optional in-app purchases',
-    '- Core workflows: Audio trim/edit, video-to-audio extraction, offline-capable editing',
+    '- App Store name: MP3 Ringtone Maker (brand: {app_name})',
+    '- Platform: iPhone (iOS 18.6 or later)',
+    '- Distribution: Apple App Store (app id {app_store_id})',
+    '- Pricing: Free download with optional one-time in-app purchases',
+    '- Core workflows: song/video/voice memo → trim 20–30 s → boost volume → export via GarageBand → set as ringtone, text tone or alarm',
     '- Languages: {languages}',
     '',
     '## Entity Context',
@@ -213,6 +252,9 @@ module.exports = {
     URLS,
     DEFAULT_LANGUAGE,
     LANGUAGES,
+    V2_LANGUAGES,
+    GUIDES_DIR,
+    GUIDES_URL_PREFIX,
     EXPECTED_JSON_LD_TYPES,
     INDEX_NOW_KEY,
     INDEX_NOW_ENGINES,
