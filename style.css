@@ -109,6 +109,7 @@ h3 { font-size: 19px; font-weight: 700; }
 .site-nav { display: flex; gap: 22px; margin-left: auto; }
 .site-nav a { color: var(--muted); font-weight: 500; font-size: 15px; }
 .site-nav a:hover { color: var(--fg); text-decoration: none; }
+.site-nav a[aria-current="page"] { color: var(--fg); }
 .brand:hover { text-decoration: none; }
 
 /* Hero */
@@ -213,8 +214,17 @@ h3 { font-size: 19px; font-weight: 700; }
 .card p { margin: 0; color: var(--muted); font-size: 15px; }
 .guide-card { color: var(--fg); text-decoration: none; display: flex; flex-direction: column; gap: 10px; }
 .guide-card:hover { text-decoration: none; }
+.guide-card h2 { font-size: 19px; font-weight: 700; margin-bottom: 10px; }
+.guide-card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 .guide-eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--accent-hi); font-weight: 600; }
+.guide-num { font-family: var(--font-display); font-weight: 900; font-size: 13px; letter-spacing: .04em; color: var(--yellow); }
 .guide-link { margin-top: auto; color: var(--yellow); font-weight: 600; font-size: 14px; }
+
+/* Guides index hub */
+.guides-index { padding-top: 32px; padding-bottom: 72px; }
+.guides-index-header { max-width: 760px; margin-bottom: 36px; }
+.guides-index-header .lead { max-width: none; }
+.guides-index .guide-final { margin-top: 56px; padding: 48px 28px; }
 
 /* FAQ */
 .faq-list { display: grid; gap: 10px; }

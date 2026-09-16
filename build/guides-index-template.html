@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="{{meta.html_lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-itunes-app" content="app-id={{meta.app_store_id}}">
+<title>{{meta.title}}</title>
+<meta name="description" content="{{meta.description|html_attr}}" />
+<link rel="canonical" href="{{meta.canonical}}" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+    <meta name="author" content="{{meta.author}}" />
+    <meta name="theme-color" content="{{meta.theme_color}}" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="{{meta.og_type}}" />
+    <meta property="og:title" content="{{meta.og_title|html_attr}}" />
+    <meta property="og:description" content="{{meta.og_description|html_attr}}" />
+    <meta property="og:url" content="{{meta.og_url}}" />
+    <meta property="og:image" content="{{meta.og_image}}" />
+    <meta property="og:image:width" content="{{meta.og_image_width}}" />
+    <meta property="og:image:height" content="{{meta.og_image_height}}" />
+    <meta property="og:logo" content="{{meta.og_logo}}" />
+    <meta property="og:site_name" content="{{header.app_name}}" />
+    <meta property="og:locale" content="{{meta.og_locale}}" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="{{meta.twitter_card}}" />
+    <meta name="twitter:title" content="{{meta.twitter_title|html_attr}}" />
+    <meta name="twitter:description" content="{{meta.twitter_description|html_attr}}" />
+    <meta name="twitter:url" content="{{meta.og_url}}" />
+    <meta name="twitter:image" content="{{meta.twitter_image}}" />
+    <meta name="twitter:image:width" content="{{meta.twitter_image_width}}" />
+    <meta name="twitter:image:height" content="{{meta.twitter_image_height}}" />
+    <meta name="twitter:site" content="{{meta.twitter_site}}" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="{{meta.app_store_origin}}" />
+    <link rel="dns-prefetch" href="https://mc.yandex.ru" />
+
+    <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon-64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/icon-180.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Onest:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="/style.css?v={{meta.version}}" />
+  </head>
+  <body class="guide-page guides-index-page">
+    <a class="skip-link" href="#main">{{header.skip_link}}</a>
+
+    <header class="site-header">
+      <div class="container nav-row">
+        <a href="/" class="brand" aria-label="{{header.app_name}} – {{header.app_name_suffix}}">
+          <img src="/img/icon-180.png" alt="{{header.logo_alt|html_attr}}" width="40" height="40" loading="eager" decoding="async" />
+          <span class="brand-text"><strong>{{header.brand_name}}</strong><span>{{header.brand_subtitle}}</span></span>
+        </a>
+        <nav class="site-nav" aria-label="{{header.nav_aria}}">
+          <a href="/#how-it-works">{{header.nav.0.label}}</a>
+          <a href="{{guides.index_url}}" aria-current="page">{{guide_ui.breadcrumb_guides}}</a>
+          <a href="/#faq">{{header.nav.3.label}}</a>
+        </nav>
+        <a class="btn btn-sm" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{header.download_aria_label|html_attr}}">{{header.download_text}}</a>
+      </div>
+    </header>
+
+    <main id="main" class="container guides-index">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">{{seo.breadcrumb_home}}</a></li>
+          <li aria-current="page">{{guide_ui.breadcrumb_guides}}</li>
+        </ol>
+      </nav>
+      <header class="guides-index-header">
+        <p class="eyebrow">{{guides.eyebrow}} · {{guides_index.count}} {{guides_index.count_suffix}}</p>
+        <h1>{{guides_index.h1}}</h1>
+        <p class="lead">{{guides_index.lead}}</p>
+      </header>
+      <div class="grid guide-grid">
+        {{#each guides.items as |g|}}
+        <a class="card guide-card" href="{{g.href}}">
+          <span class="guide-card-top">
+            <span class="guide-eyebrow">{{g.eyebrow}}</span>
+            <span class="guide-num">{{g.num}}</span>
+          </span>
+          <h2>{{g.title}}</h2>
+          <p>{{g.dek}}</p>
+          <span class="guide-link">{{guides.read_label}} →</span>
+        </a>
+        {{/each}}
+      </div>
+      <section class="final-box guide-final" aria-labelledby="guides-index-cta-title">
+        <img src="/img/icon-180.png" alt="" width="96" height="96" loading="lazy" decoding="async" />
+        <h2 id="guides-index-cta-title">{{guide_cta.title}}</h2>
+        <p class="dek">{{guide_cta.text}}</p>
+        <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{guide_cta.aria|html_attr}}">{{guide_cta.button}}</a>
+        <p class="fine">{{final.note}}</p>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand"><strong>{{header.brand_name}}</strong> · {{header.brand_subtitle}}</div>
+          <p class="fine">{{footer.tagline}}</p>
+          <p class="fine">{{footer.line_simple}}</p>
+        </div>
+        <nav aria-label="{{footer.nav_aria}}" class="footer-nav">
+          <a href="/">{{guide_ui.back_home}}</a>
+          <a href="{{guides.index_url}}" aria-current="page">{{footer.guides_link_text}}</a>
+          <a href="/terms.html" rel="noopener">{{footer.terms_link}}</a>
+          <a href="/privacy.html" rel="noopener">{{footer.privacy_link}}</a>
+          <a href="{{header.download_url}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a>
+        </nav>
+      </div>
+      <p class="container fine disclaimer">{{footer.disclaimer}}</p>
+    </footer>
+
+    <script type="application/ld+json">
+      {{guides_index_structured.collection|json}}
+    </script>
+    <script type="application/ld+json">
+      {{guides_index_structured.breadcrumb_list|json}}
+    </script>
+    <script type="application/ld+json">
+      {{seo.structured_data.software_application|json}}
+    </script>
+
+{{meta.yandex_metrika_snippet}}
+
+  </body>
+</html>

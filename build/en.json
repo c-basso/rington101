@@ -26,7 +26,7 @@
     "nav": [
       { "label": "How it works", "href": "#how-it-works" },
       { "label": "Screenshots", "href": "#screenshots" },
-      { "label": "Guides", "href": "#guides" },
+      { "label": "Guides", "href": "/guides/" },
       { "label": "FAQ", "href": "#faq" }
     ],
     "skip_link": "Skip to content"
@@ -116,6 +116,13 @@
     "dek": "Searching for a specific thing? Each guide answers one question, then shows exactly how to do it with the app.",
     "read_label": "Read the guide",
     "items": []
+  },
+  "guides_index": {
+    "meta_title": "iPhone Ringtone Guides – Songs, Videos, MP3s and Alarms",
+    "meta_description": "All RingTon101 iPhone ringtone guides in one place: songs, videos, MP3s, notifications, alarms, GarageBand, and how to set a tone without iTunes.",
+    "h1": "iPhone ringtone guides",
+    "lead": "RingTon101 guides are step-by-step answers for making a custom iPhone ringtone, text tone or alarm from a song, video, MP3 or voice memo — on the phone, without iTunes.",
+    "count_suffix": "step-by-step guides"
   },
   "faq": {
     "eyebrow": "FAQ",

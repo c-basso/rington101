@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const { SITE_URL, URLS, DEFAULT_LANGUAGE, ADDITIONAL_URLS, V2_LANGUAGES } = require('./constants');
-const { loadGuides } = require('./lib/guides');
+const { loadGuides, guidesIndexUrl } = require('./lib/guides');
 
 function escapeXml(value) {
     if (value == null) return '';
@@ -61,7 +61,19 @@ function isHtmlLikeUrl(url) {
 
     // Guide pages (currently default-language only; other v2 locales get /<lang>/guides/<slug>/).
     for (const lang of V2_LANGUAGES) {
-        for (const guide of loadGuides(lang)) {
+        const guides = loadGuides(lang);
+        if (guides.length === 0) continue;
+
+        const indexLoc = guidesIndexUrl(lang);
+        lines.push('  <url>');
+        lines.push(`    <loc>${escapeXml(indexLoc)}</loc>`);
+        lines.push(`    <lastmod>${lastmod}</lastmod>`);
+        lines.push('    <changefreq>weekly</changefreq>');
+        lines.push('    <priority>0.9</priority>');
+        lines.push('  </url>');
+        lines.push('');
+
+        for (const guide of guides) {
             const loc = lang === DEFAULT_LANGUAGE
                 ? guide.url
                 : guide.url.replace(SITE_URL, `${SITE_URL}${lang}/`);

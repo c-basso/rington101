@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const { GUIDES_DIR, GUIDES_URL_PREFIX } = require('../constants');
+const { GUIDES_DIR, GUIDES_URL_PREFIX, SITE_URL, DEFAULT_LANGUAGE } = require('../constants');
 
 /**
  * Guide pages are long-tail SEO articles. Each guide is one JSON file in
@@ -15,6 +15,34 @@ function guidesDirFor(lang) {
 
 function guideUrl(slug) {
     return `${GUIDES_URL_PREFIX}${slug}/`;
+}
+
+/** Canonical URL of the all-guides hub (`/guides/` or `/<lang>/guides/`). */
+function guidesIndexUrl(lang) {
+    return lang === DEFAULT_LANGUAGE || !lang
+        ? GUIDES_URL_PREFIX
+        : `${SITE_URL}${lang}/guides/`;
+}
+
+/** Site-relative path of the all-guides hub. */
+function guidesIndexPath(lang) {
+    return lang === DEFAULT_LANGUAGE || !lang ? '/guides/' : `/${lang}/guides/`;
+}
+
+/** Site-relative path of one guide article. */
+function guidePath(slug, lang) {
+    return `${guidesIndexPath(lang)}${slug}/`;
+}
+
+function guideCard(guide, lang) {
+    return {
+        title: guide.card?.title || guide.h1,
+        dek: guide.card?.dek || guide.meta?.description || '',
+        href: guidePath(guide.slug, lang),
+        url: guide.url,
+        eyebrow: guide.eyebrow || '',
+        num: String(guide.order ?? 0).padStart(2, '0')
+    };
 }
 
 function loadGuides(lang) {
@@ -121,6 +149,10 @@ function collectHowToSteps(guide) {
 module.exports = {
     loadGuides,
     guideUrl,
+    guidesIndexUrl,
+    guidesIndexPath,
+    guidePath,
+    guideCard,
     renderGuideBody,
     collectHowToSteps,
     stripHtml,

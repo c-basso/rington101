@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { readImageDimensions } = require('./lib/imageDimensions');
 
-const { loadGuides, renderGuideBody, collectHowToSteps, stripHtml: stripGuideHtml } = require('./lib/guides');
+const { loadGuides, renderGuideBody, collectHowToSteps, stripHtml: stripGuideHtml, guideCard, guidesIndexUrl, guidesIndexPath, guidePath } = require('./lib/guides');
 
 const {
     URLS,
@@ -13,6 +13,7 @@ const {
     APP_ID,
     APP_STORE_URL,
     LLMS_TXT_PATH,
+    URLS_TXT_PATH,
     PRIVACY_POLICY_PATH,
     TERMS_OF_USE_PATH,
     ADDITIONAL_URLS,
@@ -310,7 +311,7 @@ function renderTemplate(template, data) {
 }
 
 (async function() {
-    const urlsPath = path.join(__dirname, '..', 'urls.txt');
+    const urlsPath = path.join(__dirname, '..', URLS_TXT_PATH);
     const manifestPath = path.join(__dirname, '..', 'site.webmanifest');
     const llmsTxtPath = path.join(__dirname, '..', LLMS_TXT_PATH);
     const defaultLocaleJsonPath = path.join(__dirname, `${DEFAULT_LANGUAGE}.json`);
@@ -362,12 +363,8 @@ function renderTemplate(template, data) {
                 const guides = loadGuides(lang);
                 guidesByLang[lang] = guides;
                 if (!data.guides) data.guides = {};
-                data.guides.items = guides.map((g) => ({
-                    title: g.card?.title || g.h1,
-                    dek: g.card?.dek || g.meta?.description,
-                    url: g.url,
-                    eyebrow: g.eyebrow || ''
-                }));
+                data.guides.index_url = guidesIndexPath(lang);
+                data.guides.items = guides.map((g) => guideCard(g, lang));
                 if (Array.isArray(data.how?.steps) && !data.how_it_works) {
                     data.how_it_works = {
                         steps: data.how.steps.map((s) => ({ title: s.title, description: s.text, url: `${data.meta?.canonical}#how-it-works` }))
@@ -454,10 +451,6 @@ function renderTemplate(template, data) {
             }
             if (data.footer && data.footer.line_simple) {
                 data.footer.line_simple = data.footer.line_simple.replace(/\{year\}/g, currentYear.toString());
-            }
-
-            if (lang === DEFAULT_LANGUAGE) {
-                defaultLocaleData = JSON.parse(JSON.stringify(data));
             }
 
             getRequiredString(data, 'meta.title');
@@ -592,6 +585,10 @@ function renderTemplate(template, data) {
                 ]
             };
             
+            if (lang === DEFAULT_LANGUAGE) {
+                defaultLocaleData = JSON.parse(JSON.stringify(data));
+            }
+
             const result = renderTemplate(template, data);
             
             // Write the result to en.html
@@ -628,7 +625,7 @@ function renderTemplate(template, data) {
                 const related = (guide.related || [])
                     .map((slug) => guideBySlug[slug])
                     .filter(Boolean)
-                    .map((g) => ({ title: g.card?.title || g.h1, dek: g.card?.dek || '', url: g.url }));
+                    .map((g) => ({ title: g.card?.title || g.h1, dek: g.card?.dek || '', url: guidePath(g.slug, lang) }));
                 const howToSteps = collectHowToSteps(guide);
                 const canonical = guide.url;
                 const guideMeta = {
@@ -688,7 +685,7 @@ function renderTemplate(template, data) {
                         '@type': 'BreadcrumbList',
                         itemListElement: [
                             { '@type': 'ListItem', position: 1, name: localeData.seo?.breadcrumb_home || 'Home', item: localeData.meta.canonical },
-                            { '@type': 'ListItem', position: 2, name: localeData.guide_ui?.breadcrumb_guides || 'Guides', item: `${localeData.meta.canonical}#guides` },
+                            { '@type': 'ListItem', position: 2, name: localeData.guide_ui?.breadcrumb_guides || 'Guides', item: guidesIndexUrl(lang) },
                             { '@type': 'ListItem', position: 3, name: guide.h1, item: canonical }
                         ]
                     }
@@ -707,7 +704,11 @@ function renderTemplate(template, data) {
                     },
                     guide_cta: ctx.cta,
                     guide_structured_data: structured,
-                    all_guides: guides.map((g) => ({ title: g.card?.title || g.h1, url: g.url }))
+                    guides: {
+                        ...(localeData.guides || {}),
+                        index_url: guidesIndexPath(lang)
+                    },
+                    all_guides: guides.map((g) => ({ title: g.card?.title || g.h1, url: guidePath(g.slug, lang) }))
                 };
                 let html = renderTemplate(guideTemplate, pageData);
                 // Drop empty optional JSON-LD scripts (howto/faq may be null).
@@ -725,6 +726,103 @@ function renderTemplate(template, data) {
                 console.error(`❌ Error building guide ${lang}/${guide.slug}:`, error.message);
                 process.exit(1);
             }
+        }
+
+        try {
+            const indexTemplatePath = path.join(__dirname, 'guides-index-template.html');
+            if (!fs.existsSync(indexTemplatePath)) {
+                throw new Error('Missing build/guides-index-template.html');
+            }
+            const indexTemplate = fs.readFileSync(indexTemplatePath, 'utf8');
+            const indexCopy = localeData.guides_index || {};
+            getRequiredString(localeData, 'guides_index.meta_title');
+            getRequiredString(localeData, 'guides_index.meta_description');
+            getRequiredString(localeData, 'guides_index.h1');
+            getRequiredString(localeData, 'guides_index.lead');
+            getRequiredString(localeData, 'guides_index.count_suffix');
+            const canonical = guidesIndexUrl(lang);
+            const indexMeta = {
+                ...(SHARED_SITE_META || {}),
+                ...(localeData.meta || {}),
+                title: indexCopy.meta_title,
+                description: indexCopy.meta_description,
+                canonical,
+                og_title: indexCopy.meta_title,
+                og_description: indexCopy.meta_description,
+                og_url: canonical,
+                og_type: 'website',
+                twitter_title: indexCopy.meta_title,
+                twitter_description: indexCopy.meta_description,
+                twitter_url: canonical,
+                version: Date.now(),
+                yandex_metrika_snippet: YANDEX_METRIKA_SNIPPET,
+                app_store_origin: new URL(APP_STORE_URL).origin
+            };
+            const cards = guides.map((g) => guideCard(g, lang));
+            const pageData = {
+                ...localeData,
+                meta: indexMeta,
+                guides: {
+                    ...(localeData.guides || {}),
+                    index_url: guidesIndexPath(lang),
+                    items: cards
+                },
+                guides_index: {
+                    ...indexCopy,
+                    count: String(guides.length)
+                },
+                guide_cta: { ...(localeData.guide_ui?.cta || {}) },
+                guides_index_structured: {
+                    collection: {
+                        '@context': 'https://schema.org',
+                        '@type': 'CollectionPage',
+                        name: indexCopy.h1,
+                        headline: indexCopy.h1,
+                        description: indexCopy.meta_description,
+                        url: canonical,
+                        inLanguage: lang,
+                        isPartOf: { '@type': 'WebSite', name: localeData.header?.app_name, url: SITE_URL },
+                        mainEntity: {
+                            '@type': 'ItemList',
+                            name: indexCopy.h1,
+                            numberOfItems: guides.length,
+                            itemListElement: cards.map((g, i) => ({
+                                '@type': 'ListItem',
+                                position: i + 1,
+                                url: g.url,
+                                name: g.title
+                            }))
+                        }
+                    },
+                    breadcrumb_list: {
+                        '@context': 'https://schema.org',
+                        '@type': 'BreadcrumbList',
+                        itemListElement: [
+                            { '@type': 'ListItem', position: 1, name: localeData.seo?.breadcrumb_home || 'Home', item: localeData.meta.canonical },
+                            { '@type': 'ListItem', position: 2, name: localeData.guide_ui?.breadcrumb_guides || 'Guides', item: canonical }
+                        ]
+                    }
+                }
+            };
+            const html = renderTemplate(indexTemplate, pageData);
+            const outDir = lang === DEFAULT_LANGUAGE
+                ? path.join(__dirname, '..', 'guides')
+                : path.join(__dirname, '..', lang, 'guides');
+            fs.mkdirSync(outDir, { recursive: true });
+            fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
+            allUrls.add(canonical);
+            builtGuides.unshift({
+                lang,
+                slug: '',
+                url: canonical,
+                title: indexCopy.h1,
+                description: indexCopy.meta_description,
+                isIndex: true
+            });
+            console.log(`✅ Built guides index ${lang}`);
+        } catch (error) {
+            console.error(`❌ Error building guides index for ${lang}:`, error.message);
+            process.exit(1);
         }
     }
 

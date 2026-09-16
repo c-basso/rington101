@@ -55,7 +55,7 @@
         </a>
         <nav class="site-nav" aria-label="{{header.nav_aria}}">
           <a href="/#how-it-works">{{header.nav.0.label}}</a>
-          <a href="/#guides">{{guide_ui.breadcrumb_guides}}</a>
+          <a href="{{guides.index_url}}">{{guide_ui.breadcrumb_guides}}</a>
           <a href="/#faq">{{header.nav.3.label}}</a>
         </nav>
         <a class="btn btn-sm" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{header.download_aria_label|html_attr}}">{{header.download_text}}</a>
@@ -67,7 +67,7 @@
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <ol>
             <li><a href="/">{{seo.breadcrumb_home}}</a></li>
-            <li><a href="/#guides">{{guide_ui.breadcrumb_guides}}</a></li>
+            <li><a href="{{guides.index_url}}">{{guide_ui.breadcrumb_guides}}</a></li>
             <li aria-current="page">{{guide.card.title}}</li>
           </ol>
         </nav>
@@ -150,7 +150,7 @@
         </div>
         <nav aria-label="{{footer.nav_aria}}" class="footer-nav">
           <a href="/">{{guide_ui.back_home}}</a>
-          <a href="/#guides">{{footer.guides_link_text}}</a>
+          <a href="{{guides.index_url}}">{{footer.guides_link_text}}</a>
           <a href="/terms.html" rel="noopener">{{footer.terms_link}}</a>
           <a href="/privacy.html" rel="noopener">{{footer.privacy_link}}</a>
           <a href="{{header.download_url}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a>

@@ -198,7 +198,7 @@
           <p class="dek">{{guides.dek}}</p>
           <div class="grid guide-grid">
             {{#each guides.items as |g|}}
-            <a class="card guide-card" href="{{g.url}}">
+            <a class="card guide-card" href="{{g.href}}">
               <span class="guide-eyebrow">{{g.eyebrow}}</span>
               <h3>{{g.title}}</h3>
               <p>{{g.dek}}</p>
@@ -249,7 +249,7 @@
           <p class="fine">{{footer.line_simple}} · {{footer.last_updated_label}} <time datetime="{{footer.last_updated_iso}}">{{footer.last_updated_iso}}</time></p>
         </div>
         <nav aria-label="{{footer.nav_aria}}" class="footer-nav">
-          <a href="#guides">{{footer.guides_link_text}}</a>
+          <a href="{{guides.index_url}}">{{footer.guides_link_text}}</a>
           <a href="/terms.html" rel="noopener">{{footer.terms_link}}</a>
           <a href="/privacy.html" rel="noopener">{{footer.privacy_link}}</a>
           <a href="{{header.download_url}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a>

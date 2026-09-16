@@ -3,6 +3,7 @@ const APP_ID = '6742054029';
 const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
 const LLMS_TXT_PATH = 'llms.txt';
 const LLMS_TXT_URL = `${SITE_URL}${LLMS_TXT_PATH}`;
+const URLS_TXT_PATH = 'urls.txt';
 const PRIVACY_POLICY_PATH = '/privacy.html';
 const TERMS_OF_USE_PATH = '/terms.html';
 
@@ -247,6 +248,7 @@ module.exports = {
     APP_STORE_URL,
     LLMS_TXT_PATH,
     LLMS_TXT_URL,
+    URLS_TXT_PATH,
     PRIVACY_POLICY_PATH,
     TERMS_OF_USE_PATH,
     URLS,

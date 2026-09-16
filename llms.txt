@@ -5,6 +5,7 @@
 ## Main Sections
 
 - [Home](/): Product overview, screenshots, how it works, FAQ, and App Store download.
+- [iPhone ringtone guides](/guides/): All RingTon101 iPhone ringtone guides in one place: songs, videos, MP3s, notifications, alarms, GarageBand, and how to set a tone without iTunes.
 - [How to make a song your ringtone on iPhone](/guides/how-to-make-a-song-your-ringtone-on-iphone/): Make any song your iPhone ringtone in about a minute: import the track, trim 30 seconds, boost the volume and set it — no iTunes, no computer. Works on iOS 18.6 and iOS 26.
 - [Free ringtone maker for iPhone: what actually works](/guides/free-ringtone-maker-for-iphone/): Looking for a free ringtone maker for iPhone? Compare GarageBand, web converters, iOS 26's built-in option and RingTon101 — and see which one actually installs the tone.
 - [MP3 ringtone maker: convert any MP3 into an iPhone ringtone](/guides/mp3-ringtone-maker/): Turn an MP3 into an iPhone ringtone on the phone itself: import from Files, cut 30 seconds, convert to M4R and set it. No renaming, no iTunes, no computer.
