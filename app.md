@@ -139,8 +139,15 @@ Remote (App Store CDN):
 - Screenshot 5 "save" (save/export): https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/b4/1b/39b41b96-fc3c-8fa8-736a-815236a87f33/5_save_12_framed.png/1242x2208bb.png
 - Screenshot 6 "projects" (saved projects): https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/d1/d7/2dd1d742-c4c3-b53f-7157-9db7f688b8ab/6_projects_12_framed.png/1242x2208bb.png
 
-Local copies used by the site (drop originals in `img/appstore/`, the site references the optimized versions in `img/`):
+Local copies used by the site (already downloaded and optimized; originals are on the App Store CDN above):
 
-- `img/icon-512.webp`, `img/icon-180.png` (apple-touch-icon)
-- `img/screenshot-1.webp` … `img/screenshot-6.webp` (+ `-sm` variants for the gallery)
-- `img/app-store-badge.svg` — official Apple "Download on the App Store" badge (get it from Apple's marketing tools: https://developer.apple.com/app-store/marketing/guidelines/)
+- Icon: `img/icon-512.png` (JSON-LD, manifest), `img/icon-180.png` (apple-touch-icon), `img/favicon-64.png`, `img/logo.webp`
+- Screenshots (600×1298 WebP, each with a `-sm` gallery variant):
+  - `img/screenshots/01-share-from-photos.webp` ← App Store #1 "from"
+  - `img/screenshots/02-sound-library.webp` ← #2 "lib"
+  - `img/screenshots/03-trim-video.webp` ← #3 "trim"
+  - `img/screenshots/04-export-ringtone.webp` ← #4 "share"
+  - `img/screenshots/05-boost-volume-save.webp` ← #5 "save"
+  - `img/screenshots/06-projects.webp` ← #6 "projects"
+- Social preview: `site_preview.png` (Open Graph / Twitter image)
+- App Store button: rendered in HTML/CSS from `build/en.json` (`download.app_store_label_small/big`); no badge file is used.
