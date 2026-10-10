@@ -3,6 +3,7 @@
   "order": 10,
   "published": "2026-09-16",
   "updated": "2026-09-16",
+  "nav_label": "How to use Ringtone Maker",
   "eyebrow": "App walkthrough",
   "meta": {
     "title": "How to Use Ringtone Maker on iPhone: Complete Walkthrough",
@@ -41,16 +42,14 @@
           { "title": "Videos from Photos", "text": "Import → <strong>Photos</strong>, or open the video in Photos and Share → Ringtone Maker. The audio track is extracted automatically." },
           { "title": "Files", "text": "Import → <strong>Files</strong> for MP3, M4A, WAV, AAC or AIFF in iCloud Drive, Downloads or any cloud provider. Tap a cloud file once to download it first." },
           { "title": "Share sheet from anywhere", "text": "Voice Memos, Mail, Messages, WhatsApp, Safari downloads: tap Share and choose Ringtone Maker. If it's hidden, tap More and enable it." }
-        ]},
-        { "type": "img", "src": "/img/screenshots/01-share-from-photos.webp", "alt": "Sharing a video from Photos into Ringtone Maker", "caption": "The share sheet is often the fastest way in." }
+        ]}
       ]
     },
     {
       "id": "library",
       "h2": "The sound library",
       "blocks": [
-        { "type": "p", "html": "Don't have a song in mind? The <strong>Library</strong> tab has ready-made melody ringtones sorted by style — Instrumental, Electronic, Classic, Jazz and more. Tap play to preview, the heart to favorite, the pencil to open it in the trimmer, or the bell to export it as-is. Some library sets are part of the optional upgrade." },
-        { "type": "img", "src": "/img/screenshots/02-sound-library.webp", "alt": "RingTon101 sound library with categories and favorites", "caption": "Preview, favorite, edit or export any library tone." }
+        { "type": "p", "html": "Don't have a song in mind? The <strong>Library</strong> tab has ready-made melody ringtones sorted by style — Instrumental, Electronic, Classic, Jazz and more. Tap play to preview, the heart to favorite, the pencil to open it in the trimmer, or the bell to export it as-is. Some library sets are part of the optional upgrade." }
       ]
     },
     {
@@ -63,16 +62,14 @@
           "<strong>Text / notification tone:</strong> 2–10 seconds.",
           "Start half a second before the beat you want so the first ring isn't silent.",
           "<strong>Trim / Restore:</strong> Trim commits the selection; Restore brings back the full source if you change your mind."
-        ]},
-        { "type": "img", "src": "/img/screenshots/03-trim-video.webp", "alt": "The trimmer with yellow handles over a video timeline", "caption": "Yellow handles set the in and out points." }
+        ]}
       ]
     },
     {
       "id": "boost",
       "h2": "Boost Volume and Improve quality",
       "blocks": [
-        { "type": "p", "html": "<strong>Boost Volume</strong> (1× to 7×) raises the level of the whole clip. Songs rarely need more than 1–2×; voice memos, phone videos and screen recordings often need 3–7×. If you hear crackling, back off a notch. <strong>Improve quality</strong> is an experimental enhancer for muddy or low-bitrate sources — try it on, listen, and turn it off if you don't like the result." },
-        { "type": "img", "src": "/img/screenshots/05-boost-volume-save.webp", "alt": "Boost Volume slider, Improve quality toggle and Save Ringtone button", "caption": "Boost quiet sources before exporting; then tap Save Ringtone." }
+        { "type": "p", "html": "<strong>Boost Volume</strong> (1× to 7×) raises the level of the whole clip. Songs rarely need more than 1–2×; voice memos, phone videos and screen recordings often need 3–7×. If you hear crackling, back off a notch. <strong>Improve quality</strong> is an experimental enhancer for muddy or low-bitrate sources — try it on, listen, and turn it off if you don't like the result." }
       ]
     },
     {
@@ -87,7 +84,6 @@
           ]
         },
         { "type": "p", "html": "For a normal ringtone choose <strong>Ringtone</strong>, tap <strong>Download</strong>, then in GarageBand tap <strong>Share → Ringtone → Export</strong> and pick <em>Standard Ringtone</em>, <em>Standard Text Tone</em> or <em>Assign to contact</em>. The tone is now in Settings → Sounds &amp; Haptics." },
-        { "type": "img", "src": "/img/screenshots/04-export-ringtone.webp", "alt": "Export format picker with Song, Ringtone and Project", "caption": "Ringtone is the format you want for calls, texts and alarms." },
         { "type": "cta" }
       ]
     },
@@ -95,8 +91,7 @@
       "id": "projects",
       "h2": "Projects: every tone is editable later",
       "blocks": [
-        { "type": "p", "html": "Everything you make is kept in the <strong>Projects</strong> list with its length and size. From there you can play it, tap the pencil to re-trim or re-boost, or tap the bell to export it again — useful when you want the same song as a 30-second ringtone and a 3-second text tone, or when you switch phones and need to reinstall tones." },
-        { "type": "img", "src": "/img/screenshots/06-projects.webp", "alt": "Projects list with play, edit and export buttons", "caption": "Re-cut or re-export any saved project." }
+        { "type": "p", "html": "Everything you make is kept in the <strong>Projects</strong> list with its length and size. From there you can play it, tap the pencil to re-trim or re-boost, or tap the bell to export it again — useful when you want the same song as a 30-second ringtone and a 3-second text tone, or when you switch phones and need to reinstall tones." }
       ]
     },
     {

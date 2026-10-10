@@ -3,6 +3,7 @@
   "order": 1,
   "published": "2026-09-16",
   "updated": "2026-09-16",
+  "nav_label": "Make a song your ringtone",
   "eyebrow": "Song → ringtone",
   "meta": {
     "title": "How to Make a Song Your Ringtone on iPhone (No Computer)",
@@ -43,7 +44,6 @@
           { "title": "Export from GarageBand", "text": "In GarageBand tap <strong>Share → Ringtone</strong>, give it a name and tap <strong>Export</strong>. When asked <em>Use sound as</em>, pick <strong>Standard Ringtone</strong> (or Text Tone, or Assign to contact)." },
           { "title": "Check Settings", "text": "Go to <strong>Settings → Sounds &amp; Haptics → Ringtone</strong>. Your song is at the top of the list, above Apple's built-in tones. Tap it and you're done." }
         ]},
-        { "type": "img", "src": "/img/screenshots/03-trim-video.webp", "alt": "Trimming a track with the yellow handles in RingTon101", "caption": "Drag the yellow handles to choose the part of the song you want to hear when someone calls." },
         { "type": "cta" }
       ]
     },

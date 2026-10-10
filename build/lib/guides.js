@@ -106,13 +106,9 @@ function renderBlock(block, ctx) {
               <tbody>${block.rows.map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${c}</th>` : `<td>${c}</td>`)).join('')}</tr>`).join('')}</tbody>
             </table></div>`;
         case 'cta':
-            return `<div class="inline-cta">
-              <div>
-                <strong>${escapeHtml(block.title || ctx.cta.title)}</strong>
-                <p>${block.text || ctx.cta.text}</p>
-              </div>
-              <a class="btn" href="${escapeHtml(ctx.download_url)}" rel="noopener noreferrer" target="_blank" aria-label="${escapeHtml(ctx.cta.aria)}">${escapeHtml(block.button || ctx.cta.button)}</a>
-            </div>`;
+            // One download block per guide page: the final CTA in guide-template.html.
+            // Inline `cta` blocks stay valid in the JSON but render nothing.
+            return '';
         default:
             throw new Error(`Unknown guide block type: ${block.type}`);
     }

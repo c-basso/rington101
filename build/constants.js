@@ -38,6 +38,25 @@ const V2_LANGUAGES = [DEFAULT_LANGUAGE];
 const GUIDES_DIR = 'guides';
 const GUIDES_URL_PREFIX = `${SITE_URL}guides/`;
 
+/** Language endonyms for the footer language list (names of languages, not UI copy). */
+const LANGUAGE_NATIVE_NAMES = {
+    en: 'English',
+    de: 'Deutsch',
+    es: 'Español',
+    fr: 'Français',
+    it: 'Italiano',
+    ko: '한국어',
+    nl: 'Nederlands',
+    pl: 'Polski',
+    pt: 'Português',
+    ro: 'Română',
+    ru: 'Русский',
+    th: 'ไทย',
+    tr: 'Türkçe',
+    uk: 'Українська',
+    vi: 'Tiếng Việt'
+};
+
 const HREFLANG_BY_CODE = {
     cn: 'zh-CN',
     jp: 'ja'
@@ -252,6 +271,7 @@ module.exports = {
     PRIVACY_POLICY_PATH,
     TERMS_OF_USE_PATH,
     URLS,
+    LANGUAGE_NATIVE_NAMES,
     DEFAULT_LANGUAGE,
     LANGUAGES,
     V2_LANGUAGES,

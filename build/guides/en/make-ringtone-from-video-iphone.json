@@ -3,6 +3,7 @@
   "order": 4,
   "published": "2026-09-16",
   "updated": "2026-09-16",
+  "nav_label": "Video to ringtone",
   "eyebrow": "Video → ringtone",
   "meta": {
     "title": "How to Make a Video a Ringtone on iPhone (TikTok, Reels)",
@@ -43,7 +44,6 @@
           { "title": "Boost the volume", "text": "Phone videos are usually quiet. Slide <strong>Boost Volume</strong> up to 3–7× so the ringtone is loud enough to hear from another room." },
           { "title": "Export and set", "text": "Tap <strong>Ringtone → Download</strong>, then in GarageBand <strong>Share → Ringtone → Export</strong>. Choose Standard Ringtone, Text Tone or a contact. Done." }
         ]},
-        { "type": "img", "src": "/img/screenshots/01-share-from-photos.webp", "alt": "Sharing a video from Photos to Ringtone Maker on iPhone", "caption": "Share the video straight from Photos — the app takes it from there." },
         { "type": "cta" }
       ]
     },

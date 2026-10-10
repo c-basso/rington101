@@ -44,7 +44,7 @@
     <link rel="manifest" href="/site.webmanifest" />
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Onest:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" href="/style.css?v=1791618435437" />
+    <link rel="stylesheet" href="/style.css?v=1791622214882" />
   </head>
   <body class="guide-page guides-index-page">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -52,17 +52,44 @@
     <header class="site-header">
       <div class="container nav-row">
         <a href="/" class="brand" aria-label="RingTon101 – iPhone Ringtone Maker">
-          <img src="/img/icon-180.png" alt="RingTon101 – MP3 Ringtone Maker app icon" width="40" height="40" loading="eager" decoding="async" />
+          <img src="/img/icon-180.png" alt="RingTon101 – MP3 Ringtone Maker app icon" width="36" height="36" loading="eager" decoding="async" />
           <span class="brand-text"><strong>RingTon101</strong><span>MP3 Ringtone Maker for iPhone</span></span>
         </a>
         <nav class="site-nav" aria-label="Main navigation">
           <a href="/#how-it-works">How it works</a>
-          <a href="/guides/" aria-current="page">Guides</a>
+          <a href="/#screenshots">Screenshots</a>
+          <a href="/guides/" aria-current="true">Guides</a>
           <a href="/#faq">FAQ</a>
         </nav>
-        <a class="btn btn-sm" href="https://apps.apple.com/app/id6742054029" rel="noopener noreferrer" target="_blank" aria-label="Download MP3 Ringtone Maker by RingTon101 on the App Store">Get the app</a>
+        <div class="nav-actions">
+          <a class="btn btn-sm btn-header" href="https://apps.apple.com/app/id6742054029" rel="noopener noreferrer" target="_blank" aria-label="Download MP3 Ringtone Maker by RingTon101 on the App Store">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+            <span>Get the app</span>
+          </a>
+          <details class="nav-menu">
+            <summary aria-label="Menu"><span class="nav-burger" aria-hidden="true"></span></summary>
+            <nav class="nav-menu-panel" aria-label="Main navigation">
+              <a href="/#how-it-works">How it works</a>
+              <a href="/#screenshots">Screenshots</a>
+              <a href="/guides/" aria-current="true">Guides</a>
+              <a href="/#faq">FAQ</a>
+            </nav>
+          </details>
+        </div>
       </div>
     </header>
+    <script>
+      (function () {
+        var h = document.querySelector('.site-header'); if (!h) return;
+        var onScroll = function () { h.classList.toggle('is-scrolled', window.scrollY > 8); };
+        onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+        var m = h.querySelector('.nav-menu'); if (!m) return;
+        var close = function () { m.removeAttribute('open'); };
+        m.addEventListener('click', function (e) { if (e.target.closest('a')) close(); });
+        document.addEventListener('click', function (e) { if (!m.contains(e.target)) close(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+      })();
+    </script>
 
     <main id="main" class="container guides-index">
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -76,134 +103,209 @@
         <h1>iPhone ringtone guides</h1>
         <p class="lead">RingTon101 guides are step-by-step answers for making a custom iPhone ringtone, text tone or alarm from a song, video, MP3 or voice memo — on the phone, without iTunes.</p>
       </header>
-      <div class="grid guide-grid">
-        
-        <a class="card guide-card" href="/guides/how-to-make-a-song-your-ringtone-on-iphone/">
-          <span class="guide-card-top">
+      <div class="guide-grid">
+        <a class="guide-card" href="/guides/how-to-make-a-song-your-ringtone-on-iphone/">
+          <span class="guide-num">01</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">Song → ringtone</span>
-            <span class="guide-num">01</span>
+            <h2 class="guide-title">How to make a song your ringtone on iPhone</h2>
+            <span class="guide-dek">The full on-phone method: pick a track, trim the chorus, set it as your ringtone in under a minute.</span>
           </span>
-          <h2>How to make a song your ringtone on iPhone</h2>
-          <p>The full on-phone method: pick a track, trim the chorus, set it as your ringtone in under a minute.</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
-        
-        <a class="card guide-card" href="/guides/free-ringtone-maker-for-iphone/">
-          <span class="guide-card-top">
+        <a class="guide-card" href="/guides/free-ringtone-maker-for-iphone/">
+          <span class="guide-num">02</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">Choosing a tool</span>
-            <span class="guide-num">02</span>
+            <h2 class="guide-title">Free ringtone maker for iPhone: what actually works</h2>
+            <span class="guide-dek">GarageBand vs. web converters vs. iOS 26 vs. a dedicated app — compared on the only thing that matters: does the tone end up in Settings?</span>
           </span>
-          <h2>Free ringtone maker for iPhone: what actually works</h2>
-          <p>GarageBand vs. web converters vs. iOS 26 vs. a dedicated app — compared on the only thing that matters: does the tone end up in Settings?</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
-        
-        <a class="card guide-card" href="/guides/mp3-ringtone-maker/">
-          <span class="guide-card-top">
+        <a class="guide-card" href="/guides/mp3-ringtone-maker/">
+          <span class="guide-num">03</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">MP3 → iPhone</span>
-            <span class="guide-num">03</span>
+            <h2 class="guide-title">MP3 ringtone maker: convert any MP3 into an iPhone ringtone</h2>
+            <span class="guide-dek">Import the MP3 from Files, cut the best 30 seconds, and let the app handle the M4R conversion.</span>
           </span>
-          <h2>MP3 ringtone maker: convert any MP3 into an iPhone ringtone</h2>
-          <p>Import the MP3 from Files, cut the best 30 seconds, and let the app handle the M4R conversion.</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
-        
-        <a class="card guide-card" href="/guides/make-ringtone-from-video-iphone/">
-          <span class="guide-card-top">
+        <a class="guide-card" href="/guides/make-ringtone-from-video-iphone/">
+          <span class="guide-num">04</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">Video → ringtone</span>
-            <span class="guide-num">04</span>
+            <h2 class="guide-title">How to make a video a ringtone on iPhone</h2>
+            <span class="guide-dek">Save the clip to Photos, share it to the app, trim — the audio is extracted for you. Works for TikTok and Reels sounds.</span>
           </span>
-          <h2>How to make a video a ringtone on iPhone</h2>
-          <p>Save the clip to Photos, share it to the app, trim — the audio is extracted for you. Works for TikTok and Reels sounds.</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
-        
-        <a class="card guide-card" href="/guides/custom-notification-sound-iphone/">
-          <span class="guide-card-top">
+        <a class="guide-card" href="/guides/custom-notification-sound-iphone/">
+          <span class="guide-num">05</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">Text tones</span>
-            <span class="guide-num">05</span>
+            <h2 class="guide-title">Custom notification sound on iPhone</h2>
+            <span class="guide-dek">Make a 2–10 second clip from any audio, export it as a Text Tone, and use it for Messages, a contact, or the apps that allow it.</span>
           </span>
-          <h2>Custom notification sound on iPhone</h2>
-          <p>Make a 2–10 second clip from any audio, export it as a Text Tone, and use it for Messages, a contact, or the apps that allow it.</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
-        
-        <a class="card guide-card" href="/guides/custom-alarm-sound-iphone/">
-          <span class="guide-card-top">
+        <a class="guide-card" href="/guides/custom-alarm-sound-iphone/">
+          <span class="guide-num">06</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">Alarms</span>
-            <span class="guide-num">06</span>
+            <h2 class="guide-title">Custom alarm sound on iPhone from any song</h2>
+            <span class="guide-dek">No Apple Music subscription needed: make a 30-second tone, install it, and choose it in the Clock app.</span>
           </span>
-          <h2>Custom alarm sound on iPhone from any song</h2>
-          <p>No Apple Music subscription needed: make a 30-second tone, install it, and choose it in the Clock app.</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
-        
-        <a class="card guide-card" href="/guides/voice-memo-ringtone-iphone/">
-          <span class="guide-card-top">
+        <a class="guide-card" href="/guides/voice-memo-ringtone-iphone/">
+          <span class="guide-num">07</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">Voice memos</span>
-            <span class="guide-num">07</span>
+            <h2 class="guide-title">Turn a voice memo into a ringtone</h2>
+            <span class="guide-dek">Your kid saying "Mom, phone!", a friend's laugh, a recorded riff — share it from Voice Memos, boost it, set it.</span>
           </span>
-          <h2>Turn a voice memo into a ringtone</h2>
-          <p>Your kid saying "Mom, phone!", a friend's laugh, a recorded riff — share it from Voice Memos, boost it, set it.</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
-        
-        <a class="card guide-card" href="/guides/garageband-ringtone-maker/">
-          <span class="guide-card-top">
+        <a class="guide-card" href="/guides/garageband-ringtone-maker/">
+          <span class="guide-num">08</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">GarageBand</span>
-            <span class="guide-num">08</span>
+            <h2 class="guide-title">GarageBand ringtone maker, the easy way</h2>
+            <span class="guide-dek">GarageBand is the official exporter for custom tones. Skip its timeline: trim in RingTon101, then Share → Ringtone → Export.</span>
           </span>
-          <h2>GarageBand ringtone maker, the easy way</h2>
-          <p>GarageBand is the official exporter for custom tones. Skip its timeline: trim in RingTon101, then Share → Ringtone → Export.</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
-        
-        <a class="card guide-card" href="/guides/custom-ringtone-iphone-without-itunes/">
-          <span class="guide-card-top">
+        <a class="guide-card" href="/guides/custom-ringtone-iphone-without-itunes/">
+          <span class="guide-num">09</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">No computer</span>
-            <span class="guide-num">09</span>
+            <h2 class="guide-title">Custom ringtone without iTunes or a computer</h2>
+            <span class="guide-dek">The whole job on the phone: import, trim, export, set. iTunes and Finder syncing are not involved at all.</span>
           </span>
-          <h2>Custom ringtone without iTunes or a computer</h2>
-          <p>The whole job on the phone: import, trim, export, set. iTunes and Finder syncing are not involved at all.</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
-        
-        <a class="card guide-card" href="/guides/how-to-use-ringtone-maker/">
-          <span class="guide-card-top">
+        <a class="guide-card" href="/guides/how-to-use-ringtone-maker/">
+          <span class="guide-num">10</span>
+          <span class="guide-main">
             <span class="guide-eyebrow">App walkthrough</span>
-            <span class="guide-num">10</span>
+            <h2 class="guide-title">How to use Ringtone Maker: full walkthrough</h2>
+            <span class="guide-dek">Every screen explained — import, sound library, trimmer, Boost Volume, export formats, projects — and what each option is for.</span>
           </span>
-          <h2>How to use Ringtone Maker: full walkthrough</h2>
-          <p>Every screen explained — import, sound library, trimmer, Boost Volume, export formats, projects — and what each option is for.</p>
-          <span class="guide-link">Read the guide →</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+          <span class="visually-hidden">Read the guide</span>
         </a>
         
       </div>
-      <section class="final-box guide-final" aria-labelledby="guides-index-cta-title">
-        <img src="/img/icon-180.png" alt="" width="96" height="96" loading="lazy" decoding="async" />
-        <h2 id="guides-index-cta-title">Do it on your iPhone now</h2>
-        <p class="dek">RingTon101 is free on the App Store. Import, trim, boost and set your tone in about a minute — no computer needed.</p>
-        <a class="btn btn-lg" href="https://apps.apple.com/app/id6742054029" rel="noopener noreferrer" target="_blank" aria-label="Download MP3 Ringtone Maker free on the App Store">Download free</a>
-        <p class="fine">Free · iPhone · iOS 18.6+ · No account required</p>
+      <section class="guides-index-cta" aria-labelledby="guides-index-cta-title">
+        <div class="final-cta">
+          <div class="final-copy">
+            <img class="final-icon" src="/img/icon-180.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
+            <h2 id="guides-index-cta-title">Do it on your <span class="accent">iPhone</span> now</h2>
+            <p class="dek">RingTon101 is free on the App Store. Import, trim, boost and set your tone in about a minute — no computer needed.</p>
+            <div class="final-actions">
+              <a class="btn btn-lg" href="https://apps.apple.com/app/id6742054029" rel="noopener noreferrer" target="_blank" aria-label="Download MP3 Ringtone Maker free on the App Store">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+                <span>Download free</span>
+              </a>
+              <div class="final-qr">
+                <img src="/img/qr-app-store.svg" alt="QR code that opens RingTon101 on the App Store" width="88" height="88" loading="lazy" decoding="async" />
+                <span>Scan with your iPhone camera</span>
+              </div>
+            </div>
+            <ul class="final-points">
+              <li><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Free download</li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Made for iPhone</li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>iOS 18.6+</li>
+              <li><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No account required</li>
+              
+            </ul>
+          </div>
+          <div class="final-visual" aria-hidden="true">
+            <span class="final-ring"></span><span class="final-ring"></span><span class="final-ring"></span>
+            <img class="final-phone" src="/img/screenshots/06-projects.webp" srcset="/img/screenshots/06-projects-sm.webp 300w, /img/screenshots/06-projects.webp 600w" sizes="280px" alt="" width="600" height="1298" loading="lazy" decoding="async" />
+          </div>
+        </div>
       </section>
     </main>
 
     <footer class="site-footer" role="contentinfo">
-      <div class="container footer-grid">
-        <div>
-          <div class="footer-brand"><strong>RingTon101</strong> · MP3 Ringtone Maker for iPhone</div>
-          <p class="fine">Made for people who are tired of the default ringtone.</p>
-          <p class="fine">© 2026 c-basso · RingTon101 · MP3 Ringtone Maker for iPhone</p>
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-about">
+            <a href="/" class="footer-logo" aria-label="RingTon101 – iPhone Ringtone Maker">
+              <img src="/img/icon-180.png" alt="" width="44" height="44" loading="lazy" decoding="async" />
+              <span class="footer-logo-text"><strong>RingTon101</strong><span>MP3 Ringtone Maker for iPhone</span></span>
+            </a>
+            <p class="footer-tagline">Made for people who are tired of the default ringtone.</p>
+            <a class="store-badge store-badge-compact" href="https://apps.apple.com/app/id6742054029" rel="noopener noreferrer" target="_blank" aria-label="Download MP3 Ringtone Maker by RingTon101 on the App Store">
+              <span class="store-badge-small">Download on the</span>
+              <span class="store-badge-big">App Store</span>
+            </a>
+          </div>
+          <nav class="footer-col" aria-label="App">
+            <p class="footer-heading">App</p>
+            <ul>
+              <li><a href="/#how-it-works">How it works</a></li>
+              <li><a href="/#screenshots">Screenshots</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+              <li><a href="https://apps.apple.com/app/id6742054029" rel="noopener noreferrer" target="_blank">App Store</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Guides">
+            <p class="footer-heading">Guides</p>
+            <ul>
+              <li><a href="/guides/how-to-make-a-song-your-ringtone-on-iphone/">Make a song your ringtone</a></li>
+              <li><a href="/guides/free-ringtone-maker-for-iphone/">Free ringtone maker for iPhone</a></li>
+              <li><a href="/guides/mp3-ringtone-maker/">MP3 to ringtone</a></li>
+              <li><a href="/guides/make-ringtone-from-video-iphone/">Video to ringtone</a></li>
+              <li><a href="/guides/custom-notification-sound-iphone/">Custom notification sound</a></li>
+              <li><a href="/guides/custom-alarm-sound-iphone/">Custom alarm sound</a></li>
+              <li><a class="footer-more" href="/guides/">All guides →</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-col" aria-label="Legal">
+            <p class="footer-heading">Legal</p>
+            <ul>
+              <li><a href="/terms.html">Terms of Use</a></li>
+              <li><a href="/privacy.html">Privacy Policy</a></li>
+            </ul>
+          </nav>
         </div>
-        <nav aria-label="Footer navigation" class="footer-nav">
-          <a href="/">Back to RingTon101</a>
-          <a href="/guides/" aria-current="page">Guides</a>
-          <a href="/terms.html" rel="noopener">Terms of Use</a>
-          <a href="/privacy.html" rel="noopener">Privacy Policy</a>
-          <a href="https://apps.apple.com/app/id6742054029" rel="noopener noreferrer" target="_blank">App Store</a>
+        <nav class="footer-langs" aria-label="Languages">
+          <ul>
+            <li><a href="https://rington101.com/" hreflang="en" lang="en" aria-current="true">English</a></li>
+            <li><a href="https://rington101.com/de/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="https://rington101.com/es/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="https://rington101.com/fr/" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="https://rington101.com/it/" hreflang="it" lang="it">Italiano</a></li>
+            <li><a href="https://rington101.com/ko/" hreflang="ko" lang="ko">한국어</a></li>
+            <li><a href="https://rington101.com/nl/" hreflang="nl" lang="nl">Nederlands</a></li>
+            <li><a href="https://rington101.com/pl/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><a href="https://rington101.com/pt/" hreflang="pt" lang="pt">Português</a></li>
+            <li><a href="https://rington101.com/ro/" hreflang="ro" lang="ro">Română</a></li>
+            <li><a href="https://rington101.com/ru/" hreflang="ru" lang="ru">Русский</a></li>
+            <li><a href="https://rington101.com/th/" hreflang="th" lang="th">ไทย</a></li>
+            <li><a href="https://rington101.com/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+            <li><a href="https://rington101.com/uk/" hreflang="uk" lang="uk">Українська</a></li>
+            <li><a href="https://rington101.com/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+            
+          </ul>
         </nav>
+        <div class="footer-bottom">
+          <p>© 2026 c-basso · RingTon101</p>
+          <p class="footer-disclaimer">iPhone, GarageBand, App Store and Apple Music are trademarks of Apple Inc. RingTon101 is an independent app and is not affiliated with Apple.</p>
+        </div>
       </div>
-      <p class="container fine disclaimer">iPhone, GarageBand, App Store and Apple Music are trademarks of Apple Inc. RingTon101 is an independent app and is not affiliated with Apple.</p>
     </footer>
 
     <script type="application/ld+json">

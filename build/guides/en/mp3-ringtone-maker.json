@@ -3,6 +3,7 @@
   "order": 3,
   "published": "2026-09-16",
   "updated": "2026-09-16",
+  "nav_label": "MP3 to ringtone",
   "eyebrow": "MP3 → iPhone",
   "meta": {
     "title": "MP3 Ringtone Maker for iPhone: Convert Any MP3 to a Ringtone",
@@ -52,7 +53,6 @@
           { "title": "Export as Ringtone", "text": "Tap <strong>Ringtone → Download</strong>. The app converts the MP3 clip to AAC/M4R and opens GarageBand." },
           { "title": "Install it", "text": "In GarageBand: <strong>Share → Ringtone → Export</strong>, then choose Standard Ringtone, Standard Text Tone or Assign to contact. Find it under Settings → Sounds &amp; Haptics." }
         ]},
-        { "type": "img", "src": "/img/screenshots/05-boost-volume-save.webp", "alt": "Boost Volume slider and Save Ringtone button in RingTon101", "caption": "Web MP3s are often quiet — Boost Volume fixes that before export." },
         { "type": "cta" }
       ]
     },

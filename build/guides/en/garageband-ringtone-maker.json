@@ -3,6 +3,7 @@
   "order": 8,
   "published": "2026-09-16",
   "updated": "2026-09-16",
+  "nav_label": "GarageBand ringtone maker",
   "eyebrow": "GarageBand",
   "meta": {
     "title": "GarageBand Ringtone Maker: Easiest Way to Export on iPhone",
@@ -36,7 +37,6 @@
           { "title": "Tap Ringtone → Download", "text": "RingTon101 renders the clip in ringtone format and opens it in GarageBand as a ready project." },
           { "title": "Share → Ringtone → Export", "text": "In GarageBand tap the <strong>Share</strong> icon, choose <strong>Ringtone</strong>, name it and tap <strong>Export</strong>. Pick <em>Standard Ringtone</em>, <em>Standard Text Tone</em> or <em>Assign to contact</em>." }
         ]},
-        { "type": "img", "src": "/img/screenshots/04-export-ringtone.webp", "alt": "Choosing the Ringtone format and tapping Download in RingTon101", "caption": "Choose Ringtone and tap Download — the clip opens in GarageBand ready to export." },
         { "type": "cta" }
       ]
     },

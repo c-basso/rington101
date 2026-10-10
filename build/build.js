@@ -6,6 +6,7 @@ const { loadGuides, renderGuideBody, collectHowToSteps, stripHtml: stripGuideHtm
 
 const {
     URLS,
+    LANGUAGE_NATIVE_NAMES,
     SITE_URL,
     DEFAULT_LANGUAGE,
     LANGUAGES,
@@ -23,6 +24,42 @@ const {
     LLMS_TEMPLATE_LINES,
     YANDEX_METRIKA_SNIPPET
 } = require('./constants');
+
+/** Number of guide links shown in the footer "Guides" column (lowest `order` first). */
+const FOOTER_GUIDE_LINKS = 6;
+
+/**
+ * Footer data shared by the landing, guide and guides-index pages:
+ * resolves {year}, adds the inline language list and the top guide links.
+ */
+function buildFooter(footer, lang, guides) {
+    const year = String(new Date().getFullYear());
+    const out = { ...(footer || {}) };
+    for (const key of ['copyright', 'line_simple']) {
+        if (typeof out[key] === 'string') out[key] = out[key].replace(/\{year\}/g, year);
+    }
+    out.languages = URLS.map((u) => ({
+        code: u.code,
+        hreflang: u.hreflang,
+        url: u.url,
+        name: LANGUAGE_NATIVE_NAMES[u.code] || u.code,
+        current_attr: u.code === lang ? ' aria-current="true"' : ''
+    }));
+    out.guide_links = (guides || [])
+        .slice()
+        .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
+        .slice(0, FOOTER_GUIDE_LINKS)
+        .map((g) => ({ label: g.nav_label || g.card?.title || g.h1, href: guidePath(g.slug, lang) }));
+    return out;
+}
+
+/** Escape `text` and wrap the first occurrence of `accent` in <span class="accent">. */
+function accentHtml(text, accent) {
+    const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const at = accent ? text.indexOf(accent) : -1;
+    if (at < 0) return esc(text);
+    return `${esc(text.slice(0, at))}<span class="accent">${esc(accent)}</span>${esc(text.slice(at + accent.length))}`;
+}
 
 function getRequiredString(obj, keyPath) {
     const keys = keyPath.split('.');
@@ -365,6 +402,15 @@ function renderTemplate(template, data) {
                 if (!data.guides) data.guides = {};
                 data.guides.index_url = guidesIndexPath(lang);
                 data.guides.items = guides.map((g) => guideCard(g, lang));
+                data.footer = buildFooter(data.footer, lang, guides);
+                if (Array.isArray(data.screenshots?.items)) {
+                    data.screenshots.items = data.screenshots.items.map((shot) => ({
+                        ...shot,
+                        src_sm: shot.src_sm || shot.src.replace(/\.webp$/, '-sm.webp')
+                    }));
+                }
+                if (data.hero?.h1) data.hero.h1_html = accentHtml(data.hero.h1, data.hero.h1_accent);
+                if (data.final?.title) data.final.title_html = accentHtml(data.final.title, data.final.title_accent);
                 if (Array.isArray(data.how?.steps) && !data.how_it_works) {
                     data.how_it_works = {
                         steps: data.how.steps.map((s) => ({ title: s.title, description: s.text, url: `${data.meta?.canonical}#how-it-works` }))
@@ -702,8 +748,9 @@ function renderTemplate(template, data) {
                         faq: guide.faq || [],
                         toc: guide.sections.map((s) => ({ id: s.id, title: s.h2 }))
                     },
-                    guide_cta: ctx.cta,
+                    guide_cta: { ...ctx.cta, title_html: accentHtml(ctx.cta.title || '', ctx.cta.title_accent) },
                     guide_structured_data: structured,
+                    footer: buildFooter(localeData.footer, lang, guides),
                     guides: {
                         ...(localeData.guides || {}),
                         index_url: guidesIndexPath(lang)
@@ -771,7 +818,11 @@ function renderTemplate(template, data) {
                     ...indexCopy,
                     count: String(guides.length)
                 },
-                guide_cta: { ...(localeData.guide_ui?.cta || {}) },
+                footer: buildFooter(localeData.footer, lang, guides),
+                guide_cta: {
+                    ...(localeData.guide_ui?.cta || {}),
+                    title_html: accentHtml(localeData.guide_ui?.cta?.title || '', localeData.guide_ui?.cta?.title_accent)
+                },
                 guides_index_structured: {
                     collection: {
                         '@context': 'https://schema.org',
