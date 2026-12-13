@@ -1,0 +1,134 @@
+{
+  "pages": {
+    "guide:en:custom-alarm-sound-iphone": {
+      "hash": "2943b974cf767055c3de7472cca4a5fbd9c46099",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "guide:en:custom-notification-sound-iphone": {
+      "hash": "144bb52e7a123f4f13cafef0b42e6cb69e5c52f5",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "guide:en:custom-ringtone-iphone-without-itunes": {
+      "hash": "1356db8dc368d2e0ae3a5ba140879b33c4fb8055",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "guide:en:free-ringtone-maker-for-iphone": {
+      "hash": "90168cb52e0029b40d16f2dd5301cf73432f2458",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "guide:en:garageband-ringtone-maker": {
+      "hash": "e2db97d8dbe1f9c44c0ca4f2f711235e67a1a1e0",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "guide:en:how-to-make-a-song-your-ringtone-on-iphone": {
+      "hash": "2d2ca4721c8a6715775ce4daca1acc3bdc82b2ce",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "guide:en:how-to-use-ringtone-maker": {
+      "hash": "efe70c2bd1680e2330da27631e6f6967ab1e715f",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "guide:en:make-ringtone-from-video-iphone": {
+      "hash": "674e707ef9e3de4a2777fba5f78d1c1fa68dceaf",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "guide:en:mp3-ringtone-maker": {
+      "hash": "1f39c3d692c2ea27227ab05b0f57b9b14866235a",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "guide:en:voice-memo-ringtone-iphone": {
+      "hash": "7c58ff02a6aec6675948550faf7f6dc98825e812",
+      "date": "2026-12-13",
+      "published": "2026-09-16"
+    },
+    "home:de": {
+      "hash": "3710b496e43c307ad89f6379be7f9413badab2c0",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:en": {
+      "hash": "f3427f2f0bbe3403f3009392833d92741de7a484",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:es": {
+      "hash": "2dfb0f4bab6c42787bcf4cefe3797f4302ab74be",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:fr": {
+      "hash": "8c8972c02a891cc42159dcedfed023613033d310",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:it": {
+      "hash": "a5ddf24021e002faf767bf16fff14d8dd54cfc1e",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:ko": {
+      "hash": "12ff297d75138a611d369900d8a8e2d6f20d1cf7",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:nl": {
+      "hash": "74b2f550cd61df6678c893af660e260783eb597d",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:pl": {
+      "hash": "3a97144de7dc39d409a2b02fc3a168d689b93dd8",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:pt": {
+      "hash": "9bab9638198065ffe6af5a16a24a4e1f1da46dc9",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:ro": {
+      "hash": "397dfa87c93d3576a29a6c555f9f9a8c966235ae",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:ru": {
+      "hash": "53fce3efacad078157b457cb9a7ae933a18ebd12",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:th": {
+      "hash": "c58fdd94e938b95e827b62b9bec83a7d82d6856c",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:tr": {
+      "hash": "1607c8470670488a12f7c7c028c24699b6b0c624",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:uk": {
+      "hash": "75076f1a9c1b53bfcb91f29bd02cfce9b0dc8490",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "home:vi": {
+      "hash": "546195527b43f8f676dd32cc2f9602b9b142c18e",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    },
+    "hub:en": {
+      "hash": "cd84154003f9eb58394c7af145ee74f73581fe90",
+      "date": "2026-12-13",
+      "published": "2026-12-13"
+    }
+  }
+}

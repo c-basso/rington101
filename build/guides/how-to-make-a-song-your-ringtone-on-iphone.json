@@ -1,0 +1,175 @@
+{
+  "title": "How to Make a Song Your Ringtone on iPhone (No Computer)",
+  "description": "Make any song your iPhone ringtone in about a minute: import the track, trim 30 seconds, boost the volume and set it. No iTunes, no computer. iOS 18.6+.",
+  "h1": "How to make a song your ringtone on iPhone",
+  "eyebrow": "Song → ringtone",
+  "nav_label": "Make a song your ringtone",
+  "card_title": "How to make a song your ringtone on iPhone",
+  "card_summary": "The full on-phone method: pick a track, trim the chorus, set it as your ringtone in under a minute.",
+  "priority": 1,
+  "published": "2026-09-16",
+  "intro_html": "You can make any song you own into an iPhone ringtone without a computer: import the track into a ringtone maker app, trim it to 30 seconds or less, export it and pick it in Settings → Sounds &amp; Haptics. Here is the exact tap-by-tap process using RingTon101, plus the two things that trip most people up — Apple Music tracks and the 30-second limit.",
+  "quick_answer_label": "Quick answer",
+  "quick_answer": "Open RingTon101 → pick the song → drag the handles to the part you want (max 30 s) → tap <strong>Ringtone → Download</strong> → in GarageBand tap <strong>Share → Ringtone → Export</strong> → choose <strong>Standard Ringtone</strong>. Total time: about a minute.",
+  "steps": {
+    "heading": "How to make a song your ringtone on iPhone",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Open RingTon101 and pick the song",
+        "text": "Tap the import button and choose <strong>Music</strong> to browse your on-device library, or <strong>Files</strong> if the MP3 is in iCloud Drive or Downloads. You can also long-press an audio file anywhere in iOS, tap Share and choose Ringtone Maker."
+      },
+      {
+        "name": "Find the best 30 seconds",
+        "text": "The waveform shows the whole track. Drag the yellow handles around the hook or chorus — iOS ringtones can't be longer than 30 seconds, and the trimmer won't let you exceed it. Tap play to preview; nudge the start so the tone begins on a beat."
+      },
+      {
+        "name": "Boost the volume (optional)",
+        "text": "If the track is quiet, slide <strong>Boost Volume</strong> up. Most songs are fine at 1–2×; old recordings and phone videos may need more. Add a short fade-out so the tone doesn't cut off abruptly."
+      },
+      {
+        "name": "Tap Ringtone → Download",
+        "text": "Choose the <strong>Ringtone</strong> format and tap <strong>Download</strong>. RingTon101 renders the clip in the AAC/M4R format iPhone needs and opens it in GarageBand."
+      },
+      {
+        "name": "Export from GarageBand",
+        "text": "In GarageBand tap <strong>Share → Ringtone</strong>, give it a name and tap <strong>Export</strong>. When asked <em>Use sound as</em>, pick <strong>Standard Ringtone</strong> (or Text Tone, or Assign to contact)."
+      },
+      {
+        "name": "Check Settings",
+        "text": "Go to <strong>Settings → Sounds &amp; Haptics → Ringtone</strong>. Your song is at the top of the list, above Apple's built-in tones. Tap it and you're done."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-you-need",
+      "heading": "What you need before you start",
+      "blocks": [
+        {
+          "ul": [
+            "An iPhone on iOS 18.6 or later (iOS 26 works too).",
+            "The song as a file you own: a track bought on iTunes, an MP3/M4A/WAV you downloaded or ripped, or a song someone AirDropped to you. It can live in the Music app, in Files, or in iCloud Drive.",
+            "<a href=\"/\">RingTon101 – MP3 Ringtone Maker</a> (free) and Apple's free GarageBand app, which iOS uses to install custom tones."
+          ]
+        },
+        {
+          "warn": {
+            "html": "Streaming tracks are DRM-protected, so no ringtone app can open them — you will see them greyed out or get an error. Use a purchased or downloaded copy of the song instead. More on this <a href=\"#apple-music\">below</a>.",
+            "title": "Apple Music and Spotify songs won't work."
+          }
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "heading": "Step by step: song to ringtone in about a minute",
+      "blocks": [
+        {
+          "steps": true
+        }
+      ]
+    },
+    {
+      "id": "thirty-seconds",
+      "heading": "Why only 30 seconds — and how to make it feel longer",
+      "blocks": [
+        {
+          "p": "iOS enforces a hard 30-second limit on ringtones (text tones are meant to be a few seconds). A call rarely rings longer than 25 seconds anyway, so the trick is choosing the right 30 seconds rather than fighting the limit."
+        },
+        {
+          "ul": [
+            "Start 1–2 seconds <em>before</em> the chorus so the first ring isn't silence.",
+            "Use a short fade-in (0.5 s) if the song starts mid-note.",
+            "For alarms, the 30-second clip loops automatically — pick a section that loops cleanly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apple-music",
+      "heading": "Can I use an Apple Music or Spotify song?",
+      "blocks": [
+        {
+          "p": "No — and any app that claims otherwise is either downloading a different copy of the song or won't work. Apple Music, Spotify, YouTube Music and Amazon Music tracks are encrypted (DRM). They cannot be trimmed or converted, even with an active subscription. Apple's own iOS 26 \"Use as Ringtone\" feature has the same restriction."
+        },
+        {
+          "p": "What works instead: buy the song on the iTunes Store (it becomes a DRM-free AAC file in your library), use an MP3 you already own, or use the audio from a video you have saved to Photos — see <a href=\"/guides/make-ringtone-from-video-iphone/\">how to make a ringtone from a video</a>."
+        }
+      ]
+    },
+    {
+      "id": "per-contact",
+      "heading": "Give one person their own ringtone",
+      "blocks": [
+        {
+          "p": "Custom ringtones are most useful when a specific person gets a specific song. Two ways to do it:"
+        },
+        {
+          "ul": [
+            "At the GarageBand export step choose <strong>Use sound as → Assign to contact</strong> and pick the person.",
+            "Or later: open <strong>Contacts</strong> → the person → <strong>Edit → Ringtone</strong> → pick your custom tone. The same screen has a <strong>Text Tone</strong> row for messages."
+          ]
+        },
+        {
+          "tip": {
+            "html": "Keep every tone as a project in RingTon101. If you decide the chorus works better than the intro, re-cut it in seconds instead of starting over.",
+            "title": "Tip:"
+          }
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "blocks": [
+        {
+          "h3": "The song is greyed out when I import"
+        },
+        {
+          "p": "It's a streamed (DRM) track or it's not downloaded to the phone. Download it first, or use a purchased/MP3 copy."
+        },
+        {
+          "h3": "The tone doesn't appear in Settings"
+        },
+        {
+          "p": "Make sure you finished the GarageBand <em>Export</em> step and that the clip was under 30 seconds. Tones over the limit are silently rejected."
+        },
+        {
+          "h3": "My ringtone is too quiet"
+        },
+        {
+          "p": "Re-open the project in RingTon101 and raise <strong>Boost Volume</strong>, then export again. Also check Settings → Sounds &amp; Haptics → Ringtone and Alert Volume."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long can an iPhone ringtone be?",
+      "answer": "Up to 30 seconds. Text and notification tones should be shorter — 2 to 10 seconds. RingTon101's trimmer stops you at the limit so the export never fails."
+    },
+    {
+      "question": "Do I need iTunes to make a song my ringtone?",
+      "answer": "No. Everything happens on the iPhone: importing, trimming, exporting through GarageBand and choosing the tone in Settings."
+    },
+    {
+      "question": "Is it free to make a song my ringtone?",
+      "answer": "Yes. RingTon101 is free to download and use; optional one-time purchases add unlimited exports and extra features. GarageBand is free from Apple."
+    },
+    {
+      "question": "Can I make a ringtone from a song in Apple Music?",
+      "answer": "Not from a streamed track — it's DRM-protected. Buy the song on iTunes, or use an MP3 you own or the audio from a saved video."
+    },
+    {
+      "question": "Will the ringtone survive an iOS update?",
+      "answer": "Yes. Custom tones installed through GarageBand are stored on the device like any other ringtone and remain after updates. Keep the project in RingTon101 in case you ever restore from a backup that predates it."
+    }
+  ],
+  "related": [
+    "mp3-ringtone-maker",
+    "make-ringtone-from-video-iphone",
+    "custom-ringtone-iphone-without-itunes",
+    "garageband-ringtone-maker"
+  ]
+}

@@ -21,6 +21,7 @@
     <meta property="og:image:width" content="{{meta.og_image_width}}" />
     <meta property="og:image:height" content="{{meta.og_image_height}}" />
     <meta property="og:logo" content="{{meta.og_logo}}" />
+    <meta property="og:logo" content="{{meta.og_logo}}" />
     <meta property="og:site_name" content="{{header.app_name}}" />
     <meta property="og:locale" content="{{meta.og_locale}}" />
 
@@ -30,6 +31,8 @@
     <meta name="twitter:description" content="{{meta.twitter_description|html_attr}}" />
     <meta name="twitter:url" content="{{meta.og_url}}" />
     <meta name="twitter:image" content="{{meta.twitter_image}}" />
+    <meta name="twitter:image:width" content="{{meta.twitter_image_width}}" />
+    <meta name="twitter:image:height" content="{{meta.twitter_image_height}}" />
     <meta name="twitter:image:width" content="{{meta.twitter_image_width}}" />
     <meta name="twitter:image:height" content="{{meta.twitter_image_height}}" />
     <meta name="twitter:site" content="{{meta.twitter_site}}" />
@@ -58,7 +61,7 @@
         <nav class="site-nav" aria-label="{{header.nav_aria|html_attr}}">
           <a href="/#how-it-works">{{header.nav.0.label}}</a>
           <a href="/#screenshots">{{header.nav.1.label}}</a>
-          <a href="{{guides.index_url}}" aria-current="true">{{header.nav.2.label}}</a>
+          <a href="{{guides.hub_url}}" aria-current="true">{{header.nav.2.label}}</a>
           <a href="/#faq">{{header.nav.3.label}}</a>
         </nav>
         <div class="nav-actions">
@@ -71,7 +74,7 @@
             <nav class="nav-menu-panel" aria-label="{{header.nav_aria|html_attr}}">
               <a href="/#how-it-works">{{header.nav.0.label}}</a>
               <a href="/#screenshots">{{header.nav.1.label}}</a>
-              <a href="{{guides.index_url}}" aria-current="true">{{header.nav.2.label}}</a>
+              <a href="{{guides.hub_url}}" aria-current="true">{{header.nav.2.label}}</a>
               <a href="/#faq">{{header.nav.3.label}}</a>
             </nav>
           </details>
@@ -95,21 +98,21 @@
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <ol>
           <li><a href="/">{{seo.breadcrumb_home}}</a></li>
-          <li aria-current="page">{{guide_ui.breadcrumb_guides}}</li>
+          <li aria-current="page">{{guides.labels.guides}}</li>
         </ol>
       </nav>
       <header class="guides-index-header">
-        <p class="eyebrow">{{guides.eyebrow}} · {{guides_index.count}} {{guides_index.count_suffix}}</p>
-        <h1>{{guides_index.h1}}</h1>
-        <p class="lead">{{guides_index.lead}}</p>
+        <p class="eyebrow">{{guides.eyebrow}} · {{guides.count}} {{guides.hub.count_suffix}}</p>
+        <h1>{{guides.hub.h1}}</h1>
+        <p class="lead">{{guides.hub.lead}}</p>
       </header>
       <div class="guide-grid">
-        {{#each guides.items as |g|}}<a class="guide-card" href="{{g.href}}">
-          <span class="guide-num">{{g.num}}</span>
+        {{#each guides.items as |g|}}<a class="guide-card" href="{{g.url}}">
+          <span class="guide-num">{{g_index|pad2}}</span>
           <span class="guide-main">
             <span class="guide-eyebrow">{{g.eyebrow}}</span>
             <h2 class="guide-title">{{g.title}}</h2>
-            <span class="guide-dek">{{g.dek}}</span>
+            <span class="guide-dek">{{g.summary}}</span>
           </span>
           <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
           <span class="visually-hidden">{{guides.read_label}}</span>
@@ -120,12 +123,12 @@
         <div class="final-cta">
           <div class="final-copy">
             <img class="final-icon" src="/img/icon-180.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
-            <h2 id="guides-index-cta-title">{{guide_cta.title_html|unsafe_html}}</h2>
-            <p class="dek">{{guide_cta.text}}</p>
+            <h2 id="guides-index-cta-title">{{guide_ui.cta.title_html}}</h2>
+            <p class="dek">{{guide_ui.cta.text}}</p>
             <div class="final-actions">
-              <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{guide_cta.aria|html_attr}}">
+              <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{guide_ui.cta.aria|html_attr}}">
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-                <span>{{guide_cta.button}}</span>
+                <span>{{guide_ui.cta.button}}</span>
               </a>
               <div class="final-qr">
                 <img src="/img/qr-app-store.svg" alt="{{final.qr_alt|html_attr}}" width="88" height="88" loading="lazy" decoding="async" />
@@ -171,8 +174,8 @@
           <nav class="footer-col" aria-label="{{footer.col_guides|html_attr}}">
             <p class="footer-heading">{{footer.col_guides}}</p>
             <ul>
-              {{#each footer.guide_links as |fg|}}<li><a href="{{fg.href}}">{{fg.label}}</a></li>
-              {{/each}}<li><a class="footer-more" href="{{guides.index_url}}">{{footer.all_guides_link}}</a></li>
+              {{#each footer.guides as |fg|}}<li><a href="{{fg.url}}">{{fg.label}}</a></li>
+              {{/each}}<li><a class="footer-more" href="{{guides.hub_url}}">{{footer.all_guides_link}}</a></li>
             </ul>
           </nav>
           <nav class="footer-col" aria-label="{{footer.col_legal|html_attr}}">
@@ -185,7 +188,7 @@
         </div>
         <nav class="footer-langs" aria-label="{{footer.languages_label|html_attr}}">
           <ul>
-            {{#each footer.languages as |fl|}}<li><a href="{{fl.url}}" hreflang="{{fl.hreflang}}" lang="{{fl.hreflang}}"{{fl.current_attr|unsafe_html}}>{{fl.name}}</a></li>
+            {{#each meta.site_languages as |fl|}}<li><a href="{{fl.url}}" hreflang="{{fl.hreflang}}" lang="{{fl.hreflang}}">{{fl.name}}</a></li>
             {{/each}}
           </ul>
         </nav>
@@ -197,16 +200,19 @@
     </footer>
 
     <script type="application/ld+json">
-      {{guides_index_structured.collection|json}}
+      {{seo.structured_data.collection|json}}
     </script>
     <script type="application/ld+json">
-      {{guides_index_structured.breadcrumb_list|json}}
+      {{seo.structured_data.item_list|json}}
+    </script>
+    <script type="application/ld+json">
+      {{seo.structured_data.breadcrumb_list|json}}
     </script>
     <script type="application/ld+json">
       {{seo.structured_data.software_application|json}}
     </script>
 
-{{meta.yandex_metrika_snippet}}
+{{> yandex-metrika}}
 
   </body>
 </html>

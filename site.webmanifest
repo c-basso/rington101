@@ -1,5 +1,5 @@
 {
-  "name": "iPhone Ringtone Maker – Make Any Song or Video a Ringtone",
+  "name": "RingTon101",
   "short_name": "RingTon101",
   "description": "Free iPhone ringtone maker: trim any song, video or voice memo into a custom ringtone, text tone or alarm in a minute. No computer, no iTunes. iOS 18.6+.",
   "start_url": "/",
@@ -19,6 +19,13 @@
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/id6742054029",
+      "id": "6742054029"
     }
   ]
 }

@@ -77,26 +77,6 @@
     "how_dek": "Eenvoudige stappen om je perfecte iPhone-ringtone te maken met deze gratis app.",
     "how_cards": [
       {
-        "title": "Stap 1: Download de app",
-        "text": "Download RingTon101 - de beste ringtone maker voor iPhone. Deze gratis app is beschikbaar in de App Store."
-      },
-      {
-        "title": "Stap 2: Kies je bron",
-        "text": "Als mp3 ringtone maker laat RingTon101 je muziek importeren uit je iPhone-bibliotheek of audio uit video's halen. Je kunt ook de ingebouwde gratis tonenbibliotheek gebruiken."
-      },
-      {
-        "title": "Stap 3: Knippen en bewerken",
-        "text": "Gebruik de ringtone maker om je favoriete fragment te knippen. Met deze mp3 knipper + ringtone maker kies je precies het deel dat je wilt."
-      },
-      {
-        "title": "Stap 4: Verbeter het geluid",
-        "text": "Pas geluidsverbeteringen toe voor meer helderheid en volume. Onze app bevat experimentele tools om je tonen op te laten vallen."
-      },
-      {
-        "title": "Stap 5: Exporteer en stel in",
-        "text": "Exporteer je aangepaste ringtone en stel hem direct in op je iPhone. Dit proces verloopt soepel en zonder computer."
-      },
-      {
         "title": "Werkt offline",
         "text": "In tegenstelling tot andere apps werkt RingTon101 volledig offline. Maak overal en altijd tonen."
       }
@@ -112,64 +92,36 @@
       "<strong>Direct resultaat:</strong> Maak en stel ringtones in seconden in, niet minuten. Snel en efficiënt."
     ],
     "faq_title": "Veelgestelde vragen",
-    "faq_cards": [
-      {
-        "q": "Is RingTon101 een gratis ringtone maker?",
-        "a": "Ja! Dit is een gratis ringtone maker voor iPhone. Je kunt de app gratis downloaden en gebruiken. Optionele in-app aankopen ontgrendelen onbeperkte creaties."
-      },
-      {
-        "q": "Is dit de beste ringtone maker voor iPhone?",
-        "a": "RingTon101 behoort tot de beste ringtone maker apps. De app is eenvoudig, werkt offline en stelt tonen direct op je iPhone in zonder computer."
-      },
-      {
-        "q": "Kan ik dit gebruiken als mp3 ringtone maker?",
-        "a": "Zeker! RingTon101 werkt als mp3 ringtone maker, ondersteunt MP3-bestanden en andere gangbare formaten. Het is ook een mp3 knipper en ringtone maker in één."
-      },
-      {
-        "q": "Welke iPhones worden ondersteund?",
-        "a": "Deze ringtone maker voor iPhone ondersteunt iOS 16.7 of later. Werkt op alle moderne iPhone-modellen."
-      },
-      {
-        "q": "Heb ik andere software nodig?",
-        "a": "Nee! RingTon101 is een zelfstandige ringtone maker app. Geen extra software of complexe setup nodig."
-      },
-      {
-        "q": "Talen",
-        "a": "Engels, Russisch, Spaans, Italiaans, Duits, Portugees, Oekraïens en Frans."
-      }
-    ],
     "final_title": "Klaar om je eigen ringtone te maken?",
     "final_dek": "Download vandaag de beste ringtone maker voor iPhone. Deze gratis app staat klaar - geen account en geen creditcard nodig.",
     "final_cta": "Ringtone maker downloaden - Gratis",
     "final_cta_aria": "Download gratis ringtone maker app",
     "final_note": "Beschikbaar in de App Store • iOS 16.7+ • Werkt offline • Geen extra software nodig"
   },
-  "how_it_works": {
-    "steps": [
+  "steps": {
+    "heading": "Hoe gebruik je ringtone maker",
+    "intro": "Leer hoe je met deze gratis ringtone maker app aangepaste iPhone-ringtones maakt. Stapsgewijze gids voor de beste ringtone maker voor iPhone.",
+    "total_time": "PT5M",
+    "items": [
       {
-        "title": "Download de app",
-        "description": "Download RingTon101 - de beste ringtone maker voor iPhone. Deze gratis app is beschikbaar in de App Store.",
-        "url": "https://rington101.com/nl/#how-to-use"
+        "name": "Stap 1: Download de app",
+        "text": "Download RingTon101 - de beste ringtone maker voor iPhone. Deze gratis app is beschikbaar in de App Store."
       },
       {
-        "title": "Kies je bron",
-        "description": "Importeer muziek uit je iPhone-bibliotheek of extraheer audio uit video's. Je kunt ook de ingebouwde gratis tonenbibliotheek gebruiken.",
-        "url": "https://rington101.com/nl/#how-to-use"
+        "name": "Stap 2: Kies je bron",
+        "text": "Als mp3 ringtone maker laat RingTon101 je muziek importeren uit je iPhone-bibliotheek of audio uit video's halen. Je kunt ook de ingebouwde gratis tonenbibliotheek gebruiken."
       },
       {
-        "title": "Knippen en bewerken",
-        "description": "Gebruik de ringtone maker om je favoriete segment te knippen. Kies exact het deel dat je wilt.",
-        "url": "https://rington101.com/nl/#how-to-use"
+        "name": "Stap 3: Knippen en bewerken",
+        "text": "Gebruik de ringtone maker om je favoriete fragment te knippen. Met deze mp3 knipper + ringtone maker kies je precies het deel dat je wilt."
       },
       {
-        "title": "Verbeter het geluid",
-        "description": "Pas geluidsverbeteringen toe voor meer helderheid en volume met experimentele tools.",
-        "url": "https://rington101.com/nl/#how-to-use"
+        "name": "Stap 4: Verbeter het geluid",
+        "text": "Pas geluidsverbeteringen toe voor meer helderheid en volume. Onze app bevat experimentele tools om je tonen op te laten vallen."
       },
       {
-        "title": "Exporteer en stel in",
-        "description": "Exporteer je aangepaste ringtone en stel hem direct op je iPhone in. Geen computer nodig.",
-        "url": "https://rington101.com/nl/#how-to-use"
+        "name": "Stap 5: Exporteer en stel in",
+        "text": "Exporteer je aangepaste ringtone en stel hem direct in op je iPhone. Dit proces verloopt soepel en zonder computer."
       }
     ]
   },
@@ -234,9 +186,8 @@
     "faq_section_dek": "Korte antwoorden die aansluiten op hoe mensen spraakassistenten vragen over ringtone makers."
   },
   "footer": {
-    "line_simple": "© {year} c-basso. Alle rechten voorbehouden.",
     "nav_aria": "Footer-navigatie",
-    "copyright": "© {year} c-basso · RingTon101",
+    "copyright": "© {year} c-basso. Alle rechten voorbehouden.",
     "last_updated_label": "Pagina voor het laatst bijgewerkt:",
     "privacy_link": "Privacybeleid",
     "terms_link": "Gebruiksvoorwaarden",
@@ -246,28 +197,28 @@
     "breadcrumb_home": "Home",
     "faq": [
       {
-        "question": "Hoe maak ik een ringtone op iPhone?",
-        "answer": "Open RingTon101, kies een nummer of video, knip het gewenste fragment en exporteer het. Stel het daarna in als ringtone via de stappen op het scherm."
-      },
-      {
-        "question": "Kan ik audio uit video halen?",
-        "answer": "Ja. Importeer een video en RingTon101 haalt direct de audio eruit zodat je er een ringtone of melding van kunt maken."
-      },
-      {
-        "question": "Werkt het offline?",
-        "answer": "Ja. De meeste bewerkingsfuncties werken volledig offline, zodat je overal tonen kunt maken."
-      },
-      {
         "question": "Is RingTon101 een gratis ringtone maker?",
         "answer": "Ja! Dit is een gratis ringtone maker voor iPhone. Je kunt de app gratis downloaden en gebruiken. Optionele in-app aankopen ontgrendelen onbeperkte creaties."
       },
       {
         "question": "Is dit de beste ringtone maker voor iPhone?",
-        "answer": "RingTon101 behoort tot de beste ringtone maker apps. Werkt offline en stelt tonen direct op je iPhone in zonder computer."
+        "answer": "RingTon101 behoort tot de beste ringtone maker apps. De app is eenvoudig, werkt offline en stelt tonen direct op je iPhone in zonder computer."
       },
       {
         "question": "Kan ik dit gebruiken als mp3 ringtone maker?",
-        "answer": "Zeker! RingTon101 werkt als mp3 ringtone maker met ondersteuning voor MP3 en andere gangbare formaten. Ook een mp3 knipper en ringtone maker in één app."
+        "answer": "Zeker! RingTon101 werkt als mp3 ringtone maker, ondersteunt MP3-bestanden en andere gangbare formaten. Het is ook een mp3 knipper en ringtone maker in één."
+      },
+      {
+        "question": "Welke iPhones worden ondersteund?",
+        "answer": "Deze ringtone maker voor iPhone ondersteunt iOS 16.7 of later. Werkt op alle moderne iPhone-modellen."
+      },
+      {
+        "question": "Heb ik andere software nodig?",
+        "answer": "Nee! RingTon101 is een zelfstandige ringtone maker app. Geen extra software of complexe setup nodig."
+      },
+      {
+        "question": "Talen",
+        "answer": "Engels, Russisch, Spaans, Italiaans, Duits, Portugees, Oekraïens en Frans."
       }
     ],
     "structured_data": {
@@ -278,19 +229,12 @@
         "description": "Gratis ringtone maker app voor iPhone. De beste ringtone maker voor iPhone om gepersonaliseerde ringtones te maken, MP3 te knippen, te downloaden en direct in te stellen. Werkt offline.",
         "softwareVersion": "1.0"
       },
-      "organization": {},
       "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
         "name": "RingTon101",
         "alternateName": "Ringtone Maker - RingTon101",
         "description": "Gratis ringtone maker app voor iPhone. De beste ringtone maker voor iPhone om gepersonaliseerde ringtones te maken, MP3 te knippen, te downloaden en direct in te stellen."
-      },
-      "howto": {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "Hoe gebruik je ringtone maker",
-        "description": "Leer hoe je met deze gratis ringtone maker app aangepaste iPhone-ringtones maakt. Stapsgewijze gids voor de beste ringtone maker voor iPhone.",
-        "step": [],
-        "totalTime": "PT5M"
       }
     }
   }

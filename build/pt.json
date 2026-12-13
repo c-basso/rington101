@@ -77,26 +77,6 @@
     "how_dek": "Passos simples para criar o toque perfeito no iPhone com esta app gratuita.",
     "how_cards": [
       {
-        "title": "Passo 1: Baixe o app",
-        "text": "Baixe o RingTon101 - o melhor criador de toques para iPhone. Este app gratuito esta disponivel na App Store."
-      },
-      {
-        "title": "Passo 2: Escolha a fonte",
-        "text": "Como criador de toques MP3, o RingTon101 permite importar musicas da biblioteca do iPhone ou extrair audio de videos. Voce tambem pode usar a biblioteca gratuita integrada."
-      },
-      {
-        "title": "Passo 3: Corte e edite",
-        "text": "Use o criador de toques para cortar seu trecho favorito. Este combo de cortador MP3 e criador de toques permite escolher exatamente a parte que voce quer."
-      },
-      {
-        "title": "Passo 4: Melhore o som",
-        "text": "Aplique melhorias de som para aumentar clareza e volume. Nosso app inclui ferramentas experimentais para destacar seus toques."
-      },
-      {
-        "title": "Passo 5: Exporte e defina",
-        "text": "Exporte seu toque personalizado e defina direto no iPhone. Todo o processo e simples e sem computador."
-      },
-      {
         "title": "Funciona offline",
         "text": "Diferente de outros apps de toques, o RingTon101 funciona totalmente offline. Crie toques em qualquer lugar, a qualquer hora."
       }
@@ -112,64 +92,36 @@
       "<strong>Resultado imediato:</strong> Crie e defina toques em segundos, nao em minutos. Rapidez e eficiencia no iPhone."
     ],
     "faq_title": "Perguntas frequentes",
-    "faq_cards": [
-      {
-        "q": "O RingTon101 e um criador de toques gratuito?",
-        "a": "Sim! Este e um criador de toques gratuito para iPhone. Voce pode baixar e usar sem custo. Compras opcionais no app liberam criacao ilimitada."
-      },
-      {
-        "q": "Este e o melhor criador de toques para iPhone?",
-        "a": "O RingTon101 esta entre os melhores apps de criador de toques. E facil de usar, funciona offline e define toques direto no iPhone sem computador."
-      },
-      {
-        "q": "Posso usar como criador de toques MP3?",
-        "a": "Com certeza! O RingTon101 funciona como criador de toques MP3, com suporte a arquivos MP3 e outros formatos comuns. Tambem funciona como cortador MP3 e criador de toques em um so app."
-      },
-      {
-        "q": "Quais iPhones sao suportados?",
-        "a": "Este criador de toques para iPhone suporta iOS 16.7 ou superior. Funciona em todos os modelos modernos de iPhone."
-      },
-      {
-        "q": "Preciso de outro software?",
-        "a": "Nao! O RingTon101 e um app dedicado para criar toques e funciona sozinho. Sem software adicional nem configuracao complexa."
-      },
-      {
-        "q": "Idiomas",
-        "a": "Ingles, russo, espanhol, italiano, alemao, portugues, ucraniano e frances."
-      }
-    ],
     "final_title": "Pronto para criar seu toque personalizado?",
     "final_dek": "Baixe hoje o melhor criador de toques para iPhone. Este app gratuito esta pronto para baixar - sem cadastro e sem cartao.",
     "final_cta": "Descarregar criador de toques - Grátis",
     "final_cta_aria": "Descarregar app gratuito de criador de toques",
     "final_note": "Disponivel na App Store • iOS 16.7+ • Funciona offline • Sem software adicional"
   },
-  "how_it_works": {
-    "steps": [
+  "steps": {
+    "heading": "Como usar o criador de toques",
+    "intro": "Aprenda a usar este app gratuito para criar toques personalizados no iPhone. Guia passo a passo do melhor criador de toques para iPhone.",
+    "total_time": "PT5M",
+    "items": [
       {
-        "title": "Baixe o app",
-        "description": "Baixe o RingTon101 - o melhor criador de toques para iPhone. Este app gratuito esta disponivel na App Store.",
-        "url": "https://rington101.com/pt/#how-to-use"
+        "name": "Passo 1: Baixe o app",
+        "text": "Baixe o RingTon101 - o melhor criador de toques para iPhone. Este app gratuito esta disponivel na App Store."
       },
       {
-        "title": "Escolha a fonte",
-        "description": "Importe musicas da biblioteca do iPhone ou extraia audio de videos. Voce tambem pode usar a biblioteca gratuita integrada.",
-        "url": "https://rington101.com/pt/#how-to-use"
+        "name": "Passo 2: Escolha a fonte",
+        "text": "Como criador de toques MP3, o RingTon101 permite importar musicas da biblioteca do iPhone ou extrair audio de videos. Voce tambem pode usar a biblioteca gratuita integrada."
       },
       {
-        "title": "Corte e edite",
-        "description": "Use o criador para cortar seu trecho favorito e selecionar exatamente a parte que voce quer.",
-        "url": "https://rington101.com/pt/#how-to-use"
+        "name": "Passo 3: Corte e edite",
+        "text": "Use o criador de toques para cortar seu trecho favorito. Este combo de cortador MP3 e criador de toques permite escolher exatamente a parte que voce quer."
       },
       {
-        "title": "Melhore o som",
-        "description": "Aplique melhorias para aumentar clareza e volume com ferramentas experimentais.",
-        "url": "https://rington101.com/pt/#how-to-use"
+        "name": "Passo 4: Melhore o som",
+        "text": "Aplique melhorias de som para aumentar clareza e volume. Nosso app inclui ferramentas experimentais para destacar seus toques."
       },
       {
-        "title": "Exporte e defina",
-        "description": "Exporte seu toque personalizado e defina direto no iPhone. Sem computador.",
-        "url": "https://rington101.com/pt/#how-to-use"
+        "name": "Passo 5: Exporte e defina",
+        "text": "Exporte seu toque personalizado e defina direto no iPhone. Todo o processo e simples e sem computador."
       }
     ]
   },
@@ -234,9 +186,8 @@
     "faq_section_dek": "Respostas curtas alinhadas com a forma como as pessoas perguntam a assistentes de voz sobre criadores de toques."
   },
   "footer": {
-    "line_simple": "© {year} c-basso. Todos os direitos reservados.",
     "nav_aria": "Navegação de rodapé",
-    "copyright": "© {year} c-basso · RingTon101",
+    "copyright": "© {year} c-basso. Todos os direitos reservados.",
     "last_updated_label": "Página atualizada em:",
     "privacy_link": "Política de Privacidade",
     "terms_link": "Termos de Uso",
@@ -246,28 +197,28 @@
     "breadcrumb_home": "Início",
     "faq": [
       {
-        "question": "Como faco um toque no iPhone?",
-        "answer": "Abra o RingTon101, escolha uma musica ou video, corte o trecho desejado e depois exporte e defina como toque seguindo as etapas na tela."
-      },
-      {
-        "question": "Posso extrair audio de video?",
-        "answer": "Sim. Importe qualquer video e o RingTon101 extrai o audio na hora para voce transformar em toque ou alerta."
-      },
-      {
-        "question": "Funciona offline?",
-        "answer": "Sim. A maioria dos recursos de edicao funciona totalmente offline, para voce criar sons em qualquer lugar."
-      },
-      {
         "question": "O RingTon101 e um criador de toques gratuito?",
         "answer": "Sim! Este e um criador de toques gratuito para iPhone. Voce pode baixar e usar sem custo. Compras opcionais no app liberam criacao ilimitada."
       },
       {
         "question": "Este e o melhor criador de toques para iPhone?",
-        "answer": "O RingTon101 esta entre os melhores apps de criador de toques. Funciona offline e define toques direto no iPhone sem computador."
+        "answer": "O RingTon101 esta entre os melhores apps de criador de toques. E facil de usar, funciona offline e define toques direto no iPhone sem computador."
       },
       {
         "question": "Posso usar como criador de toques MP3?",
         "answer": "Com certeza! O RingTon101 funciona como criador de toques MP3, com suporte a arquivos MP3 e outros formatos comuns. Tambem funciona como cortador MP3 e criador de toques em um so app."
+      },
+      {
+        "question": "Quais iPhones sao suportados?",
+        "answer": "Este criador de toques para iPhone suporta iOS 16.7 ou superior. Funciona em todos os modelos modernos de iPhone."
+      },
+      {
+        "question": "Preciso de outro software?",
+        "answer": "Nao! O RingTon101 e um app dedicado para criar toques e funciona sozinho. Sem software adicional nem configuracao complexa."
+      },
+      {
+        "question": "Idiomas",
+        "answer": "Ingles, russo, espanhol, italiano, alemao, portugues, ucraniano e frances."
       }
     ],
     "structured_data": {
@@ -278,19 +229,12 @@
         "description": "Aplicativo gratuito para criar toques no iPhone. O melhor criador de toques para iPhone: crie toques personalizados, corte MP3, baixe e defina sons na hora. Funciona offline.",
         "softwareVersion": "1.0"
       },
-      "organization": {},
       "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
         "name": "RingTon101",
         "alternateName": "Criador de Toques - RingTon101",
         "description": "Aplicativo gratuito para criar toques no iPhone. O melhor criador de toques para iPhone para criar toques personalizados, cortar MP3, baixar e definir sons na hora."
-      },
-      "howto": {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "Como usar o criador de toques",
-        "description": "Aprenda a usar este app gratuito para criar toques personalizados no iPhone. Guia passo a passo do melhor criador de toques para iPhone.",
-        "step": [],
-        "totalTime": "PT5M"
       }
     }
   }

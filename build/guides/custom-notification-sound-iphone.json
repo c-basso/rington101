@@ -1,0 +1,189 @@
+{
+  "title": "Custom Notification Sound on iPhone: Any Song as Text Tone",
+  "description": "Set a custom text or notification tone on iPhone from any song, video or recording: trim a 2–10 second clip in RingTon101 and export it as a Text Tone.",
+  "h1": "How to set a custom notification sound on iPhone",
+  "eyebrow": "Text tones",
+  "nav_label": "Custom notification sound",
+  "card_title": "Custom notification sound on iPhone",
+  "card_summary": "Make a 2–10 second clip from any audio, export it as a Text Tone, and use it for Messages, a contact, or the apps that allow it.",
+  "priority": 5,
+  "published": "2026-09-16",
+  "intro_html": "iPhone lets you use custom tones for calls, texts and many alerts, but there's no built-in way to make one from your own audio. The fix is to create a short clip — 2 to 10 seconds is ideal — with RingTon101, export it as a <em>Text Tone</em> through GarageBand, and then choose it in Settings → Sounds &amp; Haptics. Below: the steps, which iOS alerts can use custom sounds, and how to handle third-party apps like WhatsApp.",
+  "quick_answer_label": "Quick answer",
+  "quick_answer": "Make a 2–10 s clip in RingTon101 → <strong>Ringtone → Download</strong> → in GarageBand <strong>Share → Ringtone → Export</strong> → <em>Use sound as</em> → <strong>Standard Text Tone</strong>. It now appears in Settings → Sounds &amp; Haptics → Text Tone and under every alert type that lists tones.",
+  "steps": {
+    "heading": "How to set a custom notification sound on iPhone",
+    "total_time": "PT3M",
+    "items": [
+      {
+        "name": "Pick the sound",
+        "text": "Open RingTon101 and import a song, a video from Photos, a voice memo, or something from the built-in sound library. Short, punchy sounds work best: a drum hit, a two-word catchphrase, the first bar of a chorus."
+      },
+      {
+        "name": "Trim it short",
+        "text": "Drag the handles to a 2–10 second clip. Notification sounds longer than that talk over the next alert and get annoying fast. Preview it a few times — you'll hear this a lot."
+      },
+      {
+        "name": "Boost and fade",
+        "text": "Raise <strong>Boost Volume</strong> so it's clearly audible from a pocket, and add a quick fade-out so it doesn't end with a click."
+      },
+      {
+        "name": "Export as Text Tone",
+        "text": "Tap <strong>Ringtone → Download</strong>. In GarageBand tap <strong>Share → Ringtone → Export</strong>, then choose <strong>Use sound as → Standard Text Tone</strong>. (Choosing Standard Ringtone instead is fine too — the tone still appears in the Text Tone list.)"
+      },
+      {
+        "name": "Assign it",
+        "text": "Go to <strong>Settings → Sounds &amp; Haptics → Text Tone</strong> and pick it. For one person only: Contacts → the person → Edit → Text Tone."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "which-alerts",
+      "heading": "Which iPhone alerts can use a custom sound",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Alert",
+              "Custom tone allowed?",
+              "Where to set it"
+            ],
+            "rows": [
+              {
+                "th": "Text / iMessage",
+                "td": [
+                  "Yes",
+                  "Settings → Sounds &amp; Haptics → Text Tone, or per contact"
+                ]
+              },
+              {
+                "th": "Ringtone (calls, FaceTime)",
+                "td": [
+                  "Yes",
+                  "Settings → Sounds &amp; Haptics → Ringtone"
+                ]
+              },
+              {
+                "th": "New Voicemail, New Mail, Sent Mail, Calendar, Reminders, AirDrop",
+                "td": [
+                  "Yes",
+                  "Settings → Sounds &amp; Haptics → each row"
+                ]
+              },
+              {
+                "th": "Alarm",
+                "td": [
+                  "Yes (ringtones list)",
+                  "Clock → Alarm → Sound"
+                ]
+              },
+              {
+                "th": "Third-party apps (WhatsApp, Telegram, Slack…)",
+                "td": [
+                  "Depends on the app",
+                  "Inside the app's notification settings; some list your custom tones, some use their own"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "p": "Custom tones you install show up in <em>every</em> tone list above, so you only need to create the clip once."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "heading": "Step by step: make and set a custom text tone",
+      "blocks": [
+        {
+          "steps": true
+        }
+      ]
+    },
+    {
+      "id": "per-app",
+      "heading": "Custom notification sounds for specific apps",
+      "blocks": [
+        {
+          "p": "iOS doesn't let you choose a system-wide sound per app, but many apps have their own setting:"
+        },
+        {
+          "ul": [
+            "<strong>WhatsApp:</strong> Settings → Notifications → Message Notifications → Sounds. It lists Apple's built-in tones and, on recent versions, custom ringtones you've installed.",
+            "<strong>Telegram:</strong> Settings → Notifications and Sounds → Message Notifications → Sound → <em>Upload sound</em> — you can upload the trimmed clip directly (export it with the Song format from RingTon101 and save to Files).",
+            "<strong>Mail, Calendar, Reminders, Voicemail:</strong> use the rows under Settings → Sounds &amp; Haptics — all of them list your custom tones.",
+            "<strong>Apps without a sound picker</strong> (most banking, social and news apps) use their own bundled sound; there's no way to change it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "heading": "Ideas for custom notification sounds",
+      "blocks": [
+        {
+          "ul": [
+            "The one-second stab from your favorite song's intro.",
+            "A family member saying your name (record it in Voice Memos — see the <a href=\"/guides/voice-memo-ringtone-iphone/\">voice memo guide</a>).",
+            "A game or movie sound effect from a clip you saved.",
+            "Different tones for work and personal contacts so you know without looking."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "blocks": [
+        {
+          "h3": "The tone plays for calls but not texts"
+        },
+        {
+          "p": "Assign it under Settings → Sounds &amp; Haptics → Text Tone as well; the ringtone and text tone are separate settings."
+        },
+        {
+          "h3": "The custom tone doesn't appear in WhatsApp"
+        },
+        {
+          "p": "Update WhatsApp; older versions only show Apple's tones. Restarting the app after installing a new tone also helps."
+        },
+        {
+          "h3": "It's too quiet when the phone is in my pocket"
+        },
+        {
+          "p": "Re-export with a higher Boost Volume and check Settings → Sounds &amp; Haptics → Ringtone and Alert Volume."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I use a custom sound for notifications on iPhone?",
+      "answer": "Yes. Install a short custom tone (through RingTon101 + GarageBand) and choose it under Settings → Sounds & Haptics → Text Tone, or under any other alert row."
+    },
+    {
+      "question": "How long should a notification sound be?",
+      "answer": "2 to 10 seconds. Anything longer overlaps the next alert."
+    },
+    {
+      "question": "Can I set a custom notification sound for one contact?",
+      "answer": "Yes. Contacts → the person → Edit → Text Tone (and Ringtone) → pick your custom tone."
+    },
+    {
+      "question": "Can I set a custom sound for WhatsApp or Telegram?",
+      "answer": "WhatsApp lists installed custom tones in its notification settings on recent versions; Telegram lets you upload a clip directly."
+    },
+    {
+      "question": "Do I need a computer?",
+      "answer": "No. Creating the clip, exporting it and assigning it all happen on the iPhone."
+    }
+  ],
+  "related": [
+    "voice-memo-ringtone-iphone",
+    "custom-alarm-sound-iphone",
+    "how-to-make-a-song-your-ringtone-on-iphone",
+    "make-ringtone-from-video-iphone"
+  ]
+}

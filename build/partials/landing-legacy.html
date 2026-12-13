@@ -166,6 +166,12 @@
         <h2>{{landing.how_title}}</h2>
         <p class="muted">{{landing.how_dek}}</p>
         <div class="grid">
+          {{#each steps.items as |step|}}
+          <div class="card" id="step-{{step_index}}">
+            <h3>{{step.name}}</h3>
+            <p>{{step.text}}</p>
+          </div>
+          {{/each}}
           {{#each landing.how_cards as |card|}}
           <div class="card">
             <h3>{{card.title}}</h3>
@@ -180,7 +186,7 @@
         <p class="muted">{{landing.why_dek}}</p>
         <ul class="list">
           {{#each landing.why_items as |item|}}
-          <li>{{item|unsafe_html}}</li>
+          <li>{{item}}</li>
           {{/each}}
         </ul>
       </section>
@@ -189,8 +195,8 @@
         <h2>{{geo.faq_section_title}}</h2>
         <p class="muted">{{geo.faq_section_dek}}</p>
         <div class="grid">
-          {{#each landing.faq_cards as |card|}}
-          <div class="card"><h3>{{card.q}}</h3><p>{{card.a}}</p></div>
+          {{#each seo.faq as |card|}}
+          <div class="card"><h3>{{card.question}}</h3><p>{{card.answer}}</p></div>
           {{/each}}
         </div>
       </section>
@@ -212,7 +218,7 @@
     </main>
 
     <footer class="container footer" role="contentinfo">
-      <div>{{footer.line_simple}}</div>
+      <div>{{footer.copyright}}</div>
       <div>{{footer.last_updated_label}} <time datetime="{{footer.last_updated_iso}}">{{footer.last_updated_iso}}</time></div>
       <nav aria-label="{{footer.nav_aria}}">
         <div>
@@ -248,7 +254,7 @@
       {{seo.structured_data.breadcrumb_list|json}}
     </script>
 
-{{meta.yandex_metrika_snippet}}
+{{> yandex-metrika}}
 
   </body>
 </html>

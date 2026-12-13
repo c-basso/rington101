@@ -77,26 +77,6 @@
     "how_dek": "Bu ucretsiz uygulamayla iPhone icin mukemmel zil sesi olusturmanin basit adimlari.",
     "how_cards": [
       {
-        "title": "Adim 1: Uygulamayi indir",
-        "text": "RingTon101'i indirin - iPhone icin en iyi zil sesi yapici. Bu ucretsiz uygulama App Store'da mevcut."
-      },
-      {
-        "title": "Adim 2: Kaynagini sec",
-        "text": "MP3 zil sesi yapici olarak RingTon101, iPhone kutuphanesinden muzigi ice aktarmaniza veya videolardan ses cikarmaniza olanak tanir. Ayrica yerlesik ucretsiz ton kutuphanesini kullanabilirsiniz."
-      },
-      {
-        "title": "Adim 3: Kes ve duzenle",
-        "text": "Sevdiginiz bolumu kesmek icin zil sesi yapiciyi kullanin. Bu MP3 kesici + zil sesi yapici kombinasyonu, tam istediginiz kismi secmenizi saglar."
-      },
-      {
-        "title": "Adim 4: Sesi iyilestir",
-        "text": "Netlik ve ses seviyesini artirmak icin ses iyilestirmeleri uygulayin. Uygulamamiz tonlarinizi one cikarmak icin deneysel araclar icerir."
-      },
-      {
-        "title": "Adim 5: Disa aktar ve ayarla",
-        "text": "Ozel zil sesinizi disa aktarip dogrudan iPhone'unuzda ayarlayin. Tum surec sorunsuzdur ve bilgisayar gerektirmez."
-      },
-      {
         "title": "Cevrimdisi calisir",
         "text": "Diger zil sesi uygulamalarindan farkli olarak RingTon101 tamamen cevrimdisi calisir. Her yerde, her zaman ton olusturun."
       }
@@ -112,64 +92,36 @@
       "<strong>Aninda sonuc:</strong> Dakikalar degil saniyeler icinde olusturun ve ayarlayin. Hiz ve verimlilikte en ust seviye."
     ],
     "faq_title": "Sıkça sorulan sorular",
-    "faq_cards": [
-      {
-        "q": "RingTon101 ucretsiz bir zil sesi yapici mi?",
-        "a": "Evet! Bu, iPhone icin ucretsiz bir zil sesi yapici uygulamadir. Ucretsiz indirip kullanabilirsiniz. Istege bagli uygulama ici satin almalar sinirsiz olusturmayi acar."
-      },
-      {
-        "q": "Bu, iPhone icin en iyi zil sesi yapici mi?",
-        "a": "RingTon101 mevcut en iyi zil sesi yapici uygulamalari arasindadir. Kullanimi kolaydir, cevrimdisi calisir ve bilgisayar olmadan iPhone'da dogrudan ton ayarlar."
-      },
-      {
-        "q": "Bunu MP3 zil sesi yapici olarak kullanabilir miyim?",
-        "a": "Kesinlikle! RingTon101, MP3 ve diger yaygin formatlari destekleyen bir MP3 zil sesi yapicidir. Ayrica tek uygulamada MP3 kesici ve zil sesi yapici gorevi gorur."
-      },
-      {
-        "q": "Hangi iPhone'lar destekleniyor?",
-        "a": "Bu iPhone zil sesi yapici iOS 16.7 ve sonrasi surumleri destekler. Tum modern iPhone modellerinde calisir."
-      },
-      {
-        "q": "Baska bir yazilima ihtiyacim var mi?",
-        "a": "Hayir! RingTon101 bagimsiz calisan ozel bir zil sesi uygulamasidir. Ek yazilim veya karmasik kurulum gerekmez."
-      },
-      {
-        "q": "Diller",
-        "a": "Ingilizce, Rusca, Ispanyolca, Italyanca, Almanca, Portekizce, Ukraynaca ve Fransizca."
-      }
-    ],
     "final_title": "Ozel zil sesinizi olusturmaya hazir misiniz?",
     "final_dek": "Bugun iPhone icin en iyi zil sesi yapiciyi indirin. Bu ucretsiz uygulama indirilmeye hazir - kayit yok, kredi karti gerekmez.",
     "final_cta": "Zil Sesi Yapıcıyı İndir - Ücretsiz",
     "final_cta_aria": "Ucretsiz zil sesi yapici uygulamasini indir",
     "final_note": "App Store'da mevcut • iOS 16.7+ • Cevrimdisi calisir • Ek yazilim gerekmez"
   },
-  "how_it_works": {
-    "steps": [
+  "steps": {
+    "heading": "Zil Sesi Yapici Nasil Kullanilir",
+    "intro": "Bu ucretsiz uygulamayla iPhone icin ozel zil sesleri olusturmayi ogrenin. iPhone icin en iyi zil sesi yapiciya adim adim rehber.",
+    "total_time": "PT5M",
+    "items": [
       {
-        "title": "Uygulamayi indir",
-        "description": "RingTon101'i indirin - iPhone icin en iyi zil sesi yapici. Bu ucretsiz uygulama App Store'da mevcut.",
-        "url": "https://rington101.com/tr/#how-to-use"
+        "name": "Adim 1: Uygulamayi indir",
+        "text": "RingTon101'i indirin - iPhone icin en iyi zil sesi yapici. Bu ucretsiz uygulama App Store'da mevcut."
       },
       {
-        "title": "Kaynagini sec",
-        "description": "iPhone kutuphanenizden muzik ice aktarabilir veya videolardan ses cikarabilirsiniz. Ayrica yerlesik ucretsiz ton kutuphanesini kullanabilirsiniz.",
-        "url": "https://rington101.com/tr/#how-to-use"
+        "name": "Adim 2: Kaynagini sec",
+        "text": "MP3 zil sesi yapici olarak RingTon101, iPhone kutuphanesinden muzigi ice aktarmaniza veya videolardan ses cikarmaniza olanak tanir. Ayrica yerlesik ucretsiz ton kutuphanesini kullanabilirsiniz."
       },
       {
-        "title": "Kes ve duzenle",
-        "description": "Sevdiginiz bolumu kesip tam istediginiz parcayi secin.",
-        "url": "https://rington101.com/tr/#how-to-use"
+        "name": "Adim 3: Kes ve duzenle",
+        "text": "Sevdiginiz bolumu kesmek icin zil sesi yapiciyi kullanin. Bu MP3 kesici + zil sesi yapici kombinasyonu, tam istediginiz kismi secmenizi saglar."
       },
       {
-        "title": "Sesi iyilestir",
-        "description": "Netlik ve ses seviyesini artirmak icin deneysel ses iyilestirmelerini uygulayin.",
-        "url": "https://rington101.com/tr/#how-to-use"
+        "name": "Adim 4: Sesi iyilestir",
+        "text": "Netlik ve ses seviyesini artirmak icin ses iyilestirmeleri uygulayin. Uygulamamiz tonlarinizi one cikarmak icin deneysel araclar icerir."
       },
       {
-        "title": "Disa aktar ve ayarla",
-        "description": "Ozel zil sesinizi disa aktarip dogrudan iPhone'unuzda ayarlayin. Bilgisayar gerekmez.",
-        "url": "https://rington101.com/tr/#how-to-use"
+        "name": "Adim 5: Disa aktar ve ayarla",
+        "text": "Ozel zil sesinizi disa aktarip dogrudan iPhone'unuzda ayarlayin. Tum surec sorunsuzdur ve bilgisayar gerektirmez."
       }
     ]
   },
@@ -234,9 +186,8 @@
     "faq_section_dek": "Insanlarin sesli asistanlara zil sesi yapicilar hakkinda sordugu sekle uygun kisa cevaplar."
   },
   "footer": {
-    "line_simple": "© {year} c-basso. Tüm hakları saklıdır.",
     "nav_aria": "Alt bilgi gezinmesi",
-    "copyright": "© {year} c-basso · RingTon101",
+    "copyright": "© {year} c-basso. Tüm hakları saklıdır.",
     "last_updated_label": "Sayfa son guncelleme:",
     "privacy_link": "Gizlilik Politikası",
     "terms_link": "Kullanım Koşulları",
@@ -246,28 +197,28 @@
     "breadcrumb_home": "Ana Sayfa",
     "faq": [
       {
-        "question": "iPhone'da nasil zil sesi yaparim?",
-        "answer": "RingTon101'i acin, bir sarki veya video secin, istediginiz bolumu kesin; sonra ekrandaki adimlari izleyerek disa aktarip zil sesi olarak ayarlayin."
-      },
-      {
-        "question": "Videodan ses cikarabilir miyim?",
-        "answer": "Evet. Herhangi bir videoyu ice aktarip RingTon101 ile sesi aninda cikarabilir, zil sesi veya uyari tonu yapabilirsiniz."
-      },
-      {
-        "question": "Cevrimdisi calisir mi?",
-        "answer": "Evet. Duzenleme ozelliklerinin cogunlugu tamamen cevrimdisi calisir, boylece her yerde ton olusturabilirsiniz."
-      },
-      {
         "question": "RingTon101 ucretsiz bir zil sesi yapici mi?",
         "answer": "Evet! Bu, iPhone icin ucretsiz bir zil sesi yapici uygulamadir. Ucretsiz indirip kullanabilirsiniz. Istege bagli uygulama ici satin almalar sinirsiz olusturmayi acar."
       },
       {
         "question": "Bu, iPhone icin en iyi zil sesi yapici mi?",
-        "answer": "RingTon101 en iyi zil sesi uygulamalari arasindadir. Cevrimdisi calisir ve bilgisayar olmadan iPhone'da dogrudan ton ayarlar."
+        "answer": "RingTon101 mevcut en iyi zil sesi yapici uygulamalari arasindadir. Kullanimi kolaydir, cevrimdisi calisir ve bilgisayar olmadan iPhone'da dogrudan ton ayarlar."
       },
       {
         "question": "Bunu MP3 zil sesi yapici olarak kullanabilir miyim?",
         "answer": "Kesinlikle! RingTon101, MP3 ve diger yaygin formatlari destekleyen bir MP3 zil sesi yapicidir. Ayrica tek uygulamada MP3 kesici ve zil sesi yapici gorevi gorur."
+      },
+      {
+        "question": "Hangi iPhone'lar destekleniyor?",
+        "answer": "Bu iPhone zil sesi yapici iOS 16.7 ve sonrasi surumleri destekler. Tum modern iPhone modellerinde calisir."
+      },
+      {
+        "question": "Baska bir yazilima ihtiyacim var mi?",
+        "answer": "Hayir! RingTon101 bagimsiz calisan ozel bir zil sesi uygulamasidir. Ek yazilim veya karmasik kurulum gerekmez."
+      },
+      {
+        "question": "Diller",
+        "answer": "Ingilizce, Rusca, Ispanyolca, Italyanca, Almanca, Portekizce, Ukraynaca ve Fransizca."
       }
     ],
     "structured_data": {
@@ -278,19 +229,12 @@
         "description": "iPhone icin ucretsiz zil sesi yapici uygulamasi. iPhone icin en iyi zil sesi yapici ile ozel zil sesleri olusturun, MP3 kesin, indirin ve aninda ayarlayin. Cevrimdisi calisir.",
         "softwareVersion": "1.0"
       },
-      "organization": {},
       "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
         "name": "RingTon101",
         "alternateName": "Zil Sesi Yapici - RingTon101",
         "description": "iPhone icin ucretsiz zil sesi yapici uygulamasi. iPhone icin en iyi zil sesi yapici ile ozel zil sesleri olusturun, MP3 kesin, indirin ve aninda ayarlayin."
-      },
-      "howto": {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "Zil Sesi Yapici Nasil Kullanilir",
-        "description": "Bu ucretsiz uygulamayla iPhone icin ozel zil sesleri olusturmayi ogrenin. iPhone icin en iyi zil sesi yapiciya adim adim rehber.",
-        "step": [],
-        "totalTime": "PT5M"
       }
     }
   }

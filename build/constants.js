@@ -1,11 +1,13 @@
+const fs = require('fs');
+const path = require('path');
+
 const SITE_URL = "https://rington101.com/";
 const APP_ID = '6742054029';
 const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
 const LLMS_TXT_PATH = 'llms.txt';
 const LLMS_TXT_URL = `${SITE_URL}${LLMS_TXT_PATH}`;
-const URLS_TXT_PATH = 'urls.txt';
-const PRIVACY_POLICY_PATH = '/privacy.html';
-const TERMS_OF_USE_PATH = '/terms.html';
+const FOOTER_PRIVACY_URL = '/privacy.html';
+const FOOTER_TERMS_URL = '/terms.html';
 
 const DEFAULT_LANGUAGE = 'en';
 
@@ -28,14 +30,10 @@ const LANGUAGES = [
 ];
 
 /**
- * Locales rendered with the current landing template (`template.html` + `<lang>.json`).
- * Every other locale in LANGUAGES keeps rendering with `template.legacy.html`
- * (validated against `en.legacy.json`) until its JSON is migrated to the new structure.
+ * Guide (long-tail SEO) pages: one JSON per guide — build/guides/<slug>.json for the default language,
+ * build/guides/<lang>/<slug>.json for the others — rendered with build/guide-template.html.
  */
-const V2_LANGUAGES = [DEFAULT_LANGUAGE];
-
-/** Guide (long-tail SEO) pages: one JSON per guide in build/guides/<lang>/, rendered with guide-template.html. */
-const GUIDES_DIR = 'guides';
+const GUIDES_DIR = path.join(__dirname, 'guides');
 const GUIDES_URL_PREFIX = `${SITE_URL}guides/`;
 
 /** Language endonyms for the footer language list (names of languages, not UI copy). */
@@ -74,7 +72,7 @@ const ADDITIONAL_URLS = [
 ];
 
 // Expected JSON-LD types that should be present on each generated page.
-// Keep this list in sync with `build/template.html` structured data scripts.
+// Keep this list in sync with the structured data scripts of the landing templates (build/partials/).
 // Note: MobileApplication is a subtype of SoftwareApplication and is acceptable
 const EXPECTED_JSON_LD_TYPES = [
     'MobileApplication', // or 'SoftwareApplication' - MobileApplication is more specific
@@ -88,53 +86,20 @@ const EXPECTED_JSON_LD_TYPES = [
 
 const INDEX_NOW_KEY = 'AYFKfXdneKb39d9QrphuXiNrWjpfe1';
 
-/** Yandex.Metrica counter id (single source; snippet below is built from this). */
-const YANDEX_METRIKA_ID = '104596093';
-
-/**
- * Full Metrica embed HTML injected at build time into `template.html`.
- * Keep loader URL, init options, and noscript pixel in one place.
- */
-const YANDEX_METRIKA_SNIPPET = `<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-  (function(m,e,t,r,i,k,a){
-      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-      m[i].l=1*new Date();
-      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-  })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=${YANDEX_METRIKA_ID}', 'ym');
-
-  ym(${YANDEX_METRIKA_ID}, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/${YANDEX_METRIKA_ID}" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->`;
-
 const AUTHOR = 'c-basso';
 const THEME_COLOR = '#0b0b0f';
 
-const SHARED_MANIFEST = {
-    start_url: '/',
-    scope: '/',
-    display: 'standalone',
-    background_color: THEME_COLOR,
-    theme_color: THEME_COLOR,
-    icons: [
-        {
-            src: '/img/icon-512.png',
-            sizes: '512x512',
-            type: 'image/png',
-            purpose: 'any'
-        },
-        {
-            src: '/img/icon-180.png',
-            sizes: '180x180',
-            type: 'image/png',
-            purpose: 'any'
-        }
-    ]
+/** App Store rating: JSON-LD aggregateRating and llms.txt. Keep in step with `download.card.rating` in en.json. */
+const SOFTWARE_APPLICATION_AGGREGATE_RATING = {
+    '@type': 'AggregateRating',
+    ratingValue: '4.5',
+    ratingCount: '4',
+    bestRating: '5',
+    worstRating: '1'
 };
 
-const SHARED_STRUCTURED_DATA = {
+/** JSON-LD shared by every language; the locale JSON adds or overrides the rest. */
+const STRUCTURED_DATA = {
     software_application: {
         '@context': 'https://schema.org',
         '@type': 'MobileApplication',
@@ -178,88 +143,101 @@ const SHARED_STRUCTURED_DATA = {
         sameAs: [APP_STORE_URL]
     },
     organization: {
-        '@context': 'https://schema.org',
         '@type': 'Organization',
+        '@id': `${SITE_URL}#organization`,
         name: AUTHOR,
         url: SITE_URL,
         logo: `${SITE_URL}img/logo.webp`,
         sameAs: [APP_STORE_URL]
     },
-    website: {
-        '@context': 'https://schema.org',
-        '@type': 'WebSite',
-        publisher: {
-            '@type': 'Organization',
-            name: AUTHOR,
-            url: SITE_URL
-        }
+    // HowTo built from the visible steps (`steps` in the locale JSON)
+    howto: {
+        tool: [
+            { '@type': 'HowToTool', name: 'MP3 Ringtone Maker by RingTon101' },
+            { '@type': 'HowToTool', name: 'GarageBand for iOS' }
+        ]
     }
 };
 
-const LLMS_TEMPLATE_LINES = [
-    '# {app_name}',
-    '',
-    '> {meta_description}',
-    '',
-    '## Main Sections',
-    '',
-    '- [Home](/): Product overview, screenshots, how it works, FAQ, and App Store download.',
-    '{guides_lines}',
-    `- [Privacy Policy](${PRIVACY_POLICY_PATH}): Data collection and privacy information.`,
-    `- [Terms of Use](${TERMS_OF_USE_PATH}): Legal terms for using the website and app.`,
-    '',
-    '## Key Facts',
-    '',
-    '- App Store name: MP3 Ringtone Maker (brand: {app_name})',
-    '- Platform: iPhone (iOS 18.6 or later)',
-    '- Distribution: Apple App Store (app id {app_store_id})',
-    '- Pricing: Free download with optional one-time in-app purchases',
-    '- Core workflows: song/video/voice memo → trim 20–30 s → boost volume → export via GarageBand → set as ringtone, text tone or alarm',
-    '- Languages: {languages}',
-    '',
-    '## Entity Context',
-    '',
-    '- Product: {app_name}',
-    '- Category: Mobile ringtone maker and audio editor',
-    '- Publisher: {author}',
-    '- Website: {site_url}',
-    '- App Store: {app_store_url}',
-    '',
-    '## Last Updated',
-    '',
-    '{date_iso}',
-    ''
-];
-
-/** Site-wide meta duplicated across locales; merged at build time when needed. */
+/** Site-wide meta, the same on every page: `meta.*` in the templates. */
 const SHARED_SITE_META = {
     author: AUTHOR,
     app_store_id: String(APP_ID),
     theme_color: THEME_COLOR,
     apple_mobile_web_app_status_bar_style: 'black-translucent',
-    alternate_languages: [],
-    alternate_default: SITE_URL,
-    og_image_width: '460',
-    og_image_height: '460',
+    app_store_origin: new URL(APP_STORE_URL).origin,
+    og_image_width: '1200',
+    og_image_height: '630',
     og_type: 'website',
     twitter_card: 'summary_large_image',
-    twitter_image_width: '460',
-    twitter_image_height: '460',
+    twitter_image_width: '1200',
+    twitter_image_height: '630',
     twitter_site: '@cbasso',
     twitter_creator: '@cbasso',
-    yandex_metrika_id: YANDEX_METRIKA_ID
+    // Footer language list on guide pages (home pages use `meta.language_links`)
+    site_languages: URLS.map(({ code, hreflang, url }) => ({ hreflang, url, name: LANGUAGE_NATIVE_NAMES[code] || code })),
+    // `{languages}` in the llms.txt facts of en.json
+    languages: LANGUAGES.join(', ')
 };
 
-// https://www.indexnow.org/searchengines.json
-const INDEX_NOW_ENGINES = [
-    'indexnow.yep.com',
-    'search.seznam.cz',
-    'searchadvisor.naver.com',
-    'indexnow.amazonbot.amazon',
-    'api.indexnow.org',
-    'yandex.com',
-    'bing.com'
-];
+/*
+ * Guide API read by the shared page generator (website-deploy: build, sitemap, validate).
+ * A language has guides when it has guide JSON files (see GUIDES_DIR).
+ */
+const ROOT_DIR = path.join(__dirname, '..');
+
+/** Guide slugs of a language in display order (`priority` in the guide JSON, then slug). */
+function getGuideSlugs(lang = DEFAULT_LANGUAGE) {
+    const dir = lang === DEFAULT_LANGUAGE ? GUIDES_DIR : path.join(GUIDES_DIR, lang);
+    if (!fs.existsSync(dir)) return [];
+    return fs.readdirSync(dir)
+        .filter((file) => file.endsWith('.json'))
+        .map((file) => {
+            const guide = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
+            return { slug: file.replace(/\.json$/, ''), priority: Number.isFinite(guide.priority) ? guide.priority : 100 };
+        })
+        .sort((a, b) => a.priority - b.priority || a.slug.localeCompare(b.slug))
+        .map(({ slug }) => slug);
+}
+
+/** URL of the all-guides hub: `/guides/` or `/<lang>/guides/`. */
+function guideHubUrl(lang = DEFAULT_LANGUAGE) {
+    return lang === DEFAULT_LANGUAGE ? GUIDES_URL_PREFIX : `${SITE_URL}${lang}/guides/`;
+}
+
+function guideUrlForSlug(slug, lang = DEFAULT_LANGUAGE) {
+    return `${guideHubUrl(lang)}${slug}/`;
+}
+
+function guideHubOutputPath(lang = DEFAULT_LANGUAGE) {
+    return path.join(ROOT_DIR, lang === DEFAULT_LANGUAGE ? '' : lang, 'guides', 'index.html');
+}
+
+function guideOutputPathFor(slug, lang = DEFAULT_LANGUAGE) {
+    return path.join(ROOT_DIR, lang === DEFAULT_LANGUAGE ? '' : lang, 'guides', slug, 'index.html');
+}
+
+const GUIDES_HUB_URL = guideHubUrl(DEFAULT_LANGUAGE);
+const GUIDE_LANGUAGES = LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0);
+const GUIDE_HUBS = GUIDE_LANGUAGES.map((lang) => ({ lang, url: guideHubUrl(lang), outputPath: guideHubOutputPath(lang) }));
+const GUIDE_URLS = GUIDE_LANGUAGES.flatMap((lang) =>
+    getGuideSlugs(lang).map((slug) => ({ slug, lang, url: guideUrlForSlug(slug, lang), outputPath: guideOutputPathFor(slug, lang) }))
+);
+
+const withHreflang = ({ lang, url }) => ({ lang, hreflang: HREFLANG_BY_CODE[lang] || lang, url });
+
+/** Language versions of one guide (the page itself included). */
+function getGuideAlternates(slug) {
+    return GUIDE_URLS.filter((guide) => guide.slug === slug).map(withHreflang);
+}
+
+function getGuideHubAlternates() {
+    return GUIDE_HUBS.map(withHreflang);
+}
+
+// JSON-LD every guide page / the guides hub must carry.
+const EXPECTED_GUIDE_JSON_LD_TYPES = ['Article', 'HowTo', 'FAQPage', 'BreadcrumbList', 'MobileApplication'];
+const EXPECTED_GUIDES_HUB_JSON_LD_TYPES = ['CollectionPage', 'ItemList', 'BreadcrumbList', 'MobileApplication'];
 
 module.exports = {
     SITE_URL,
@@ -267,24 +245,31 @@ module.exports = {
     APP_STORE_URL,
     LLMS_TXT_PATH,
     LLMS_TXT_URL,
-    URLS_TXT_PATH,
-    PRIVACY_POLICY_PATH,
-    TERMS_OF_USE_PATH,
+    FOOTER_PRIVACY_URL,
+    FOOTER_TERMS_URL,
     URLS,
     LANGUAGE_NATIVE_NAMES,
     DEFAULT_LANGUAGE,
     LANGUAGES,
-    V2_LANGUAGES,
     GUIDES_DIR,
     GUIDES_URL_PREFIX,
+    GUIDES_HUB_URL,
+    GUIDE_LANGUAGES,
+    GUIDE_HUBS,
+    GUIDE_URLS,
+    getGuideSlugs,
+    guideHubUrl,
+    guideUrlForSlug,
+    guideHubOutputPath,
+    guideOutputPathFor,
+    getGuideAlternates,
+    getGuideHubAlternates,
     EXPECTED_JSON_LD_TYPES,
+    EXPECTED_GUIDE_JSON_LD_TYPES,
+    EXPECTED_GUIDES_HUB_JSON_LD_TYPES,
     INDEX_NOW_KEY,
-    INDEX_NOW_ENGINES,
     ADDITIONAL_URLS,
     SHARED_SITE_META,
-    SHARED_MANIFEST,
-    SHARED_STRUCTURED_DATA,
-    LLMS_TEMPLATE_LINES,
-    YANDEX_METRIKA_ID,
-    YANDEX_METRIKA_SNIPPET
+    STRUCTURED_DATA,
+    SOFTWARE_APPLICATION_AGGREGATE_RATING
 };

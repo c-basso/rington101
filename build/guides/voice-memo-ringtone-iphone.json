@@ -1,0 +1,134 @@
+{
+  "title": "Turn a Voice Memo Into a Ringtone on iPhone (No Mac Needed)",
+  "description": "Make a voice memo your iPhone ringtone or text tone: share the recording to RingTon101, trim it, boost the quiet audio and install it — no computer needed.",
+  "h1": "How to turn a voice memo into a ringtone on iPhone",
+  "eyebrow": "Voice memos",
+  "nav_label": "Voice memo as ringtone",
+  "card_title": "Turn a voice memo into a ringtone",
+  "card_summary": "Your kid saying \"Mom, phone!\", a friend's laugh, a recorded riff — share it from Voice Memos, boost it, set it.",
+  "priority": 7,
+  "published": "2026-09-16",
+  "intro_html": "A voice memo makes the most personal ringtone there is — a child's voice, a friend's catchphrase, a riff you hummed into the phone. Voice Memos can't install a tone by itself, and recordings are usually too quiet to ring properly, so the job is: share the memo to RingTon101, trim it, boost the volume and export. About two minutes, all on the phone.",
+  "quick_answer_label": "Quick answer",
+  "quick_answer": "Voice Memos → tap the memo → <strong>… → Share → Ringtone Maker</strong> → trim (≤ 30 s for a ringtone, 2–5 s for a text tone) → raise <strong>Boost Volume</strong> → <strong>Ringtone → Download</strong> → GarageBand <strong>Share → Ringtone → Export</strong>.",
+  "steps": {
+    "heading": "How to turn a voice memo into a ringtone on iPhone",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Share the memo into the app",
+        "text": "In Voice Memos, tap the recording, tap the <strong>…</strong> button, then <strong>Share</strong> and choose <strong>Ringtone Maker</strong>. (Or open RingTon101 → Import → Files → Voice Memos folder, if the memo is saved there.)"
+      },
+      {
+        "name": "Trim to the phrase",
+        "text": "Drag the handles tightly around the words or sound you want. Ringtone: up to 30 seconds. Text tone: 2–5 seconds is perfect. Tap play until the start is clean."
+      },
+      {
+        "name": "Boost — this is the important step",
+        "text": "Voice recordings sit far below music volume. Raise <strong>Boost Volume</strong> to 3–7× and preview. If the room noise gets loud too, back off slightly or try the <em>Improve quality</em> toggle."
+      },
+      {
+        "name": "Fade the ends",
+        "text": "Add a short fade-in and fade-out so the tone doesn't start or end on a click or breath."
+      },
+      {
+        "name": "Export and set",
+        "text": "Tap <strong>Ringtone → Download</strong>. In GarageBand tap <strong>Share → Ringtone → Export</strong> and choose Standard Ringtone, Standard Text Tone, or <em>Assign to contact</em> — ideal if the voice belongs to the person calling."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "record",
+      "heading": "Step 1: record it well",
+      "blocks": [
+        {
+          "ul": [
+            "Hold the phone about 15 cm from the mouth, in a quiet room — carpets and curtains beat tiled kitchens.",
+            "Leave a second of silence before and after; it makes trimming easier.",
+            "Do two or three takes in one recording and pick the best one in the trimmer.",
+            "Voice Memos → Settings → Audio Quality → <em>Lossless</em> gives the cleanest source, especially if you'll boost it."
+          ]
+        },
+        {
+          "p": "You can also use a recording someone sent you in Messages or WhatsApp: tap it, Share, Save to Files, and import from there."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "heading": "Step 2: voice memo to ringtone in RingTon101",
+      "blocks": [
+        {
+          "steps": true
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "heading": "Voice memo ringtone ideas",
+      "blocks": [
+        {
+          "ul": [
+            "Assign each family member's own voice to their contact (\"It's Dad, pick up\").",
+            "A 3-second \"ding\" you make yourself — whistle, clap, a note on the piano — as a text tone.",
+            "Your dog barking, saved as the tone for the vet's number.",
+            "A guitar or piano riff recorded on the phone, boosted and looped as an alarm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "blocks": [
+        {
+          "h3": "Ringtone Maker isn't in the Share sheet"
+        },
+        {
+          "p": "Scroll to the end of the app row → <strong>More</strong> → enable Ringtone Maker. Or save the memo to Files and import it from inside the app."
+        },
+        {
+          "h3": "Still too quiet after boosting"
+        },
+        {
+          "p": "Re-record closer to the phone; boosting a very quiet source also raises hiss. Then check Settings → Sounds &amp; Haptics → Ringtone and Alert Volume."
+        },
+        {
+          "h3": "The memo is long and I only need a moment from the middle"
+        },
+        {
+          "p": "Trim it roughly in Voice Memos first (Edit → Trim), then share the shorter version — the waveform will be easier to work with."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I set a voice memo as my ringtone on iPhone?",
+      "answer": "Yes. Share the memo to RingTon101, trim it, boost the volume and export it as a ringtone through GarageBand. It then appears in Settings → Sounds & Haptics."
+    },
+    {
+      "question": "Can I make a voice recording a text tone?",
+      "answer": "Yes. Trim it to 2–5 seconds and choose Standard Text Tone at the export step, or pick it later under Settings → Sounds & Haptics → Text Tone."
+    },
+    {
+      "question": "Why is my voice memo ringtone so quiet?",
+      "answer": "Recordings are captured at much lower levels than music. Use RingTon101's Boost Volume (up to 7×) before exporting."
+    },
+    {
+      "question": "Do I need GarageBand or a computer?",
+      "answer": "GarageBand (free) is used for the final three-tap export; no computer or iTunes is involved."
+    },
+    {
+      "question": "Can I use a recording someone sent me?",
+      "answer": "Yes. Save it to Files from Messages, WhatsApp or Mail and import it into RingTon101."
+    }
+  ],
+  "related": [
+    "custom-notification-sound-iphone",
+    "how-to-make-a-song-your-ringtone-on-iphone",
+    "custom-alarm-sound-iphone",
+    "make-ringtone-from-video-iphone"
+  ]
+}

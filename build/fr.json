@@ -77,26 +77,6 @@
     "how_dek": "Des étapes simples pour créer votre sonnerie iPhone parfaite avec cette app gratuite.",
     "how_cards": [
       {
-        "title": "Étape 1 : Téléchargez l'app",
-        "text": "Obtenez RingTon101 - le meilleur créateur de sonneries pour iPhone. Cette app gratuite est disponible sur l'App Store. Aucun téléchargement complexe nécessaire."
-      },
-      {
-        "title": "Étape 2 : Choisissez votre source",
-        "text": "En tant que créateur de sonneries MP3, RingTon101 vous permet d'importer de la musique depuis votre bibliothèque iPhone ou d'extraire l'audio des vidéos. Vous pouvez aussi utiliser la bibliothèque gratuite intégrée."
-      },
-      {
-        "title": "Étape 3 : Coupez et modifiez",
-        "text": "Utilisez le créateur de sonneries pour couper votre passage préféré. Ce combo coupeur MP3 et créateur de sonneries vous permet de sélectionner exactement la partie souhaitée."
-      },
-      {
-        "title": "Étape 4 : Améliorez le son",
-        "text": "Appliquez des améliorations audio pour augmenter la clarté et le volume. Notre app inclut des outils expérimentaux pour faire ressortir vos sons."
-      },
-      {
-        "title": "Étape 5 : Exportez et définissez",
-        "text": "Exportez votre sonnerie personnalisée et définissez-la directement sur votre iPhone. Ce créateur de sonneries pour iPhone rend tout le processus simple et fluide, sans ordinateur."
-      },
-      {
         "title": "Fonctionne hors ligne",
         "text": "Contrairement à d'autres apps de création de sonneries, RingTon101 fonctionne entièrement hors ligne. Créez des sons n'importe où, n'importe quand."
       }
@@ -112,64 +92,36 @@
       "<strong>Résultats instantanés :</strong> Créez et définissez des sonneries en quelques secondes, pas en minutes. Le meilleur créateur de sonneries iPhone en efficacité et rapidité."
     ],
     "faq_title": "Questions fréquentes",
-    "faq_cards": [
-      {
-        "q": "RingTon101 est-il un créateur de sonneries gratuit ?",
-        "a": "Oui ! C'est un créateur de sonneries gratuit pour iPhone. Vous pouvez le télécharger et l'utiliser gratuitement. Les achats intégrés optionnels débloquent la création illimitée."
-      },
-      {
-        "q": "Est-ce le meilleur créateur de sonneries pour iPhone ?",
-        "a": "RingTon101 fait partie des meilleures apps de création de sonneries disponibles. Il est simple à utiliser, fonctionne hors ligne et définit les sons directement sur votre iPhone, sans ordinateur."
-      },
-      {
-        "q": "Puis-je l'utiliser comme créateur de sonneries MP3 ?",
-        "a": "Absolument ! RingTon101 fonctionne comme créateur de sonneries MP3, avec prise en charge des fichiers MP3 et d'autres formats courants. Il fait aussi office de coupeur MP3 et créateur de sonneries dans une seule app."
-      },
-      {
-        "q": "Quels iPhone sont compatibles ?",
-        "a": "Ce créateur de sonneries pour iPhone prend en charge iOS 16.7 ou version ultérieure. Il fonctionne sur tous les modèles d'iPhone modernes."
-      },
-      {
-        "q": "Ai-je besoin d'un autre logiciel ?",
-        "a": "Non ! RingTon101 est une app dédiée qui fonctionne de manière autonome. Aucun logiciel supplémentaire ni configuration complexe n'est nécessaire."
-      },
-      {
-        "q": "Langues",
-        "a": "Anglais, russe, espagnol, italien, allemand, portugais, ukrainien et français."
-      }
-    ],
     "final_title": "Prêt à créer votre sonnerie personnalisée ?",
     "final_dek": "Téléchargez aujourd'hui le meilleur créateur de sonneries pour iPhone. Cette app gratuite est prête à l'emploi - sans inscription et sans carte bancaire.",
     "final_cta": "Télécharger le créateur de sonneries - Gratuit",
     "final_cta_aria": "Télécharger l'app gratuite de création de sonneries",
     "final_note": "Disponible sur l'App Store • iOS 16.7+ • Fonctionne hors ligne • Aucun logiciel supplémentaire requis"
   },
-  "how_it_works": {
-    "steps": [
+  "steps": {
+    "heading": "Comment utiliser le créateur de sonneries",
+    "intro": "Apprenez à utiliser cette app gratuite pour créer des sonneries iPhone personnalisées. Guide étape par étape du meilleur créateur de sonneries pour iPhone.",
+    "total_time": "PT5M",
+    "items": [
       {
-        "title": "Téléchargez l'app",
-        "description": "Obtenez RingTon101 - le meilleur créateur de sonneries pour iPhone. Cette app gratuite est disponible sur l'App Store. Aucun téléchargement complexe nécessaire.",
-        "url": "https://rington101.com/fr/#how-to-use"
+        "name": "Étape 1 : Téléchargez l'app",
+        "text": "Obtenez RingTon101 - le meilleur créateur de sonneries pour iPhone. Cette app gratuite est disponible sur l'App Store. Aucun téléchargement complexe nécessaire."
       },
       {
-        "title": "Choisissez votre source",
-        "description": "En tant que créateur de sonneries MP3, RingTon101 vous permet d'importer de la musique depuis votre bibliothèque iPhone ou d'extraire l'audio des vidéos. Vous pouvez aussi utiliser la bibliothèque gratuite intégrée.",
-        "url": "https://rington101.com/fr/#how-to-use"
+        "name": "Étape 2 : Choisissez votre source",
+        "text": "En tant que créateur de sonneries MP3, RingTon101 vous permet d'importer de la musique depuis votre bibliothèque iPhone ou d'extraire l'audio des vidéos. Vous pouvez aussi utiliser la bibliothèque gratuite intégrée."
       },
       {
-        "title": "Coupez et modifiez",
-        "description": "Utilisez le créateur de sonneries pour couper votre passage préféré. Ce combo coupeur MP3 et créateur de sonneries vous permet de sélectionner exactement la partie souhaitée.",
-        "url": "https://rington101.com/fr/#how-to-use"
+        "name": "Étape 3 : Coupez et modifiez",
+        "text": "Utilisez le créateur de sonneries pour couper votre passage préféré. Ce combo coupeur MP3 et créateur de sonneries vous permet de sélectionner exactement la partie souhaitée."
       },
       {
-        "title": "Améliorez le son",
-        "description": "Appliquez des améliorations audio pour augmenter la clarté et le volume. Notre app inclut des outils expérimentaux pour faire ressortir vos sons.",
-        "url": "https://rington101.com/fr/#how-to-use"
+        "name": "Étape 4 : Améliorez le son",
+        "text": "Appliquez des améliorations audio pour augmenter la clarté et le volume. Notre app inclut des outils expérimentaux pour faire ressortir vos sons."
       },
       {
-        "title": "Exportez et définissez",
-        "description": "Exportez votre sonnerie personnalisée et définissez-la directement sur votre iPhone. Ce créateur de sonneries pour iPhone rend tout le processus simple et fluide, sans ordinateur.",
-        "url": "https://rington101.com/fr/#how-to-use"
+        "name": "Étape 5 : Exportez et définissez",
+        "text": "Exportez votre sonnerie personnalisée et définissez-la directement sur votre iPhone. Ce créateur de sonneries pour iPhone rend tout le processus simple et fluide, sans ordinateur."
       }
     ]
   },
@@ -234,9 +186,8 @@
     "faq_section_dek": "Réponses courtes alignées avec la façon dont les personnes interrogent les assistants vocaux à propos des créateurs de sonneries."
   },
   "footer": {
-    "line_simple": "© {year} c-basso. Tous droits réservés.",
     "nav_aria": "Navigation de pied de page",
-    "copyright": "© {year} c-basso · RingTon101",
+    "copyright": "© {year} c-basso. Tous droits réservés.",
     "last_updated_label": "Dernière mise à jour de la page :",
     "privacy_link": "Politique de confidentialité",
     "terms_link": "Conditions d'utilisation",
@@ -246,28 +197,28 @@
     "breadcrumb_home": "Accueil",
     "faq": [
       {
-        "question": "Comment créer une sonnerie sur iPhone ?",
-        "answer": "Ouvrez RingTon101, choisissez une chanson ou une vidéo, coupez le segment souhaité, puis exportez-le et définissez-le comme sonnerie en suivant les étapes à l'écran."
-      },
-      {
-        "question": "Puis-je extraire l'audio d'une vidéo ?",
-        "answer": "Oui. Importez n'importe quelle vidéo et RingTon101 extrait immédiatement l'audio pour en faire une sonnerie ou une alerte."
-      },
-      {
-        "question": "Est-ce que ça fonctionne hors ligne ?",
-        "answer": "Oui. La plupart des fonctions d'édition fonctionnent entièrement hors ligne, pour créer des sons partout."
-      },
-      {
         "question": "RingTon101 est-il un créateur de sonneries gratuit ?",
         "answer": "Oui ! C'est un créateur de sonneries gratuit pour iPhone. Vous pouvez le télécharger et l'utiliser gratuitement. Les achats intégrés optionnels débloquent la création illimitée."
       },
       {
         "question": "Est-ce le meilleur créateur de sonneries pour iPhone ?",
-        "answer": "RingTon101 fait partie des meilleures apps de création de sonneries disponibles. Il fonctionne hors ligne et définit les sons directement sur votre iPhone sans ordinateur."
+        "answer": "RingTon101 fait partie des meilleures apps de création de sonneries disponibles. Il est simple à utiliser, fonctionne hors ligne et définit les sons directement sur votre iPhone, sans ordinateur."
       },
       {
         "question": "Puis-je l'utiliser comme créateur de sonneries MP3 ?",
         "answer": "Absolument ! RingTon101 fonctionne comme créateur de sonneries MP3, avec prise en charge des fichiers MP3 et d'autres formats courants. Il fait aussi office de coupeur MP3 et créateur de sonneries dans une seule app."
+      },
+      {
+        "question": "Quels iPhone sont compatibles ?",
+        "answer": "Ce créateur de sonneries pour iPhone prend en charge iOS 16.7 ou version ultérieure. Il fonctionne sur tous les modèles d'iPhone modernes."
+      },
+      {
+        "question": "Ai-je besoin d'un autre logiciel ?",
+        "answer": "Non ! RingTon101 est une app dédiée qui fonctionne de manière autonome. Aucun logiciel supplémentaire ni configuration complexe n'est nécessaire."
+      },
+      {
+        "question": "Langues",
+        "answer": "Anglais, russe, espagnol, italien, allemand, portugais, ukrainien et français."
       }
     ],
     "structured_data": {
@@ -278,19 +229,12 @@
         "description": "Application gratuite pour créer des sonneries sur iPhone. Le meilleur créateur de sonneries pour iPhone : créez des sonneries personnalisées, coupez des MP3, téléchargez et définissez vos sons instantanément. Fonctionne hors ligne.",
         "softwareVersion": "1.0"
       },
-      "organization": {},
       "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
         "name": "RingTon101",
         "alternateName": "Créateur de sonneries - RingTon101",
         "description": "Application gratuite pour créer des sonneries sur iPhone. Le meilleur créateur de sonneries pour iPhone pour créer des sonneries personnalisées, couper des MP3, télécharger et définir des sons instantanément."
-      },
-      "howto": {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "Comment utiliser le créateur de sonneries",
-        "description": "Apprenez à utiliser cette app gratuite pour créer des sonneries iPhone personnalisées. Guide étape par étape du meilleur créateur de sonneries pour iPhone.",
-        "step": [],
-        "totalTime": "PT5M"
       }
     }
   }

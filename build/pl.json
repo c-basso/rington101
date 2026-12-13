@@ -77,26 +77,6 @@
     "how_dek": "Proste kroki, aby utworzyć idealny dzwonek iPhone w tej darmowej aplikacji.",
     "how_cards": [
       {
-        "title": "Krok 1: Pobierz aplikacje",
-        "text": "Pobierz RingTon101 - najlepszy kreator dzwonkow na iPhone. Darmowa aplikacja dostepna w App Store."
-      },
-      {
-        "title": "Krok 2: Wybierz zrodlo",
-        "text": "Jako kreator dzwonkow MP3, RingTon101 pozwala importowac muzyke z biblioteki iPhone lub wyodrebniac audio z wideo. Mozesz tez uzyc wbudowanej darmowej biblioteki tonow."
-      },
-      {
-        "title": "Krok 3: Przytnij i edytuj",
-        "text": "Uzyj kreatora, aby przyciac ulubiony fragment. Polaczenie przycinacza MP3 i kreatora dzwonkow pozwala wybrac dokladnie ten kawalek, ktory chcesz."
-      },
-      {
-        "title": "Krok 4: Ulepsz dzwiek",
-        "text": "Zastosuj ulepszenia dzwieku, aby zwiekszyc klarownosc i glosnosc. Nasza aplikacja zawiera eksperymentalne narzedzia, dzieki ktorym dzwonki bardziej sie wyrozniaja."
-      },
-      {
-        "title": "Krok 5: Eksportuj i ustaw",
-        "text": "Wyeksportuj swoj dzwonek i ustaw go bezposrednio na iPhone. Caly proces jest plynny i nie wymaga komputera."
-      },
-      {
         "title": "Dziala offline",
         "text": "W przeciwienstwie do innych aplikacji, RingTon101 dziala calkowicie offline. Tworz dzwieki gdziekolwiek i kiedykolwiek."
       }
@@ -112,64 +92,36 @@
       "<strong>Natychmiastowe efekty:</strong> Tworz i ustawiaj dzwonki w sekundy, nie minuty. Szybkosc i wydajnosc na najwyzszym poziomie."
     ],
     "faq_title": "Najczesciej zadawane pytania",
-    "faq_cards": [
-      {
-        "q": "Czy RingTon101 to darmowy kreator dzwonkow?",
-        "a": "Tak! To darmowy kreator dzwonkow na iPhone. Mozesz pobrac i uzywac aplikacji za darmo. Opcjonalne zakupy w aplikacji odblokowuja nielimitowane tworzenie."
-      },
-      {
-        "q": "Czy to najlepszy kreator dzwonkow na iPhone?",
-        "a": "RingTon101 nalezy do najlepszych aplikacji do tworzenia dzwonkow. Jest prosty, dziala offline i ustawia dzwonki bezposrednio na iPhone bez komputera."
-      },
-      {
-        "q": "Czy moge uzywac go jako kreatora dzwonkow MP3?",
-        "a": "Oczywiscie! RingTon101 dziala jako kreator dzwonkow MP3, obsluguje pliki MP3 i inne popularne formaty. To takze przycinacz MP3 i kreator dzwonkow w jednej aplikacji."
-      },
-      {
-        "q": "Jakie iPhone sa obslugiwane?",
-        "a": "Ten kreator dzwonkow na iPhone obsluguje iOS 16.7 lub nowszy. Dziala na wszystkich nowoczesnych modelach iPhone."
-      },
-      {
-        "q": "Czy potrzebuje dodatkowego oprogramowania?",
-        "a": "Nie! RingTon101 to samodzielna aplikacja do tworzenia dzwonkow. Bez dodatkowego oprogramowania i bez skomplikowanej konfiguracji."
-      },
-      {
-        "q": "Jezyki",
-        "a": "Angielski, rosyjski, hiszpanski, wloski, niemiecki, portugalski, ukrainski i francuski."
-      }
-    ],
     "final_title": "Gotowy, aby stworzyc swoj dzwonek?",
     "final_dek": "Pobierz juz dzis najlepszy kreator dzwonkow na iPhone. Darmowa aplikacja gotowa do pobrania - bez rejestracji i bez karty.",
     "final_cta": "Pobierz kreator dzwonkow - Za darmo",
     "final_cta_aria": "Pobierz darmowa aplikacje do tworzenia dzwonkow",
     "final_note": "Dostepne w App Store • iOS 16.7+ • Dziala offline • Bez dodatkowego oprogramowania"
   },
-  "how_it_works": {
-    "steps": [
+  "steps": {
+    "heading": "Jak uzywac kreatora dzwonkow",
+    "intro": "Dowiedz sie, jak uzywac tej darmowej aplikacji do tworzenia wlasnych dzwonkow iPhone. Przewodnik krok po kroku po najlepszym kreatorze dzwonkow na iPhone.",
+    "total_time": "PT5M",
+    "items": [
       {
-        "title": "Pobierz aplikacje",
-        "description": "Pobierz RingTon101 - najlepszy kreator dzwonkow na iPhone. Darmowa aplikacja dostepna w App Store.",
-        "url": "https://rington101.com/pl/#how-to-use"
+        "name": "Krok 1: Pobierz aplikacje",
+        "text": "Pobierz RingTon101 - najlepszy kreator dzwonkow na iPhone. Darmowa aplikacja dostepna w App Store."
       },
       {
-        "title": "Wybierz zrodlo",
-        "description": "Importuj muzyke z biblioteki iPhone albo wyodrebnij audio z wideo. Mozesz tez skorzystac z darmowej biblioteki tonow.",
-        "url": "https://rington101.com/pl/#how-to-use"
+        "name": "Krok 2: Wybierz zrodlo",
+        "text": "Jako kreator dzwonkow MP3, RingTon101 pozwala importowac muzyke z biblioteki iPhone lub wyodrebniac audio z wideo. Mozesz tez uzyc wbudowanej darmowej biblioteki tonow."
       },
       {
-        "title": "Przytnij i edytuj",
-        "description": "Przytnij ulubiony fragment i wybierz dokladnie to, czego potrzebujesz.",
-        "url": "https://rington101.com/pl/#how-to-use"
+        "name": "Krok 3: Przytnij i edytuj",
+        "text": "Uzyj kreatora, aby przyciac ulubiony fragment. Polaczenie przycinacza MP3 i kreatora dzwonkow pozwala wybrac dokladnie ten kawalek, ktory chcesz."
       },
       {
-        "title": "Ulepsz dzwiek",
-        "description": "Popraw klarownosc i glosnosc dzieki narzedziom ulepszajacym dzwiek.",
-        "url": "https://rington101.com/pl/#how-to-use"
+        "name": "Krok 4: Ulepsz dzwiek",
+        "text": "Zastosuj ulepszenia dzwieku, aby zwiekszyc klarownosc i glosnosc. Nasza aplikacja zawiera eksperymentalne narzedzia, dzieki ktorym dzwonki bardziej sie wyrozniaja."
       },
       {
-        "title": "Eksportuj i ustaw",
-        "description": "Wyeksportuj dzwonek i ustaw go bezposrednio na iPhone. Bez komputera.",
-        "url": "https://rington101.com/pl/#how-to-use"
+        "name": "Krok 5: Eksportuj i ustaw",
+        "text": "Wyeksportuj swoj dzwonek i ustaw go bezposrednio na iPhone. Caly proces jest plynny i nie wymaga komputera."
       }
     ]
   },
@@ -234,9 +186,8 @@
     "faq_section_dek": "Krotkie odpowiedzi dopasowane do sposobu, w jaki ludzie pytaja asystentow glosowych o kreatory dzwonkow."
   },
   "footer": {
-    "line_simple": "© {year} c-basso. Wszelkie prawa zastrzezone.",
     "nav_aria": "Nawigacja stopki",
-    "copyright": "© {year} c-basso · RingTon101",
+    "copyright": "© {year} c-basso. Wszelkie prawa zastrzezone.",
     "last_updated_label": "Ostatnia aktualizacja strony:",
     "privacy_link": "Polityka prywatnosci",
     "terms_link": "Warunki korzystania",
@@ -246,28 +197,28 @@
     "breadcrumb_home": "Home",
     "faq": [
       {
-        "question": "Jak zrobic dzwonek na iPhone?",
-        "answer": "Otworz RingTon101, wybierz utwor lub wideo, przytnij fragment, ktory chcesz, a potem wyeksportuj i ustaw jako dzwonek zgodnie z instrukcjami na ekranie."
-      },
-      {
-        "question": "Czy moge wyodrebnic audio z wideo?",
-        "answer": "Tak. Zaimportuj dowolne wideo, a RingTon101 od razu wyodrebni audio, aby zamienic je na dzwonek lub alert."
-      },
-      {
-        "question": "Czy to dziala offline?",
-        "answer": "Tak. Wiekszosc funkcji edycji dziala w pelni offline, wiec mozesz tworzyc dzwieki wszedzie."
-      },
-      {
         "question": "Czy RingTon101 to darmowy kreator dzwonkow?",
         "answer": "Tak! To darmowy kreator dzwonkow na iPhone. Mozesz pobrac i uzywac aplikacji za darmo. Opcjonalne zakupy w aplikacji odblokowuja nielimitowane tworzenie."
       },
       {
         "question": "Czy to najlepszy kreator dzwonkow na iPhone?",
-        "answer": "RingTon101 nalezy do najlepszych aplikacji do tworzenia dzwonkow. Dziala offline i ustawia dzwonki bezposrednio na iPhone bez komputera."
+        "answer": "RingTon101 nalezy do najlepszych aplikacji do tworzenia dzwonkow. Jest prosty, dziala offline i ustawia dzwonki bezposrednio na iPhone bez komputera."
       },
       {
         "question": "Czy moge uzywac go jako kreatora dzwonkow MP3?",
-        "answer": "Oczywiscie! RingTon101 dziala jako kreator dzwonkow MP3, obsluguje MP3 i inne popularne formaty. To tez przycinacz MP3 i kreator dzwonkow w jednej aplikacji."
+        "answer": "Oczywiscie! RingTon101 dziala jako kreator dzwonkow MP3, obsluguje pliki MP3 i inne popularne formaty. To takze przycinacz MP3 i kreator dzwonkow w jednej aplikacji."
+      },
+      {
+        "question": "Jakie iPhone sa obslugiwane?",
+        "answer": "Ten kreator dzwonkow na iPhone obsluguje iOS 16.7 lub nowszy. Dziala na wszystkich nowoczesnych modelach iPhone."
+      },
+      {
+        "question": "Czy potrzebuje dodatkowego oprogramowania?",
+        "answer": "Nie! RingTon101 to samodzielna aplikacja do tworzenia dzwonkow. Bez dodatkowego oprogramowania i bez skomplikowanej konfiguracji."
+      },
+      {
+        "question": "Jezyki",
+        "answer": "Angielski, rosyjski, hiszpanski, wloski, niemiecki, portugalski, ukrainski i francuski."
       }
     ],
     "structured_data": {
@@ -278,19 +229,12 @@
         "description": "Darmowa aplikacja do tworzenia dzwonkow na iPhone. Najlepszy kreator dzwonkow na iPhone: tworz wlasne dzwonki, przycinaj MP3, pobieraj i ustawiaj dzwieki od razu. Dziala offline.",
         "softwareVersion": "1.0"
       },
-      "organization": {},
       "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
         "name": "RingTon101",
         "alternateName": "Kreator dzwonkow - RingTon101",
         "description": "Darmowa aplikacja do tworzenia dzwonkow na iPhone. Najlepszy kreator dzwonkow na iPhone do tworzenia wlasnych dzwonkow, przycinania MP3 i szybkiego ustawiania."
-      },
-      "howto": {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "Jak uzywac kreatora dzwonkow",
-        "description": "Dowiedz sie, jak uzywac tej darmowej aplikacji do tworzenia wlasnych dzwonkow iPhone. Przewodnik krok po kroku po najlepszym kreatorze dzwonkow na iPhone.",
-        "step": [],
-        "totalTime": "PT5M"
       }
     }
   }

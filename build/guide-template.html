@@ -20,9 +20,10 @@
     <meta property="og:image" content="{{meta.og_image}}" />
     <meta property="og:image:width" content="{{meta.og_image_width}}" />
     <meta property="og:image:height" content="{{meta.og_image_height}}" />
+    <meta property="og:logo" content="{{meta.og_logo}}" />
     <meta property="og:site_name" content="{{header.app_name}}" />
     <meta property="og:locale" content="{{meta.og_locale}}" />
-    <meta property="article:published_time" content="{{guide.published_iso}}" />
+    <meta property="article:published_time" content="{{guide.published}}" />
     <meta property="article:modified_time" content="{{guide.updated_iso}}" />
 
     <!-- Twitter Cards -->
@@ -30,6 +31,8 @@
     <meta name="twitter:title" content="{{meta.twitter_title|html_attr}}" />
     <meta name="twitter:description" content="{{meta.twitter_description|html_attr}}" />
     <meta name="twitter:image" content="{{meta.twitter_image}}" />
+    <meta name="twitter:image:width" content="{{meta.twitter_image_width}}" />
+    <meta name="twitter:image:height" content="{{meta.twitter_image_height}}" />
     <meta name="twitter:site" content="{{meta.twitter_site}}" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -56,7 +59,7 @@
         <nav class="site-nav" aria-label="{{header.nav_aria|html_attr}}">
           <a href="/#how-it-works">{{header.nav.0.label}}</a>
           <a href="/#screenshots">{{header.nav.1.label}}</a>
-          <a href="{{guides.index_url}}" aria-current="true">{{header.nav.2.label}}</a>
+          <a href="{{guides.hub_url}}" aria-current="true">{{header.nav.2.label}}</a>
           <a href="/#faq">{{header.nav.3.label}}</a>
         </nav>
         <div class="nav-actions">
@@ -69,7 +72,7 @@
             <nav class="nav-menu-panel" aria-label="{{header.nav_aria|html_attr}}">
               <a href="/#how-it-works">{{header.nav.0.label}}</a>
               <a href="/#screenshots">{{header.nav.1.label}}</a>
-              <a href="{{guides.index_url}}" aria-current="true">{{header.nav.2.label}}</a>
+              <a href="{{guides.hub_url}}" aria-current="true">{{header.nav.2.label}}</a>
               <a href="/#faq">{{header.nav.3.label}}</a>
             </nav>
           </details>
@@ -94,40 +97,63 @@
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <ol>
             <li><a href="/">{{seo.breadcrumb_home}}</a></li>
-            <li><a href="{{guides.index_url}}">{{guide_ui.breadcrumb_guides}}</a></li>
-            <li aria-current="page">{{guide.card.title}}</li>
+            <li><a href="{{guides.hub_url}}">{{guides.labels.guides}}</a></li>
+            <li aria-current="page">{{guide.card_title}}</li>
           </ol>
         </nav>
         <header class="guide-header">
           <p class="eyebrow">{{guide.eyebrow}}</p>
           <h1>{{guide.h1}}</h1>
-          <p class="lead">{{guide.intro_html|unsafe_html}}</p>
-          <p class="fine guide-dates">{{guide_ui.updated_label}} <time datetime="{{guide.updated_iso}}">{{guide.updated_iso}}</time> · {{guide_ui.published_label}} <time datetime="{{guide.published_iso}}">{{guide.published_iso}}</time></p>
+          <p class="lead">{{guide.intro_html}}</p>
+          <p class="fine guide-dates">{{guide_ui.updated_label}} <time datetime="{{guide.updated_iso}}">{{guide.updated_iso}}</time> · {{guide_ui.published_label}} <time datetime="{{guide.published}}">{{guide.published}}</time></p>
         </header>
 
         <div class="quick-answer" role="note">
-          <strong>{{guide.quick_answer.label}}</strong>
-          <p>{{guide.quick_answer.html|unsafe_html}}</p>
+          <strong>{{guide.quick_answer_label}}</strong>
+          <p>{{guide.quick_answer}}</p>
         </div>
 
         <nav class="toc" aria-label="{{guide_ui.toc_title}}">
           <p class="toc-title">{{guide_ui.toc_title}}</p>
           <ol>
-            {{#each guide.toc as |t|}}
-            <li><a href="#{{t.id}}">{{t.title}}</a></li>
+            {{#each guide.sections as |t|}}
+            <li><a href="#{{t.id}}">{{t.heading}}</a></li>
             {{/each}}
           </ol>
         </nav>
 
-        {{guide.body_html|unsafe_html}}
+        {{#each guide.sections as |section|}}
+        <section class="guide-section" id="{{section.id}}">
+          <h2>{{section.heading}}</h2>
+          {{#each section.blocks as |block|}}{{#if block.p}}<p>{{block.p}}</p>{{/if}}{{#if block.h3}}<h3>{{block.h3}}</h3>{{/if}}{{#if block.ul}}<ul class="guide-list">{{#each block.ul as |entry|}}<li>{{entry}}</li>{{/each}}</ul>{{/if}}{{#if block.steps}}<ol class="steps">{{#each guide.steps.items as |step|}}
+            <li class="step" id="step-{{step.number}}">
+              <span class="step-num" aria-hidden="true"></span>
+              <div class="step-body">
+                <h3 class="step-title">{{step.name}}</h3>
+                <p>{{step.text}}</p>
+              </div>
+            </li>{{/each}}</ol>{{/if}}{{#if block.step_list}}<ol class="steps">{{#each block.step_list as |step|}}
+            <li class="step">
+              <span class="step-num" aria-hidden="true"></span>
+              <div class="step-body">
+                <h3 class="step-title">{{step.name}}</h3>
+                <p>{{step.text}}</p>
+              </div>
+            </li>{{/each}}</ol>{{/if}}{{#if block.tip}}<aside class="callout tip" role="note">{{#if block.tip.title}}<strong>{{block.tip.title}}</strong> {{/if}}{{block.tip.html}}</aside>{{/if}}{{#if block.warn}}<aside class="callout warn" role="note">{{#if block.warn.title}}<strong>{{block.warn.title}}</strong> {{/if}}{{block.warn.html}}</aside>{{/if}}{{#if block.table}}<div class="table-wrap"><table class="compare-table">
+            <thead><tr>{{#each block.table.head as |cell|}}<th scope="col">{{cell}}</th>{{/each}}</tr></thead>
+            <tbody>{{#each block.table.rows as |row|}}<tr><th scope="row">{{row.th}}</th>{{#each row.td as |cell|}}<td>{{cell}}</td>{{/each}}</tr>{{/each}}</tbody>
+          </table></div>{{/if}}
+          {{/each}}
+        </section>
+        {{/each}}
 
         <section class="guide-section guide-faq" id="faq">
           <h2>{{guide_ui.faq_title}}</h2>
           <div class="faq-list">
             {{#each guide.faq as |item|}}
             <details class="faq-item">
-              <summary><h3>{{item.q}}</h3></summary>
-              <div class="faq-answer"><p>{{item.a}}</p></div>
+              <summary><h3>{{item.question}}</h3></summary>
+              <div class="faq-answer"><p>{{item.answer}}</p></div>
             </details>
             {{/each}}
           </div>
@@ -137,12 +163,12 @@
           <div class="final-cta">
             <div class="final-copy">
               <img class="final-icon" src="/img/icon-180.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
-              <h2 id="guide-cta-title">{{guide_cta.title_html|unsafe_html}}</h2>
-              <p class="dek">{{guide_cta.text}}</p>
+              <h2 id="guide-cta-title">{{guide_ui.cta.title_html}}</h2>
+              <p class="dek">{{guide_ui.cta.text}}</p>
               <div class="final-actions">
-                <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{guide_cta.aria|html_attr}}">
+                <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{guide_ui.cta.aria|html_attr}}">
                   <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-                  <span>{{guide_cta.button}}</span>
+                  <span>{{guide_ui.cta.button}}</span>
                 </a>
                 <div class="final-qr">
                   <img src="/img/qr-app-store.svg" alt="{{final.qr_alt|html_attr}}" width="88" height="88" loading="lazy" decoding="async" />
@@ -166,7 +192,7 @@
         <nav class="side-card side-toc" aria-label="{{guide_ui.toc_title|html_attr}}">
           <p class="toc-title">{{guide_ui.toc_title}}</p>
           <ol>
-            {{#each guide.toc as |t|}}<li><a href="#{{t.id}}">{{t.title}}</a></li>
+            {{#each guide.sections as |t|}}<li><a href="#{{t.id}}">{{t.heading}}</a></li>
             {{/each}}<li><a href="#faq">{{guide_ui.faq_title}}</a></li>
           </ol>
         </nav>
@@ -176,7 +202,7 @@
             {{#each guide.related as |r|}}<li><a href="{{r.url}}">{{r.title}}</a></li>
             {{/each}}
           </ul>
-          <a class="side-all" href="{{guides.index_url}}">{{footer.all_guides_link}}</a>
+          <a class="side-all" href="{{guides.hub_url}}">{{footer.all_guides_link}}</a>
         </div>
       </aside>
     </main>
@@ -223,8 +249,8 @@
           <nav class="footer-col" aria-label="{{footer.col_guides|html_attr}}">
             <p class="footer-heading">{{footer.col_guides}}</p>
             <ul>
-              {{#each footer.guide_links as |fg|}}<li><a href="{{fg.href}}">{{fg.label}}</a></li>
-              {{/each}}<li><a class="footer-more" href="{{guides.index_url}}">{{footer.all_guides_link}}</a></li>
+              {{#each footer.guides as |fg|}}<li><a href="{{fg.url}}">{{fg.label}}</a></li>
+              {{/each}}<li><a class="footer-more" href="{{guides.hub_url}}">{{footer.all_guides_link}}</a></li>
             </ul>
           </nav>
           <nav class="footer-col" aria-label="{{footer.col_legal|html_attr}}">
@@ -237,7 +263,7 @@
         </div>
         <nav class="footer-langs" aria-label="{{footer.languages_label|html_attr}}">
           <ul>
-            {{#each footer.languages as |fl|}}<li><a href="{{fl.url}}" hreflang="{{fl.hreflang}}" lang="{{fl.hreflang}}"{{fl.current_attr|unsafe_html}}>{{fl.name}}</a></li>
+            {{#each meta.site_languages as |fl|}}<li><a href="{{fl.url}}" hreflang="{{fl.hreflang}}" lang="{{fl.hreflang}}">{{fl.name}}</a></li>
             {{/each}}
           </ul>
         </nav>
@@ -249,22 +275,22 @@
     </footer>
 
     <script type="application/ld+json">
-      {{guide_structured_data.article|json}}
+      {{seo.structured_data.article|json}}
     </script>
     <script type="application/ld+json">
-      {{guide_structured_data.howto|json}}
+      {{seo.structured_data.howto|json}}
     </script>
     <script type="application/ld+json">
-      {{guide_structured_data.faqpage|json}}
+      {{seo.structured_data.faqpage|json}}
     </script>
     <script type="application/ld+json">
-      {{guide_structured_data.breadcrumb_list|json}}
+      {{seo.structured_data.breadcrumb_list|json}}
     </script>
     <script type="application/ld+json">
       {{seo.structured_data.software_application|json}}
     </script>
 
-{{meta.yandex_metrika_snippet}}
+{{> yandex-metrika}}
 
   </body>
 </html>

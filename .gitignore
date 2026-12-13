@@ -1,2 +1,8 @@
 .DS_Store
 node_modules
+
+# website-deploy: Google key, Search Console exports, indexing state
+service_account.json
+gsc/
+.index-google-state.json
+.index-google-state.json.tmp

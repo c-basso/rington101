@@ -1,0 +1,157 @@
+{
+  "title": "MP3 Ringtone Maker for iPhone: Convert Any MP3 to a Ringtone",
+  "description": "Turn an MP3 into an iPhone ringtone on the phone itself: import from Files, cut 30 seconds, convert to M4R and set it. No renaming, no iTunes, no computer.",
+  "h1": "MP3 ringtone maker: convert any MP3 to an iPhone ringtone",
+  "eyebrow": "MP3 → iPhone",
+  "nav_label": "MP3 to ringtone",
+  "card_title": "MP3 ringtone maker: convert any MP3 into an iPhone ringtone",
+  "card_summary": "Import the MP3 from Files, cut the best 30 seconds, and let the app handle the M4R conversion.",
+  "priority": 3,
+  "published": "2026-09-16",
+  "intro_html": "An MP3 can't be used as an iPhone ringtone as-is: iOS wants a 30-second AAC file with the .m4r extension. An MP3 ringtone maker does that conversion for you — and the on-phone way is to import the MP3 into RingTon101, trim it, and export. No renaming files, no iTunes, no desktop converter. Here's the process, plus how to handle MP3s that are in email, iCloud Drive, WhatsApp or a ZIP.",
+  "quick_answer_label": "Quick answer",
+  "quick_answer": "Save the MP3 to Files → open RingTon101 → Import → Files → pick the MP3 → trim to ≤ 30 s → <strong>Ringtone → Download</strong> → GarageBand <strong>Share → Ringtone → Export</strong>. The app converts MP3 → M4R automatically.",
+  "steps": {
+    "heading": "How to convert an MP3 into an iPhone ringtone",
+    "total_time": "PT3M",
+    "items": [
+      {
+        "name": "Import from Files",
+        "text": "Open RingTon101, tap the import button and choose <strong>Files</strong>. Browse to the MP3 and select it. (Or long-press the MP3 in Files → Share → Ringtone Maker.)"
+      },
+      {
+        "name": "Cut the best 30 seconds",
+        "text": "Drag the yellow handles on the waveform. The app enforces the 30-second maximum so your export won't be rejected. Preview and adjust until it starts exactly where you want."
+      },
+      {
+        "name": "Fix the volume",
+        "text": "Many MP3s from the web are quiet or inconsistent. Raise <strong>Boost Volume</strong> (up to 7×) and, if the file sounds muddy, try the <em>Improve quality</em> toggle."
+      },
+      {
+        "name": "Export as Ringtone",
+        "text": "Tap <strong>Ringtone → Download</strong>. The app converts the MP3 clip to AAC/M4R and opens GarageBand."
+      },
+      {
+        "name": "Install it",
+        "text": "In GarageBand: <strong>Share → Ringtone → Export</strong>, then choose Standard Ringtone, Standard Text Tone or Assign to contact. Find it under Settings → Sounds &amp; Haptics."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-convert",
+      "heading": "Why an MP3 needs converting (M4R explained)",
+      "blocks": [
+        {
+          "p": "iPhone ringtones are AAC audio inside an MPEG-4 container with the file extension <code>.m4r</code>. It's the same format as an M4A song, just renamed so iOS treats it as a tone, and it must be 30 seconds or shorter. An MP3 is a different codec entirely, so something has to decode it and re-encode it as AAC. That's what an mp3 ringtone maker does — and the old \"rename .m4a to .m4r\" trick only works if you already have an AAC file, which most downloads aren't."
+        },
+        {
+          "p": "RingTon101 accepts MP3, M4A, WAV, AAC, AIFF and the audio track of common video formats, and outputs a ringtone-ready file every time. You never touch extensions."
+        }
+      ]
+    },
+    {
+      "id": "get-the-mp3-on-your-phone",
+      "heading": "Step 1: get the MP3 onto your iPhone",
+      "blocks": [
+        {
+          "p": "The MP3 needs to be somewhere iOS can open it. Any of these work:"
+        },
+        {
+          "ul": [
+            "<strong>Files / iCloud Drive / Downloads:</strong> already there? Skip ahead.",
+            "<strong>Email or Messages attachment:</strong> tap the file, tap Share, then <em>Save to Files</em> — or share it straight to Ringtone Maker.",
+            "<strong>WhatsApp / Telegram:</strong> open the audio, tap Share → Save to Files.",
+            "<strong>From a computer:</strong> AirDrop the MP3 to the iPhone (it lands in Files), or put it in iCloud Drive / Dropbox / Google Drive and download it in the Files app.",
+            "<strong>Inside a ZIP:</strong> tap the ZIP in Files to extract it, then open the folder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "heading": "Step 2: MP3 to ringtone in RingTon101",
+      "blocks": [
+        {
+          "steps": true
+        }
+      ]
+    },
+    {
+      "id": "thirty-seconds",
+      "heading": "The 30-second rule (and text-tone lengths)",
+      "blocks": [
+        {
+          "p": "iOS rejects ringtones longer than 30 seconds — silently, which is why some people export and then can't find the tone in Settings. Text tones and notification sounds have no hard cap but should be 2–10 seconds so they don't play over your next notification. Alarms use ringtones and simply loop the 30-second clip."
+        },
+        {
+          "tip": {
+            "html": "Make two versions of the same song: a 30-second cut for calls and a 3-second hit for messages. Both stay as projects in RingTon101.",
+            "title": "Tip:"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mp3-cutter",
+      "heading": "Using it as an MP3 cutter (not just for ringtones)",
+      "blocks": [
+        {
+          "p": "The same trimmer works as a plain MP3 cutter: choose the <strong>Song</strong> format instead of Ringtone when you export, and you get a trimmed audio file you can save to Files or share. Handy for cutting a sample, shortening a voice recording or making a loop."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting MP3 imports",
+      "blocks": [
+        {
+          "h3": "The MP3 won't import"
+        },
+        {
+          "p": "Check it's really an MP3 and not a DRM-protected file (e.g. something exported from a streaming app). Also make sure it's downloaded, not just a cloud placeholder — in Files, tap it once so the cloud icon disappears."
+        },
+        {
+          "h3": "The ringtone sounds distorted after boosting"
+        },
+        {
+          "p": "Lower Boost Volume a notch; very compressed MP3s clip when boosted too far. 2–3× is usually plenty."
+        },
+        {
+          "h3": "GarageBand says the file is too long"
+        },
+        {
+          "p": "Re-open the project and make sure the selection is under 30 seconds, then export again."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I use an MP3 as an iPhone ringtone?",
+      "answer": "Yes, after converting it to a 30-second M4R (AAC) file. RingTon101 does the conversion on the phone when you export a trimmed MP3 as a Ringtone."
+    },
+    {
+      "question": "How do I convert MP3 to M4R on iPhone without a computer?",
+      "answer": "Import the MP3 into RingTon101 from Files, trim it, tap Ringtone → Download and finish the export in GarageBand. The M4R conversion happens automatically."
+    },
+    {
+      "question": "Why is my ringtone limited to 30 seconds?",
+      "answer": "iOS caps ringtones at 30 seconds. Longer files are rejected without a message, so RingTon101's trimmer stops at the limit."
+    },
+    {
+      "question": "Does RingTon101 work as an MP3 cutter?",
+      "answer": "Yes. Export with the Song format to get a trimmed audio file instead of a ringtone."
+    },
+    {
+      "question": "What audio formats can I import?",
+      "answer": "MP3, M4A, AAC, WAV, AIFF and the audio from common video files such as MP4 and MOV."
+    }
+  ],
+  "related": [
+    "how-to-make-a-song-your-ringtone-on-iphone",
+    "custom-ringtone-iphone-without-itunes",
+    "custom-notification-sound-iphone",
+    "how-to-use-ringtone-maker"
+  ]
+}

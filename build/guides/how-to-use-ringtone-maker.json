@@ -1,0 +1,190 @@
+{
+  "title": "How to Use Ringtone Maker on iPhone: Complete Walkthrough",
+  "description": "Full walkthrough of the RingTon101 ringtone maker: import from Music, Photos, Files or Voice Memos, trim, boost, export, save projects and set the tone.",
+  "h1": "How to use Ringtone Maker on iPhone: complete walkthrough",
+  "eyebrow": "App walkthrough",
+  "nav_label": "How to use Ringtone Maker",
+  "card_title": "How to use Ringtone Maker: full walkthrough",
+  "card_summary": "Every screen explained — import, sound library, trimmer, Boost Volume, export formats, projects — and what each option is for.",
+  "priority": 10,
+  "published": "2026-09-16",
+  "intro_html": "RingTon101 (App Store name: <em>MP3 Ringtone Maker</em>) has one job: get a piece of audio from anywhere on your iPhone into Settings as a ringtone, text tone or alarm. This walkthrough goes screen by screen — importing, the sound library, the trimmer, Boost Volume and quality, the export formats, and saved projects — so you know exactly what every button does and which choice to make.",
+  "quick_answer_label": "In one line",
+  "quick_answer": "Import → trim with the yellow handles → (optional) Boost Volume → <strong>Ringtone → Download</strong> → GarageBand <strong>Share → Ringtone → Export</strong> → choose it in Settings → Sounds &amp; Haptics.",
+  "steps": {
+    "heading": "How to use the RingTon101 ringtone maker app",
+    "total_time": "PT3M",
+    "items": [
+      {
+        "name": "Music library",
+        "text": "Tap Import → <strong>Music</strong> to browse songs on the phone. Streamed Apple Music tracks are DRM-protected and appear greyed out; purchased and downloaded non-DRM songs work."
+      },
+      {
+        "name": "Videos from Photos",
+        "text": "Import → <strong>Photos</strong>, or open the video in Photos and Share → Ringtone Maker. The audio track is extracted automatically."
+      },
+      {
+        "name": "Files",
+        "text": "Import → <strong>Files</strong> for MP3, M4A, WAV, AAC or AIFF in iCloud Drive, Downloads or any cloud provider. Tap a cloud file once to download it first."
+      },
+      {
+        "name": "Share sheet from anywhere",
+        "text": "Voice Memos, Mail, Messages, WhatsApp, Safari downloads: tap Share and choose Ringtone Maker. If it's hidden, tap More and enable it."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "requirements",
+      "heading": "Requirements and what's free",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Device:</strong> iPhone running iOS 18.6 or later (iOS 26 supported). iPhone-only; about 48 MB.",
+            "<strong>Price:</strong> free to download and make ringtones. Optional one-time purchases (no subscription) unlock unlimited exports and extras such as the full sound library. The PRO badge in the app marks those.",
+            "<strong>Also needed:</strong> GarageBand (free, by Apple) for the final export step.",
+            "<strong>Languages:</strong> 29, including English, Spanish, German, French, Italian, Japanese, Korean, Portuguese, Russian, Turkish and Ukrainian.",
+            "<strong>Privacy:</strong> audio is processed on the phone; nothing is uploaded."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "import",
+      "heading": "Importing: four ways to get audio in",
+      "blocks": [
+        {
+          "steps": true
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "heading": "The sound library",
+      "blocks": [
+        {
+          "p": "Don't have a song in mind? The <strong>Library</strong> tab has ready-made melody ringtones sorted by style — Instrumental, Electronic, Classic, Jazz and more. Tap play to preview, the heart to favorite, the pencil to open it in the trimmer, or the bell to export it as-is. Some library sets are part of the optional upgrade."
+        }
+      ]
+    },
+    {
+      "id": "trimmer",
+      "heading": "The trimmer",
+      "blocks": [
+        {
+          "p": "The trimmer shows a waveform (or video frames) with two yellow handles. Drag them to set the start and end; the times are shown underneath. Tap play to preview the selection. Rules of thumb:"
+        },
+        {
+          "ul": [
+            "<strong>Ringtone / alarm:</strong> up to 30 seconds — the app won't let you go over, because iOS rejects longer tones.",
+            "<strong>Text / notification tone:</strong> 2–10 seconds.",
+            "Start half a second before the beat you want so the first ring isn't silent.",
+            "<strong>Trim / Restore:</strong> Trim commits the selection; Restore brings back the full source if you change your mind."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boost",
+      "heading": "Boost Volume and Improve quality",
+      "blocks": [
+        {
+          "p": "<strong>Boost Volume</strong> (1× to 7×) raises the level of the whole clip. Songs rarely need more than 1–2×; voice memos, phone videos and screen recordings often need 3–7×. If you hear crackling, back off a notch. <strong>Improve quality</strong> is an experimental enhancer for muddy or low-bitrate sources — try it on, listen, and turn it off if you don't like the result."
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "heading": "Export formats: Ringtone, Song, Project",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Format",
+              "What you get",
+              "Use it for"
+            ],
+            "rows": [
+              {
+                "th": "<strong>Ringtone</strong>",
+                "td": [
+                  "AAC/M4R clip, opened in GarageBand for the Share → Ringtone → Export step",
+                  "Ringtones, text tones, alarms, per-contact tones"
+                ]
+              },
+              {
+                "th": "<strong>Song</strong>",
+                "td": [
+                  "A trimmed audio file to save to Files or share",
+                  "MP3 cutter use, iOS 26 Use as Ringtone, sending to friends, Telegram custom sounds"
+                ]
+              },
+              {
+                "th": "<strong>Project</strong>",
+                "td": [
+                  "A GarageBand project",
+                  "If you want to keep editing in GarageBand (add effects, layer tracks)"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "p": "For a normal ringtone choose <strong>Ringtone</strong>, tap <strong>Download</strong>, then in GarageBand tap <strong>Share → Ringtone → Export</strong> and pick <em>Standard Ringtone</em>, <em>Standard Text Tone</em> or <em>Assign to contact</em>. The tone is now in Settings → Sounds &amp; Haptics."
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "heading": "Projects: every tone is editable later",
+      "blocks": [
+        {
+          "p": "Everything you make is kept in the <strong>Projects</strong> list with its length and size. From there you can play it, tap the pencil to re-trim or re-boost, or tap the bell to export it again — useful when you want the same song as a 30-second ringtone and a 3-second text tone, or when you switch phones and need to reinstall tones."
+        }
+      ]
+    },
+    {
+      "id": "set-the-tone",
+      "heading": "Setting the tone in iOS",
+      "blocks": [
+        {
+          "ul": [
+            "<strong>Calls:</strong> Settings → Sounds &amp; Haptics → Ringtone.",
+            "<strong>Texts:</strong> Settings → Sounds &amp; Haptics → Text Tone.",
+            "<strong>One contact:</strong> Contacts → person → Edit → Ringtone / Text Tone.",
+            "<strong>Alarm:</strong> Clock → Alarm → Sound → Ringtones.",
+            "<strong>Mail, Calendar, Reminders, Voicemail:</strong> their rows under Sounds &amp; Haptics."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Ringtone Maker free to use?",
+      "answer": "Yes — download, import, trim and create ringtones for free. Optional one-time purchases unlock unlimited exports and extras. No subscription is required."
+    },
+    {
+      "question": "What iOS version does it need?",
+      "answer": "iOS 18.6 or later, including iOS 26. iPhone only."
+    },
+    {
+      "question": "Why do I need GarageBand?",
+      "answer": "iOS only lets Apple's own apps install custom tones. RingTon101 prepares the clip; GarageBand's Share → Ringtone → Export installs it in three taps."
+    },
+    {
+      "question": "Does it upload my music?",
+      "answer": "No. Importing, trimming, boosting and exporting all happen on the phone."
+    },
+    {
+      "question": "Can I edit a ringtone after I made it?",
+      "answer": "Yes. Open it from the Projects list, adjust, and export again."
+    }
+  ],
+  "related": [
+    "how-to-make-a-song-your-ringtone-on-iphone",
+    "garageband-ringtone-maker",
+    "free-ringtone-maker-for-iphone",
+    "mp3-ringtone-maker"
+  ]
+}

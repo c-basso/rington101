@@ -1,16 +1,16 @@
 {
   "meta": {
     "lang": "ro",
-    "title": "Creator de tonuri de apel - Aplicație gratuită pentru iPhone | RingTon101",
+    "title": "Creator de tonuri de apel - Aplicație iPhone gratuită | RingTon101",
     "description": "Aplicație gratuită pentru creare tonuri de apel pe iPhone. Cel mai bun creator de tonuri pentru iPhone: creezi tonuri personalizate, tai MP3, descarci și setezi instant. Funcționează offline.",
     "keywords": "creator de tonuri de apel, creator de tonuri gratuit, creator de tonuri iPhone, creator de tonuri mp3, aplicatie creator tonuri, RingTon101, ton personalizat, taietor mp3",
     "canonical": "https://rington101.com/ro/",
-    "og_title": "Creator de tonuri de apel - Aplicație gratuită pentru iPhone | RingTon101",
+    "og_title": "Creator de tonuri de apel - Aplicație iPhone gratuită | RingTon101",
     "og_description": "Aplicație gratuită pentru tonuri pe iPhone: creezi tonuri personalizate din melodii și video, tai MP3, descarci și setezi rapid. Funcționează offline.",
     "og_url": "https://rington101.com/ro/",
     "og_locale": "ro_RO",
     "twitter_card": "summary_large_image",
-    "twitter_title": "Creator de tonuri de apel - Aplicație gratuită pentru iPhone | RingTon101",
+    "twitter_title": "Creator de tonuri de apel - Aplicație iPhone gratuită | RingTon101",
     "twitter_description": "Aplicație gratuită pentru tonuri pe iPhone. Cel mai bun creator de tonuri pentru iPhone - creezi instant sunete personalizate."
   },
   "header": {
@@ -77,26 +77,6 @@
     "how_dek": "Pasi simpli pentru a crea tonul perfect pe iPhone cu aceasta aplicatie gratuita.",
     "how_cards": [
       {
-        "title": "Pasul 1: Descarcă aplicația",
-        "text": "Instaleaza RingTon101 - cel mai bun creator de tonuri pentru iPhone. Aplicatia gratuita este disponibila in App Store."
-      },
-      {
-        "title": "Pasul 2: Alege sursa",
-        "text": "Ca creator de tonuri MP3, RingTon101 iti permite sa importi muzica din biblioteca iPhone sau sa extragi audio din video. Poti folosi si biblioteca gratuita incorporata."
-      },
-      {
-        "title": "Pasul 3: Taie si editeaza",
-        "text": "Foloseste creatorul pentru a taia segmentul preferat. Combinatia taietor MP3 + creator de tonuri iti permite sa alegi exact partea dorita."
-      },
-      {
-        "title": "Pasul 4: Imbunatateste sunetul",
-        "text": "Aplica imbunatatiri de sunet pentru claritate si volum. Aplicatia include instrumente experimentale ca tonurile tale sa iasa in evidenta."
-      },
-      {
-        "title": "Pasul 5: Exporta si seteaza",
-        "text": "Exporta tonul personalizat si seteaza-l direct pe iPhone. Tot procesul este fluid, fara computer."
-      },
-      {
         "title": "Functioneaza offline",
         "text": "Spre deosebire de alte aplicatii, RingTon101 functioneaza complet offline. Creezi tonuri oriunde, oricand."
       }
@@ -112,64 +92,36 @@
       "<strong>Rezultate instant:</strong> Creezi si setezi tonuri in secunde, nu in minute. Eficienta si viteza excelente pe iPhone."
     ],
     "faq_title": "Întrebări frecvente",
-    "faq_cards": [
-      {
-        "q": "RingTon101 este un creator de tonuri gratuit?",
-        "a": "Da! Este un creator de tonuri gratuit pentru iPhone. Îl poți descărca și folosi gratuit. Achizițiile opționale în aplicație deblochează creare nelimitată."
-      },
-      {
-        "q": "Este acesta cel mai bun creator de tonuri pentru iPhone?",
-        "a": "RingTon101 este printre cele mai bune aplicatii de tonuri disponibile. Este simplu de folosit, merge offline si seteaza tonurile direct pe iPhone fara computer."
-      },
-      {
-        "q": "Pot folosi aplicatia ca creator de tonuri MP3?",
-        "a": "Absolut! RingTon101 functioneaza ca creator de tonuri MP3, cu suport pentru MP3 si alte formate comune. Este si taietor MP3 si creator de tonuri intr-o singura aplicatie."
-      },
-      {
-        "q": "Ce modele iPhone sunt suportate?",
-        "a": "Acest creator de tonuri pentru iPhone suporta iOS 16.7 sau versiuni ulterioare. Functioneaza pe toate modelele moderne de iPhone."
-      },
-      {
-        "q": "Am nevoie de alt software?",
-        "a": "Nu! RingTon101 este o aplicatie dedicata care functioneaza independent. Fara software suplimentar si fara configurari complexe."
-      },
-      {
-        "q": "Limbi",
-        "a": "Engleza, rusa, spaniola, italiana, germana, portugheza, ucraineana si franceza."
-      }
-    ],
     "final_title": "Gata să îți creezi tonul personalizat?",
     "final_dek": "Descarcă azi cel mai bun creator de tonuri pentru iPhone. Aplicația gratuită este gata de descărcare - fără înregistrare și fără card.",
     "final_cta": "Descarcă creatorul de tonuri - Gratuit",
     "final_cta_aria": "Descarcă aplicația gratuită pentru tonuri",
     "final_note": "Disponibil in App Store • iOS 16.7+ • Functioneaza offline • Fara software suplimentar"
   },
-  "how_it_works": {
-    "steps": [
+  "steps": {
+    "heading": "Cum folosesti creatorul de tonuri",
+    "intro": "Invata cum sa folosesti aceasta aplicatie gratuita pentru a crea tonuri personalizate pe iPhone. Ghid pas cu pas pentru cel mai bun creator de tonuri pentru iPhone.",
+    "total_time": "PT5M",
+    "items": [
       {
-        "title": "Descarca aplicatia",
-        "description": "Instaleaza RingTon101 - cel mai bun creator de tonuri pentru iPhone. Aplicatia gratuita este disponibila in App Store.",
-        "url": "https://rington101.com/ro/#how-to-use"
+        "name": "Pasul 1: Descarcă aplicația",
+        "text": "Instaleaza RingTon101 - cel mai bun creator de tonuri pentru iPhone. Aplicatia gratuita este disponibila in App Store."
       },
       {
-        "title": "Alege sursa",
-        "description": "Importa muzica din biblioteca iPhone sau extrage audio din video. Poti folosi si biblioteca gratuita incorporata.",
-        "url": "https://rington101.com/ro/#how-to-use"
+        "name": "Pasul 2: Alege sursa",
+        "text": "Ca creator de tonuri MP3, RingTon101 iti permite sa importi muzica din biblioteca iPhone sau sa extragi audio din video. Poti folosi si biblioteca gratuita incorporata."
       },
       {
-        "title": "Taie si editeaza",
-        "description": "Taie segmentul preferat si selecteaza exact partea pe care o vrei pentru tonul tau.",
-        "url": "https://rington101.com/ro/#how-to-use"
+        "name": "Pasul 3: Taie si editeaza",
+        "text": "Foloseste creatorul pentru a taia segmentul preferat. Combinatia taietor MP3 + creator de tonuri iti permite sa alegi exact partea dorita."
       },
       {
-        "title": "Imbunatateste sunetul",
-        "description": "Aplica imbunatatiri pentru claritate si volum cu instrumente experimentale.",
-        "url": "https://rington101.com/ro/#how-to-use"
+        "name": "Pasul 4: Imbunatateste sunetul",
+        "text": "Aplica imbunatatiri de sunet pentru claritate si volum. Aplicatia include instrumente experimentale ca tonurile tale sa iasa in evidenta."
       },
       {
-        "title": "Exporta si seteaza",
-        "description": "Exporta tonul personalizat si seteaza-l direct pe iPhone. Fara computer.",
-        "url": "https://rington101.com/ro/#how-to-use"
+        "name": "Pasul 5: Exporta si seteaza",
+        "text": "Exporta tonul personalizat si seteaza-l direct pe iPhone. Tot procesul este fluid, fara computer."
       }
     ]
   },
@@ -234,9 +186,8 @@
     "faq_section_dek": "Raspunsuri scurte, aliniate cu modul in care oamenii intreaba asistentii vocali despre creatoare de tonuri."
   },
   "footer": {
-    "line_simple": "© {year} c-basso. Toate drepturile rezervate.",
     "nav_aria": "Navigare in subsol",
-    "copyright": "© {year} c-basso · RingTon101",
+    "copyright": "© {year} c-basso. Toate drepturile rezervate.",
     "last_updated_label": "Pagina actualizată ultima dată:",
     "privacy_link": "Politica de confidentialitate",
     "terms_link": "Termeni de utilizare",
@@ -246,28 +197,28 @@
     "breadcrumb_home": "Acasă",
     "faq": [
       {
-        "question": "Cum fac un ton de apel pe iPhone?",
-        "answer": "Deschide RingTon101, alege o melodie sau un video, taie segmentul dorit, apoi exporta si seteaza-l ca ton urmand pasii de pe ecran."
-      },
-      {
-        "question": "Pot extrage audio din video?",
-        "answer": "Da. Importa orice video, iar RingTon101 extrage instant audio pentru a-l transforma in ton sau alerta."
-      },
-      {
-        "question": "Functioneaza offline?",
-        "answer": "Da. Majoritatea functiilor de editare functioneaza complet offline, asa ca poti crea tonuri oriunde."
-      },
-      {
         "question": "RingTon101 este un creator de tonuri gratuit?",
-        "answer": "Da! Este un creator de tonuri gratuit pentru iPhone. Il poti descarca si folosi gratuit. Achizitiile optionale in aplicatie deblocheaza creare nelimitata."
+        "answer": "Da! Este un creator de tonuri gratuit pentru iPhone. Îl poți descărca și folosi gratuit. Achizițiile opționale în aplicație deblochează creare nelimitată."
       },
       {
         "question": "Este acesta cel mai bun creator de tonuri pentru iPhone?",
-        "answer": "RingTon101 este printre cele mai bune aplicatii de tonuri. Functioneaza offline si seteaza tonuri direct pe iPhone fara computer."
+        "answer": "RingTon101 este printre cele mai bune aplicatii de tonuri disponibile. Este simplu de folosit, merge offline si seteaza tonurile direct pe iPhone fara computer."
       },
       {
         "question": "Pot folosi aplicatia ca creator de tonuri MP3?",
-        "answer": "Absolut! RingTon101 functioneaza ca creator de tonuri MP3, cu suport pentru fisiere MP3 si alte formate comune. Este si taietor MP3 si creator de tonuri intr-o singura aplicatie."
+        "answer": "Absolut! RingTon101 functioneaza ca creator de tonuri MP3, cu suport pentru MP3 si alte formate comune. Este si taietor MP3 si creator de tonuri intr-o singura aplicatie."
+      },
+      {
+        "question": "Ce modele iPhone sunt suportate?",
+        "answer": "Acest creator de tonuri pentru iPhone suporta iOS 16.7 sau versiuni ulterioare. Functioneaza pe toate modelele moderne de iPhone."
+      },
+      {
+        "question": "Am nevoie de alt software?",
+        "answer": "Nu! RingTon101 este o aplicatie dedicata care functioneaza independent. Fara software suplimentar si fara configurari complexe."
+      },
+      {
+        "question": "Limbi",
+        "answer": "Engleza, rusa, spaniola, italiana, germana, portugheza, ucraineana si franceza."
       }
     ],
     "structured_data": {
@@ -278,19 +229,12 @@
         "description": "Aplicatie gratuita pentru creare tonuri de apel pe iPhone. Cel mai bun creator de tonuri pentru iPhone: creezi tonuri personalizate, tai MP3, descarci si setezi instant. Functioneaza offline.",
         "softwareVersion": "1.0"
       },
-      "organization": {},
       "website": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
         "name": "RingTon101",
         "alternateName": "Creator de tonuri - RingTon101",
         "description": "Aplicatie gratuita pentru creare tonuri pe iPhone. Cel mai bun creator de tonuri pentru iPhone pentru tonuri personalizate, taiere MP3 si setare rapida."
-      },
-      "howto": {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "Cum folosesti creatorul de tonuri",
-        "description": "Invata cum sa folosesti aceasta aplicatie gratuita pentru a crea tonuri personalizate pe iPhone. Ghid pas cu pas pentru cel mai bun creator de tonuri pentru iPhone.",
-        "step": [],
-        "totalTime": "PT5M"
       }
     }
   }
