@@ -63,7 +63,7 @@
     <header class="container hero">
       <nav aria-label="{{landing.nav_aria}}">
         <a
-          href="{{header.download_url}}"
+          href="{{header.download_url|fill:place=header|attr}}"
           rel="noopener noreferrer"
           target="_blank"
           aria-label="{{header.download_aria_label}}"
@@ -86,7 +86,7 @@
       <div class="cta">
         <a
           class="btn"
-          href="{{header.download_url}}"
+          href="{{header.download_url|fill:place=hero|attr}}"
           rel="noopener noreferrer"
           target="_blank"
           aria-label="{{landing.hero_cta_primary_aria}}"
@@ -207,7 +207,7 @@
         <div class="cta">
           <a
             class="btn"
-            href="{{header.download_url}}"
+            href="{{header.download_url|fill:place=final|attr}}"
             rel="noopener noreferrer"
             target="_blank"
             aria-label="{{landing.final_cta_aria}}"
@@ -226,7 +226,7 @@
           ·
           <a href="/privacy.html" rel="noopener">{{footer.privacy_link}}</a>
           ·
-          <a href="{{header.download_url}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a>
+          <a href="{{header.download_url|fill:place=footer_link|attr}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a>
         </div>
       </nav>
     </footer>

@@ -77,7 +77,7 @@
           <a href="/#faq">{{header.nav.3.label}}</a>
         </nav>
         <div class="nav-actions">
-          <a class="btn btn-sm btn-header" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{header.download_aria_label|html_attr}}">
+          <a class="btn btn-sm btn-header" href="{{header.download_url|fill:place=header|attr}}" rel="noopener noreferrer" target="_blank" aria-label="{{header.download_aria_label|html_attr}}">
             <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
             <span>{{header.download_text}}</span>
           </a>
@@ -115,7 +115,7 @@
             <h1 id="hero-title">{{hero.h1_html}}</h1>
             <p class="lead">{{hero.lead}}</p>
             <div class="cta-row">
-              <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{hero.cta_primary_aria|html_attr}}">
+              <a class="btn btn-lg" href="{{header.download_url|fill:place=hero|attr}}" rel="noopener noreferrer" target="_blank" aria-label="{{hero.cta_primary_aria|html_attr}}">
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
                 <span>{{hero.cta_primary}}</span>
               </a>
@@ -182,7 +182,7 @@
                 {{#each download.card.meta as |m|}}<div><dt>{{m.label}}</dt><dd>{{m.value}}</dd></div>
                 {{/each}}
               </dl>
-              <a class="store-badge" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{download.cta_aria|html_attr}}">
+              <a class="store-badge" href="{{header.download_url|fill:place=download|attr}}" rel="noopener noreferrer" target="_blank" aria-label="{{download.cta_aria|html_attr}}">
                 <span class="store-badge-small">{{download.app_store_label_small}}</span>
                 <span class="store-badge-big">{{download.app_store_label_big}}</span>
               </a>
@@ -251,7 +251,7 @@
             <p class="dek">{{how.dek}}</p>
             <aside class="callout tip" role="note"><strong>{{how.note_title}}</strong> {{how.note}}</aside>
             <div class="cta-row">
-              <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{hero.cta_primary_aria|html_attr}}">{{how.cta}}</a>
+              <a class="btn btn-lg" href="{{header.download_url|fill:place=how|attr}}" rel="noopener noreferrer" target="_blank" aria-label="{{hero.cta_primary_aria|html_attr}}">{{how.cta}}</a>
             </div>
           </div>
           <ol class="how-steps">
@@ -345,7 +345,7 @@
               <h2 id="final-title">{{final.title_html}}</h2>
               <p class="dek">{{final.dek}}</p>
               <div class="final-actions">
-                <a class="btn btn-lg" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{final.cta_aria|html_attr}}">
+                <a class="btn btn-lg" href="{{header.download_url|fill:place=final|attr}}" rel="noopener noreferrer" target="_blank" aria-label="{{final.cta_aria|html_attr}}">
                   <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
                   <span>{{final.cta}}</span>
                 </a>
@@ -377,7 +377,7 @@
               <span class="footer-logo-text"><strong>{{header.brand_name}}</strong><span>{{header.brand_subtitle}}</span></span>
             </a>
             <p class="footer-tagline">{{footer.tagline}}</p>
-            <a class="store-badge store-badge-compact" href="{{header.download_url}}" rel="noopener noreferrer" target="_blank" aria-label="{{header.download_aria_label|html_attr}}">
+            <a class="store-badge store-badge-compact" href="{{header.download_url|fill:place=footer|attr}}" rel="noopener noreferrer" target="_blank" aria-label="{{header.download_aria_label|html_attr}}">
               <span class="store-badge-small">{{download.app_store_label_small}}</span>
               <span class="store-badge-big">{{download.app_store_label_big}}</span>
             </a>
@@ -388,7 +388,7 @@
               <li><a href="/#how-it-works">{{header.nav.0.label}}</a></li>
               <li><a href="/#screenshots">{{header.nav.1.label}}</a></li>
               <li><a href="/#faq">{{header.nav.3.label}}</a></li>
-              <li><a href="{{header.download_url}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a></li>
+              <li><a href="{{header.download_url|fill:place=footer_link|attr}}" rel="noopener noreferrer" target="_blank">{{footer.app_store_link_text}}</a></li>
             </ul>
           </nav>
           <nav class="footer-col" aria-label="{{footer.col_guides|html_attr}}">

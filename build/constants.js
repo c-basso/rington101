@@ -3,7 +3,17 @@ const path = require('path');
 
 const SITE_URL = "https://rington101.com/";
 const APP_ID = '6742054029';
+/** App Store listing, the same for all locales: JSON-LD, llms.txt, site.webmanifest. */
 const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
+/**
+ * The App Store link on the pages: a campaign link, so App Store Connect → Acquisition → Campaigns shows the
+ * downloads that came from the site (`pt` = provider token of the developer account, `ct` = campaign name).
+ * Every link is its own campaign, `<language>_<page>_<place>`: `en_home_hero`, `en_hub_header`, `de_home_final`,
+ * `en_g_mp3_final` (a guide: `ct` in its JSON). The tool fills `{lang}`; `{page_key}` and the place are filled in the
+ * templates (`{{header.download_url|fill:place=hero|attr}}`). Apple keeps at most 40 characters of `ct`.
+ */
+const APP_STORE_PROVIDER_TOKEN = '118672082';
+const APP_STORE_CAMPAIGN_URL = `https://apps.apple.com/app/apple-store/id${APP_ID}?pt=${APP_STORE_PROVIDER_TOKEN}&ct={lang}_{page_key}_{place}&mt=8`;
 const LLMS_TXT_PATH = 'llms.txt';
 const LLMS_TXT_URL = `${SITE_URL}${LLMS_TXT_PATH}`;
 const FOOTER_PRIVACY_URL = '/privacy.html';
@@ -243,6 +253,7 @@ module.exports = {
     SITE_URL,
     APP_ID,
     APP_STORE_URL,
+    APP_STORE_CAMPAIGN_URL,
     LLMS_TXT_PATH,
     LLMS_TXT_URL,
     FOOTER_PRIVACY_URL,
