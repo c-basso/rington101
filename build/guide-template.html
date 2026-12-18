@@ -35,8 +35,6 @@
     <meta name="twitter:image:height" content="{{meta.twitter_image_height}}" />
     <meta name="twitter:site" content="{{meta.twitter_site}}" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="{{meta.app_store_origin}}" />
     <link rel="dns-prefetch" href="https://mc.yandex.ru" />
 
@@ -44,7 +42,6 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/img/icon-180.png" />
     <link rel="manifest" href="/site.webmanifest" />
 
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Onest:wght@400;500;600;700&display=swap" />
     <link rel="stylesheet" href="/style.css?v={{meta.version}}" />
   </head>
   <body class="guide-page">
@@ -53,7 +50,7 @@
     <header class="site-header">
       <div class="container nav-row">
         <a href="/" class="brand" aria-label="{{header.app_name}} – {{header.app_name_suffix}}">
-          <img src="/img/icon-180.png" alt="{{header.logo_alt|html_attr}}" width="36" height="36" loading="eager" decoding="async" />
+          <img src="/img/icon-168.webp" alt="{{header.logo_alt|html_attr}}" width="36" height="36" loading="eager" decoding="async" />
           <span class="brand-text"><strong>{{header.brand_name}}</strong><span>{{header.brand_subtitle}}</span></span>
         </a>
         <nav class="site-nav" aria-label="{{header.nav_aria|html_attr}}">
@@ -83,7 +80,7 @@
       (function () {
         var h = document.querySelector('.site-header'); if (!h) return;
         var onScroll = function () { h.classList.toggle('is-scrolled', window.scrollY > 8); };
-        onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+        requestAnimationFrame(onScroll); window.addEventListener('scroll', onScroll, { passive: true });
         var m = h.querySelector('.nav-menu'); if (!m) return;
         var close = function () { m.removeAttribute('open'); };
         m.addEventListener('click', function (e) { if (e.target.closest('a')) close(); });
@@ -162,7 +159,7 @@
         <section class="guide-final-cta" aria-labelledby="guide-cta-title">
           <div class="final-cta">
             <div class="final-copy">
-              <img class="final-icon" src="/img/icon-180.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
+              <img class="final-icon" src="/img/icon-168.webp" alt="" width="64" height="64" loading="lazy" decoding="async" />
               <h2 id="guide-cta-title">{{guide_ui.cta.title_html}}</h2>
               <p class="dek">{{guide_ui.cta.text}}</p>
               <div class="final-actions">
@@ -228,7 +225,7 @@
         <div class="footer-top">
           <div class="footer-about">
             <a href="/" class="footer-logo" aria-label="{{header.app_name}} – {{header.app_name_suffix}}">
-              <img src="/img/icon-180.png" alt="" width="44" height="44" loading="lazy" decoding="async" />
+              <img src="/img/icon-168.webp" alt="" width="44" height="44" loading="lazy" decoding="async" />
               <span class="footer-logo-text"><strong>{{header.brand_name}}</strong><span>{{header.brand_subtitle}}</span></span>
             </a>
             <p class="footer-tagline">{{footer.tagline}}</p>

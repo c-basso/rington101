@@ -46,11 +46,9 @@
     <meta name="twitter:site" content="{{meta.twitter_site}}" />
     <meta name="twitter:creator" content="{{meta.twitter_creator}}" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="{{meta.app_store_origin}}" />
     <link rel="dns-prefetch" href="https://mc.yandex.ru" />
-    <link rel="preload" as="image" href="{{hero.phone_src}}" fetchpriority="high" />
+    <link rel="preload" as="image" href="{{hero.phone_src}}" imagesrcset="{{hero.phone_src_md}} 460w, {{hero.phone_src}} 600w" imagesizes="(max-width: 640px) 230px, 300px" fetchpriority="high" />
 
     <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon-64.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/img/icon-180.png" />
@@ -58,7 +56,6 @@
 
     <meta name="application-name" content="{{header.app_name}} – {{header.app_name_suffix}}" />
 
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Onest:wght@400;500;600;700&display=swap" />
     <link rel="stylesheet" href="/style.css?v={{meta.version}}" />
   </head>
   <body>
@@ -67,7 +64,7 @@
     <header class="site-header">
       <div class="container nav-row">
         <a href="/" class="brand" aria-label="{{header.app_name}} – {{header.app_name_suffix}}">
-          <img src="/img/icon-180.png" alt="{{header.logo_alt|html_attr}}" width="36" height="36" loading="eager" decoding="async" />
+          <img src="/img/icon-168.webp" alt="{{header.logo_alt|html_attr}}" width="36" height="36" loading="eager" decoding="async" />
           <span class="brand-text"><strong>{{header.brand_name}}</strong><span>{{header.brand_subtitle}}</span></span>
         </a>
         <nav class="site-nav" aria-label="{{header.nav_aria|html_attr}}">
@@ -97,7 +94,7 @@
       (function () {
         var h = document.querySelector('.site-header'); if (!h) return;
         var onScroll = function () { h.classList.toggle('is-scrolled', window.scrollY > 8); };
-        onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+        requestAnimationFrame(onScroll); window.addEventListener('scroll', onScroll, { passive: true });
         var m = h.querySelector('.nav-menu'); if (!m) return;
         var close = function () { m.removeAttribute('open'); };
         m.addEventListener('click', function (e) { if (e.target.closest('a')) close(); });
@@ -142,8 +139,8 @@
             <div class="wave" aria-hidden="true">
               <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
             </div>
-            <img class="hero-shot hero-shot-back" src="{{hero.phone_back_src}}" alt="" width="{{hero.phone_width}}" height="{{hero.phone_height}}" loading="eager" decoding="async" />
-            <img class="hero-shot hero-shot-front" src="{{hero.phone_src}}" alt="{{hero.phone_alt|html_attr}}" width="{{hero.phone_width}}" height="{{hero.phone_height}}" loading="eager" decoding="async" fetchpriority="high" />
+            <img class="hero-shot hero-shot-back" src="{{hero.phone_back_src}}" srcset="{{hero.phone_back_src_md}} 460w, {{hero.phone_back_src}} 600w" sizes="(max-width: 640px) 190px, 250px" alt="" width="{{hero.phone_width}}" height="{{hero.phone_height}}" loading="eager" decoding="async" />
+            <img class="hero-shot hero-shot-front" src="{{hero.phone_src}}" srcset="{{hero.phone_src_md}} 460w, {{hero.phone_src}} 600w" sizes="(max-width: 640px) 230px, 300px" alt="{{hero.phone_alt|html_attr}}" width="{{hero.phone_width}}" height="{{hero.phone_height}}" loading="eager" decoding="async" fetchpriority="high" />
           </div>
         </div>
       </section>
@@ -167,7 +164,7 @@
             </div>
             <aside class="app-card" aria-label="{{download.card.name|html_attr}}">
               <div class="app-card-head">
-                <img src="/img/icon-180.png" alt="{{header.logo_alt|html_attr}}" width="84" height="84" loading="lazy" decoding="async" />
+                <img src="/img/icon-168.webp" alt="{{header.logo_alt|html_attr}}" width="84" height="84" loading="lazy" decoding="async" />
                 <div>
                   <p class="app-card-name">{{download.card.name}}</p>
                   <p class="app-card-sub">{{download.card.subtitle}}</p>
@@ -209,7 +206,7 @@
           {{#each screenshots.items as |shot|}}<li class="shot">
             <figure>
               <div class="shot-frame">
-                <img src="{{shot.src}}" srcset="{{shot.src_sm}} 300w, {{shot.src}} 600w" sizes="(max-width: 640px) 220px, 260px" alt="{{shot.alt|html_attr}}" width="600" height="1298" loading="lazy" decoding="async" />
+                <img src="{{shot.src}}" srcset="{{shot.src_sm}} 300w, {{shot.src_md}} 460w, {{shot.src}} 600w" sizes="(max-width: 640px) 220px, 260px" alt="{{shot.alt|html_attr}}" width="600" height="1298" loading="lazy" decoding="async" />
               </div>
               <figcaption>{{shot.caption}}</figcaption>
             </figure>
@@ -238,7 +235,7 @@
           if (next) next.addEventListener('click', function () { g.scrollBy({ left: step(), behavior: 'smooth' }); });
           g.addEventListener('scroll', update, { passive: true });
           window.addEventListener('resize', update);
-          update();
+          requestAnimationFrame(update);
         })();
       </script>
 
@@ -341,7 +338,7 @@
         <div class="container">
           <div class="final-cta">
             <div class="final-copy">
-              <img class="final-icon" src="/img/icon-180.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
+              <img class="final-icon" src="/img/icon-168.webp" alt="" width="64" height="64" loading="lazy" decoding="async" />
               <h2 id="final-title">{{final.title_html}}</h2>
               <p class="dek">{{final.dek}}</p>
               <div class="final-actions">
@@ -361,7 +358,7 @@
             </div>
             <div class="final-visual" aria-hidden="true">
               <span class="final-ring"></span><span class="final-ring"></span><span class="final-ring"></span>
-              <img class="final-phone" src="/img/screenshots/06-projects.webp" srcset="/img/screenshots/06-projects-sm.webp 300w, /img/screenshots/06-projects.webp 600w" sizes="280px" alt="" width="600" height="1298" loading="lazy" decoding="async" />
+              <img class="final-phone" src="/img/screenshots/06-projects.webp" srcset="/img/screenshots/06-projects-sm.webp 300w, /img/screenshots/06-projects-md.webp 460w, /img/screenshots/06-projects.webp 600w" sizes="280px" alt="" width="600" height="1298" loading="lazy" decoding="async" />
             </div>
           </div>
         </div>
@@ -373,7 +370,7 @@
         <div class="footer-top">
           <div class="footer-about">
             <a href="/" class="footer-logo" aria-label="{{header.app_name}} – {{header.app_name_suffix}}">
-              <img src="/img/icon-180.png" alt="" width="44" height="44" loading="lazy" decoding="async" />
+              <img src="/img/icon-168.webp" alt="" width="44" height="44" loading="lazy" decoding="async" />
               <span class="footer-logo-text"><strong>{{header.brand_name}}</strong><span>{{header.brand_subtitle}}</span></span>
             </a>
             <p class="footer-tagline">{{footer.tagline}}</p>

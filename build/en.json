@@ -68,7 +68,9 @@
     ],
     "phone_alt": "MP3 Ringtone Maker app trimming a video clip into a ringtone on iPhone",
     "phone_src": "/img/screenshots/03-trim-video.webp",
+    "phone_src_md": "/img/screenshots/03-trim-video-md.webp",
     "phone_back_src": "/img/screenshots/01-share-from-photos.webp",
+    "phone_back_src_md": "/img/screenshots/01-share-from-photos-md.webp",
     "phone_width": "600",
     "phone_height": "1298",
     "chips_label": "Works with",
@@ -144,36 +146,42 @@
         "src": "/img/screenshots/01-share-from-photos.webp",
         "alt": "Sharing a video from the Photos app to Ringtone Maker on iPhone",
         "caption": "Share any video or song straight from Photos or Files",
+        "src_md": "/img/screenshots/01-share-from-photos-md.webp",
         "src_sm": "/img/screenshots/01-share-from-photos-sm.webp"
       },
       {
         "src": "/img/screenshots/02-sound-library.webp",
         "alt": "Ringtone Maker sound library with electronic, classic and jazz melody ringtones",
         "caption": "Or start from the built-in library of melody ringtones",
+        "src_md": "/img/screenshots/02-sound-library-md.webp",
         "src_sm": "/img/screenshots/02-sound-library-sm.webp"
       },
       {
         "src": "/img/screenshots/03-trim-video.webp",
         "alt": "Trimming a video clip with yellow handles to make a ringtone",
         "caption": "Drag the handles to pick the perfect 30 seconds",
+        "src_md": "/img/screenshots/03-trim-video-md.webp",
         "src_sm": "/img/screenshots/03-trim-video-sm.webp"
       },
       {
         "src": "/img/screenshots/04-export-ringtone.webp",
         "alt": "Choosing the Ringtone format and tapping Download to export",
         "caption": "Tap Ringtone, then Download — the app formats it for iPhone",
+        "src_md": "/img/screenshots/04-export-ringtone-md.webp",
         "src_sm": "/img/screenshots/04-export-ringtone-sm.webp"
       },
       {
         "src": "/img/screenshots/05-boost-volume-save.webp",
         "alt": "Boost volume slider and Save Ringtone button in Ringtone Maker",
         "caption": "Boost quiet tracks up to 7× so you never miss a call",
+        "src_md": "/img/screenshots/05-boost-volume-save-md.webp",
         "src_sm": "/img/screenshots/05-boost-volume-save-sm.webp"
       },
       {
         "src": "/img/screenshots/06-projects.webp",
         "alt": "List of saved ringtone projects with play, edit and set-as-ringtone buttons",
         "caption": "Every tone is saved as a project you can re-cut later",
+        "src_md": "/img/screenshots/06-projects-md.webp",
         "src_sm": "/img/screenshots/06-projects-sm.webp"
       }
     ]

@@ -14,8 +14,8 @@
   --cyan: #45d9ff;
   --radius: 18px;
   --radius-sm: 12px;
-  --font-display: "Unbounded", "Onest", system-ui, sans-serif;
-  --font-body: "Onest", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
   --shadow-pink: 0 12px 40px rgba(255, 45, 138, 0.35);
   --max: 1160px;
 }
@@ -223,7 +223,7 @@ html { scroll-padding-top: 84px; }
 .wave span:nth-child(5n) { animation-delay: .45s; height: 60px; }
 .wave span:nth-child(7n) { animation-delay: .6s; height: 170px; background: linear-gradient(180deg, var(--yellow), var(--accent)); }
 @keyframes bar { 0%, 100% { transform: scaleY(.45); } 50% { transform: scaleY(1); } }
-@keyframes heroIn { from { opacity: 0; transform: translate(16%, 32px); } to { opacity: 1; transform: translate(16%, 0); } }
+@keyframes heroIn { from { transform: translate(16%, 32px); } to { transform: translate(16%, 0); } }
 @keyframes heroInBack { from { opacity: 0; transform: translate(-80%, -40%) rotate(-2deg); } to { opacity: 1; transform: translate(-96%, -46%) rotate(-6deg); } }
 
 /* Download */

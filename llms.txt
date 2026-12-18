@@ -18,7 +18,7 @@
 - Pricing: Free download with optional one-time in-app purchases
 - App Store rating: 4.5 out of 5 from 4 ratings
 - Public website: https://rington101.com/
-- Last website build date: 2026-12-14
+- Last website build date: 2026-12-18
 
 ## Main sections
 - [Home](https://rington101.com/): Product overview, how it works, FAQ, and App Store link
@@ -102,4 +102,4 @@ Any iPhone running iOS 18.6 or later, including iOS 26. The app is iPhone-only a
 - Privacy: https://rington101.com/privacy.html
 - Terms: https://rington101.com/terms.html
 
-Last updated: 2026-12-14
+Last updated: 2026-12-18
